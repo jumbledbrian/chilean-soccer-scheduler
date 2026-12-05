@@ -27,6 +27,11 @@ mandatory format and selected venue rules. Maximize declared synthetic late-roun
 attractiveness minus lambda times team breaks. All individually admissible H/A
 patterns are included in an equivalent extended formulation; a valid B>=n-2
 inequality strengthens the relaxation. Optional closures and rivalry pins are hard.
+A separate constructive warm start explores 400 seeded club-to-slot draws (starting
+seed 6463) and cyclic round rotations. It is checked against every selected rule.
+The full IP still runs without fixing patterns or fixtures, and the displayed
+seed-6462 baseline is never changed. A better compatible prior solution is used
+instead when available. This implementation choice improves short-browser runs.
 Real club identities and reference geography are sourced; strengths, requests,
 round calendar and policy thresholds are synthetic. GeoNames CC BY 4.0 attribution
 and the solver MIT license are retained. Follow Model & sources in the app or

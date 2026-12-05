@@ -25,6 +25,8 @@ jobs:
         run: node tests/deployment-assets.mjs
       - name: Check baseline and comparison logic
         run: node tests/core-checks.mjs
+      - name: Check constructive starts and the live solver
+        run: node tests/starting-schedule-check.mjs
       - name: Audit saved browser decisions
         run: python3 tests/audit.py
       - name: Configure GitHub Pages

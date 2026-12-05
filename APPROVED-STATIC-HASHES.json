@@ -1,6 +1,6 @@
 {
   "dist/DATA-SOURCES.txt": "1f6aac68b15dd82e39d2148141540d4a7c2d669dab581436acfdb65f458517f6",
-  "dist/app.mjs": "d6e09017d0e34b3edc76d6d7293e204e0d30e5eb4f12a8c06bf10f262dd4185d",
+  "dist/app.mjs": "114bc8b7ce8238573e403995460135cefaff9b72a437e533c8b44149c70fb88c",
   "dist/core/baseline.mjs": "24cfa85335fe00305731ed74ad122829a008059ebeb5edf152ac170436f28054",
   "dist/core/cases.mjs": "a56c8846302f5a94a4153148d973949657e442d758139ddc7e54daa2c73133e0",
   "dist/core/model.mjs": "883071cf59bebd184fb0f899b1856e7fafa0784cd9703f3a9ed11415c1c4a037",
@@ -15,7 +15,7 @@
   "dist/data/rounds.json": "97e32016479954c3bd706a66ab53b964c6c5d2e659b654387514987d812ab74a",
   "dist/data/synthetic_requests.json": "555e117f9896448467d076d5843b9b1d5d5b8f0378d02ce8908aa25329ab2a2b",
   "dist/data/teams.json": "ddefc9b81555122e6d55e48f3b045814c9debbc4d062b10f9e80e5f17e7d8596",
-  "dist/index.html": "5d1ef801bc8d9ac62337818c1cc73cb31031666f6a6dbf86db1a534c5229be2a",
+  "dist/index.html": "04f1953e76aca41ee441cac247626963ed15abd3e4dbaa88f1868ef7c528678d",
   "dist/inputs/clubs-real.json": "290dcc940357488b6f8008ea5d4116f6842ca360f05f6fa0f8bff6ecd708ad38",
   "dist/inputs/geonames-readme.txt": "b1957379b6c1242c700c98ac9a8aa0a09f56c3c0a50ee72175527005f48ef2c5",
   "dist/inputs/geonames-selected.tsv": "7c57f43bbc94ddba1c854a52d5948a46c888425bdb9fa4149569b3ff4177bee5",
@@ -27,5 +27,6 @@
   "dist/vendor/highs.mjs": "f2bdfd071d19c3745756a087026589e9240f329e38315a86f626823ae78a4036",
   "dist/vendor/highs.wasm": "f13134e3e335e7bad984ff12abeb41e86e0eeeb1752ae8a85322cc6839df8acd",
   "dist/vendor/types.d.ts": "ed0d0bf750a73af31615f938d066b44e1dfe9cc974351f0c9fccc3cc668c49ed",
-  "dist/worker.mjs": "02e339ae26832054910eb8bd565fed56e7f27037c2e4d80b56b81ac0d036a2a7"
+  "dist/worker.mjs": "690e0cb3e64e6419521464e7b3dff6eca5136de974cd811040ffa4b71cae2b5a",
+  "dist/core/starting-schedule.mjs": "e72cb142963be1b9f3a16d0eea4c80f689c680717d54602603dc819386c67904"
 }

@@ -29,7 +29,7 @@ function render(){
   if(!last)showStatus('Start with the template. Then optimize.','Your baseline is ready. No optimization has run yet.');
   else if(status?.hasPrimal){
    const optimal=status.status==='optimal',gap=status.relativeGap;
-   showStatus(optimal?'Optimal schedule · independently checked':'Valid schedule · not yet proven best',`${fmt(status.wallSeconds,1)} s solve · ${gap===null?'bound unavailable':fmt(gap*100,2)+'% optimality gap'} · λ = ${s.lambda}${status.warmStartUsed?' · checked prior schedule used as a warm start':''}`,optimal?'':'warning',optimal?'✓':'◷');
+   showStatus(optimal?'Optimal schedule · independently checked':'Valid schedule · not yet proven best',`${fmt(status.wallSeconds,1)} s solve · ${gap===null?'bound unavailable':fmt(gap*100,2)+'% optimality gap'} · λ = ${s.lambda}${status.warmStartUsed?(status.startingSchedule?.source==='constructed'?' · computed feasible start used':' · checked prior schedule used as a warm start'):''}`,optimal?'':'warning',optimal?'✓':'◷');
   }else if(status?.status==='infeasible')showStatus('No schedule satisfies these rules.','The solver proved this scenario infeasible. Relax a request or venue rule and try again.','error','!');
   else if(status)showStatus('No feasible schedule found within the budget.','This is not a proof of infeasibility. Increase the budget or relax the selected rules.','warning','◷');
  }
