@@ -45,6 +45,9 @@ VERIFY
 The evidence folder preserves actual browser calculations and independent checks.
 The six-team in-app check has a proven optimum of 49: F=50, four breaks, lambda=.25.
 A time-limited valid incumbent is labeled with its remaining optimality gap.
+The default solve budget is 60 seconds, as requested; 15 and 30 seconds remain
+selectable. Computation runs on the visitor's computer in either local or hosted
+use. This is an application solve budget, not a GitHub Pages server timeout.
 
 BASELINE
 Fixed seed-6462 club-to-slot draw on a circle template with the declared home/away
