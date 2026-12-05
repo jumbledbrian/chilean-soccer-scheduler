@@ -1,0 +1,12 @@
+[
+  {"id":"IQUI","name":"Deportes Iquique","reference_locality":"Iquique","geoname_id":3887127,"expected_admin1_code":"15","expected_feature_code":"PPLA","anfp_report_page":4,"paper_top_trio_anchor":false},
+  {"id":"COBR","name":"Cobreloa","reference_locality":"Calama","geoname_id":3897347,"expected_admin1_code":"03","expected_feature_code":"PPLA2","anfp_report_page":4,"paper_top_trio_anchor":false},
+  {"id":"ANTO","name":"Deportes Antofagasta","reference_locality":"Antofagasta","geoname_id":3899539,"expected_admin1_code":"03","expected_feature_code":"PPLA","anfp_report_page":6,"paper_top_trio_anchor":false},
+  {"id":"CSAL","name":"Cobresal","reference_locality":"El Salvador","geoname_id":3890417,"expected_admin1_code":"05","expected_feature_code":"PPLX","anfp_report_page":4,"paper_top_trio_anchor":false},
+  {"id":"COQU","name":"Coquimbo Unido","reference_locality":"Coquimbo","geoname_id":3893629,"expected_admin1_code":"07","expected_feature_code":"PPLA2","anfp_report_page":4,"paper_top_trio_anchor":false},
+  {"id":"COLO","name":"Colo-Colo","reference_locality":"Macul","geoname_id":8261194,"expected_admin1_code":"12","expected_feature_code":"ADM3","anfp_report_page":4,"paper_top_trio_anchor":true},
+  {"id":"UCHI","name":"Universidad de Chile","reference_locality":"La Cisterna","geoname_id":8261372,"expected_admin1_code":"12","expected_feature_code":"ADM3","anfp_report_page":5,"paper_top_trio_anchor":true},
+  {"id":"UCAT","name":"Universidad Católica","reference_locality":"Las Condes","geoname_id":8261428,"expected_admin1_code":"12","expected_feature_code":"ADM3","anfp_report_page":5,"paper_top_trio_anchor":true},
+  {"id":"HUAC","name":"Huachipato","reference_locality":"Talcahuano","geoname_id":3870282,"expected_admin1_code":"06","expected_feature_code":"PPL","anfp_report_page":4,"paper_top_trio_anchor":false},
+  {"id":"PMON","name":"Deportes Puerto Montt","reference_locality":"Puerto Montt","geoname_id":3874960,"expected_admin1_code":"14","expected_feature_code":"PPLA","anfp_report_page":8,"paper_top_trio_anchor":false}
+]

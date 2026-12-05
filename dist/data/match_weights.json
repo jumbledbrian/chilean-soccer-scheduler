@@ -1,0 +1,3242 @@
+[
+  {
+    "attractiveness_points": 0.0,
+    "coefficient_integer": 0,
+    "orientation_symmetric": true,
+    "pair_id": "IQUI__COBR",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 1
+  },
+  {
+    "attractiveness_points": 0.1025,
+    "coefficient_integer": 82,
+    "orientation_symmetric": true,
+    "pair_id": "IQUI__COBR",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 2
+  },
+  {
+    "attractiveness_points": 0.205,
+    "coefficient_integer": 164,
+    "orientation_symmetric": true,
+    "pair_id": "IQUI__COBR",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 3
+  },
+  {
+    "attractiveness_points": 0.3075,
+    "coefficient_integer": 246,
+    "orientation_symmetric": true,
+    "pair_id": "IQUI__COBR",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 4
+  },
+  {
+    "attractiveness_points": 0.41,
+    "coefficient_integer": 328,
+    "orientation_symmetric": true,
+    "pair_id": "IQUI__COBR",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 5
+  },
+  {
+    "attractiveness_points": 0.5125,
+    "coefficient_integer": 410,
+    "orientation_symmetric": true,
+    "pair_id": "IQUI__COBR",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 6
+  },
+  {
+    "attractiveness_points": 0.615,
+    "coefficient_integer": 492,
+    "orientation_symmetric": true,
+    "pair_id": "IQUI__COBR",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 7
+  },
+  {
+    "attractiveness_points": 0.7175,
+    "coefficient_integer": 574,
+    "orientation_symmetric": true,
+    "pair_id": "IQUI__COBR",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 8
+  },
+  {
+    "attractiveness_points": 0.82,
+    "coefficient_integer": 656,
+    "orientation_symmetric": true,
+    "pair_id": "IQUI__COBR",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 9
+  },
+  {
+    "attractiveness_points": 0.0,
+    "coefficient_integer": 0,
+    "orientation_symmetric": true,
+    "pair_id": "IQUI__ANTO",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 1
+  },
+  {
+    "attractiveness_points": 0.08,
+    "coefficient_integer": 64,
+    "orientation_symmetric": true,
+    "pair_id": "IQUI__ANTO",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 2
+  },
+  {
+    "attractiveness_points": 0.16,
+    "coefficient_integer": 128,
+    "orientation_symmetric": true,
+    "pair_id": "IQUI__ANTO",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 3
+  },
+  {
+    "attractiveness_points": 0.24,
+    "coefficient_integer": 192,
+    "orientation_symmetric": true,
+    "pair_id": "IQUI__ANTO",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 4
+  },
+  {
+    "attractiveness_points": 0.32,
+    "coefficient_integer": 256,
+    "orientation_symmetric": true,
+    "pair_id": "IQUI__ANTO",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 5
+  },
+  {
+    "attractiveness_points": 0.4,
+    "coefficient_integer": 320,
+    "orientation_symmetric": true,
+    "pair_id": "IQUI__ANTO",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 6
+  },
+  {
+    "attractiveness_points": 0.48,
+    "coefficient_integer": 384,
+    "orientation_symmetric": true,
+    "pair_id": "IQUI__ANTO",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 7
+  },
+  {
+    "attractiveness_points": 0.56,
+    "coefficient_integer": 448,
+    "orientation_symmetric": true,
+    "pair_id": "IQUI__ANTO",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 8
+  },
+  {
+    "attractiveness_points": 0.64,
+    "coefficient_integer": 512,
+    "orientation_symmetric": true,
+    "pair_id": "IQUI__ANTO",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 9
+  },
+  {
+    "attractiveness_points": 0.0,
+    "coefficient_integer": 0,
+    "orientation_symmetric": true,
+    "pair_id": "IQUI__CSAL",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 1
+  },
+  {
+    "attractiveness_points": 0.11,
+    "coefficient_integer": 88,
+    "orientation_symmetric": true,
+    "pair_id": "IQUI__CSAL",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 2
+  },
+  {
+    "attractiveness_points": 0.22,
+    "coefficient_integer": 176,
+    "orientation_symmetric": true,
+    "pair_id": "IQUI__CSAL",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 3
+  },
+  {
+    "attractiveness_points": 0.33,
+    "coefficient_integer": 264,
+    "orientation_symmetric": true,
+    "pair_id": "IQUI__CSAL",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 4
+  },
+  {
+    "attractiveness_points": 0.44,
+    "coefficient_integer": 352,
+    "orientation_symmetric": true,
+    "pair_id": "IQUI__CSAL",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 5
+  },
+  {
+    "attractiveness_points": 0.55,
+    "coefficient_integer": 440,
+    "orientation_symmetric": true,
+    "pair_id": "IQUI__CSAL",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 6
+  },
+  {
+    "attractiveness_points": 0.66,
+    "coefficient_integer": 528,
+    "orientation_symmetric": true,
+    "pair_id": "IQUI__CSAL",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 7
+  },
+  {
+    "attractiveness_points": 0.77,
+    "coefficient_integer": 616,
+    "orientation_symmetric": true,
+    "pair_id": "IQUI__CSAL",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 8
+  },
+  {
+    "attractiveness_points": 0.88,
+    "coefficient_integer": 704,
+    "orientation_symmetric": true,
+    "pair_id": "IQUI__CSAL",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 9
+  },
+  {
+    "attractiveness_points": 0.0,
+    "coefficient_integer": 0,
+    "orientation_symmetric": true,
+    "pair_id": "IQUI__COQU",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 1
+  },
+  {
+    "attractiveness_points": 0.1175,
+    "coefficient_integer": 94,
+    "orientation_symmetric": true,
+    "pair_id": "IQUI__COQU",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 2
+  },
+  {
+    "attractiveness_points": 0.235,
+    "coefficient_integer": 188,
+    "orientation_symmetric": true,
+    "pair_id": "IQUI__COQU",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 3
+  },
+  {
+    "attractiveness_points": 0.3525,
+    "coefficient_integer": 282,
+    "orientation_symmetric": true,
+    "pair_id": "IQUI__COQU",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 4
+  },
+  {
+    "attractiveness_points": 0.47,
+    "coefficient_integer": 376,
+    "orientation_symmetric": true,
+    "pair_id": "IQUI__COQU",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 5
+  },
+  {
+    "attractiveness_points": 0.5875,
+    "coefficient_integer": 470,
+    "orientation_symmetric": true,
+    "pair_id": "IQUI__COQU",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 6
+  },
+  {
+    "attractiveness_points": 0.705,
+    "coefficient_integer": 564,
+    "orientation_symmetric": true,
+    "pair_id": "IQUI__COQU",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 7
+  },
+  {
+    "attractiveness_points": 0.8225,
+    "coefficient_integer": 658,
+    "orientation_symmetric": true,
+    "pair_id": "IQUI__COQU",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 8
+  },
+  {
+    "attractiveness_points": 0.94,
+    "coefficient_integer": 752,
+    "orientation_symmetric": true,
+    "pair_id": "IQUI__COQU",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 9
+  },
+  {
+    "attractiveness_points": 0.0,
+    "coefficient_integer": 0,
+    "orientation_symmetric": true,
+    "pair_id": "IQUI__COLO",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 1
+  },
+  {
+    "attractiveness_points": 0.105,
+    "coefficient_integer": 84,
+    "orientation_symmetric": true,
+    "pair_id": "IQUI__COLO",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 2
+  },
+  {
+    "attractiveness_points": 0.21,
+    "coefficient_integer": 168,
+    "orientation_symmetric": true,
+    "pair_id": "IQUI__COLO",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 3
+  },
+  {
+    "attractiveness_points": 0.315,
+    "coefficient_integer": 252,
+    "orientation_symmetric": true,
+    "pair_id": "IQUI__COLO",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 4
+  },
+  {
+    "attractiveness_points": 0.42,
+    "coefficient_integer": 336,
+    "orientation_symmetric": true,
+    "pair_id": "IQUI__COLO",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 5
+  },
+  {
+    "attractiveness_points": 0.525,
+    "coefficient_integer": 420,
+    "orientation_symmetric": true,
+    "pair_id": "IQUI__COLO",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 6
+  },
+  {
+    "attractiveness_points": 0.63,
+    "coefficient_integer": 504,
+    "orientation_symmetric": true,
+    "pair_id": "IQUI__COLO",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 7
+  },
+  {
+    "attractiveness_points": 0.735,
+    "coefficient_integer": 588,
+    "orientation_symmetric": true,
+    "pair_id": "IQUI__COLO",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 8
+  },
+  {
+    "attractiveness_points": 0.84,
+    "coefficient_integer": 672,
+    "orientation_symmetric": true,
+    "pair_id": "IQUI__COLO",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 9
+  },
+  {
+    "attractiveness_points": 0.0,
+    "coefficient_integer": 0,
+    "orientation_symmetric": true,
+    "pair_id": "IQUI__UCHI",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 1
+  },
+  {
+    "attractiveness_points": 0.1175,
+    "coefficient_integer": 94,
+    "orientation_symmetric": true,
+    "pair_id": "IQUI__UCHI",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 2
+  },
+  {
+    "attractiveness_points": 0.235,
+    "coefficient_integer": 188,
+    "orientation_symmetric": true,
+    "pair_id": "IQUI__UCHI",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 3
+  },
+  {
+    "attractiveness_points": 0.3525,
+    "coefficient_integer": 282,
+    "orientation_symmetric": true,
+    "pair_id": "IQUI__UCHI",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 4
+  },
+  {
+    "attractiveness_points": 0.47,
+    "coefficient_integer": 376,
+    "orientation_symmetric": true,
+    "pair_id": "IQUI__UCHI",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 5
+  },
+  {
+    "attractiveness_points": 0.5875,
+    "coefficient_integer": 470,
+    "orientation_symmetric": true,
+    "pair_id": "IQUI__UCHI",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 6
+  },
+  {
+    "attractiveness_points": 0.705,
+    "coefficient_integer": 564,
+    "orientation_symmetric": true,
+    "pair_id": "IQUI__UCHI",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 7
+  },
+  {
+    "attractiveness_points": 0.8225,
+    "coefficient_integer": 658,
+    "orientation_symmetric": true,
+    "pair_id": "IQUI__UCHI",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 8
+  },
+  {
+    "attractiveness_points": 0.94,
+    "coefficient_integer": 752,
+    "orientation_symmetric": true,
+    "pair_id": "IQUI__UCHI",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 9
+  },
+  {
+    "attractiveness_points": 0.0,
+    "coefficient_integer": 0,
+    "orientation_symmetric": true,
+    "pair_id": "IQUI__UCAT",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 1
+  },
+  {
+    "attractiveness_points": 0.11125,
+    "coefficient_integer": 89,
+    "orientation_symmetric": true,
+    "pair_id": "IQUI__UCAT",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 2
+  },
+  {
+    "attractiveness_points": 0.2225,
+    "coefficient_integer": 178,
+    "orientation_symmetric": true,
+    "pair_id": "IQUI__UCAT",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 3
+  },
+  {
+    "attractiveness_points": 0.33375,
+    "coefficient_integer": 267,
+    "orientation_symmetric": true,
+    "pair_id": "IQUI__UCAT",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 4
+  },
+  {
+    "attractiveness_points": 0.445,
+    "coefficient_integer": 356,
+    "orientation_symmetric": true,
+    "pair_id": "IQUI__UCAT",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 5
+  },
+  {
+    "attractiveness_points": 0.55625,
+    "coefficient_integer": 445,
+    "orientation_symmetric": true,
+    "pair_id": "IQUI__UCAT",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 6
+  },
+  {
+    "attractiveness_points": 0.6675,
+    "coefficient_integer": 534,
+    "orientation_symmetric": true,
+    "pair_id": "IQUI__UCAT",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 7
+  },
+  {
+    "attractiveness_points": 0.77875,
+    "coefficient_integer": 623,
+    "orientation_symmetric": true,
+    "pair_id": "IQUI__UCAT",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 8
+  },
+  {
+    "attractiveness_points": 0.89,
+    "coefficient_integer": 712,
+    "orientation_symmetric": true,
+    "pair_id": "IQUI__UCAT",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 9
+  },
+  {
+    "attractiveness_points": 0.0,
+    "coefficient_integer": 0,
+    "orientation_symmetric": true,
+    "pair_id": "IQUI__HUAC",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 1
+  },
+  {
+    "attractiveness_points": 0.095,
+    "coefficient_integer": 76,
+    "orientation_symmetric": true,
+    "pair_id": "IQUI__HUAC",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 2
+  },
+  {
+    "attractiveness_points": 0.19,
+    "coefficient_integer": 152,
+    "orientation_symmetric": true,
+    "pair_id": "IQUI__HUAC",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 3
+  },
+  {
+    "attractiveness_points": 0.285,
+    "coefficient_integer": 228,
+    "orientation_symmetric": true,
+    "pair_id": "IQUI__HUAC",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 4
+  },
+  {
+    "attractiveness_points": 0.38,
+    "coefficient_integer": 304,
+    "orientation_symmetric": true,
+    "pair_id": "IQUI__HUAC",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 5
+  },
+  {
+    "attractiveness_points": 0.475,
+    "coefficient_integer": 380,
+    "orientation_symmetric": true,
+    "pair_id": "IQUI__HUAC",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 6
+  },
+  {
+    "attractiveness_points": 0.57,
+    "coefficient_integer": 456,
+    "orientation_symmetric": true,
+    "pair_id": "IQUI__HUAC",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 7
+  },
+  {
+    "attractiveness_points": 0.665,
+    "coefficient_integer": 532,
+    "orientation_symmetric": true,
+    "pair_id": "IQUI__HUAC",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 8
+  },
+  {
+    "attractiveness_points": 0.76,
+    "coefficient_integer": 608,
+    "orientation_symmetric": true,
+    "pair_id": "IQUI__HUAC",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 9
+  },
+  {
+    "attractiveness_points": 0.0,
+    "coefficient_integer": 0,
+    "orientation_symmetric": true,
+    "pair_id": "IQUI__PMON",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 1
+  },
+  {
+    "attractiveness_points": 0.0875,
+    "coefficient_integer": 70,
+    "orientation_symmetric": true,
+    "pair_id": "IQUI__PMON",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 2
+  },
+  {
+    "attractiveness_points": 0.175,
+    "coefficient_integer": 140,
+    "orientation_symmetric": true,
+    "pair_id": "IQUI__PMON",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 3
+  },
+  {
+    "attractiveness_points": 0.2625,
+    "coefficient_integer": 210,
+    "orientation_symmetric": true,
+    "pair_id": "IQUI__PMON",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 4
+  },
+  {
+    "attractiveness_points": 0.35,
+    "coefficient_integer": 280,
+    "orientation_symmetric": true,
+    "pair_id": "IQUI__PMON",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 5
+  },
+  {
+    "attractiveness_points": 0.4375,
+    "coefficient_integer": 350,
+    "orientation_symmetric": true,
+    "pair_id": "IQUI__PMON",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 6
+  },
+  {
+    "attractiveness_points": 0.525,
+    "coefficient_integer": 420,
+    "orientation_symmetric": true,
+    "pair_id": "IQUI__PMON",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 7
+  },
+  {
+    "attractiveness_points": 0.6125,
+    "coefficient_integer": 490,
+    "orientation_symmetric": true,
+    "pair_id": "IQUI__PMON",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 8
+  },
+  {
+    "attractiveness_points": 0.7,
+    "coefficient_integer": 560,
+    "orientation_symmetric": true,
+    "pair_id": "IQUI__PMON",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 9
+  },
+  {
+    "attractiveness_points": 0.0,
+    "coefficient_integer": 0,
+    "orientation_symmetric": true,
+    "pair_id": "COBR__ANTO",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 1
+  },
+  {
+    "attractiveness_points": 0.1025,
+    "coefficient_integer": 82,
+    "orientation_symmetric": true,
+    "pair_id": "COBR__ANTO",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 2
+  },
+  {
+    "attractiveness_points": 0.205,
+    "coefficient_integer": 164,
+    "orientation_symmetric": true,
+    "pair_id": "COBR__ANTO",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 3
+  },
+  {
+    "attractiveness_points": 0.3075,
+    "coefficient_integer": 246,
+    "orientation_symmetric": true,
+    "pair_id": "COBR__ANTO",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 4
+  },
+  {
+    "attractiveness_points": 0.41,
+    "coefficient_integer": 328,
+    "orientation_symmetric": true,
+    "pair_id": "COBR__ANTO",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 5
+  },
+  {
+    "attractiveness_points": 0.5125,
+    "coefficient_integer": 410,
+    "orientation_symmetric": true,
+    "pair_id": "COBR__ANTO",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 6
+  },
+  {
+    "attractiveness_points": 0.615,
+    "coefficient_integer": 492,
+    "orientation_symmetric": true,
+    "pair_id": "COBR__ANTO",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 7
+  },
+  {
+    "attractiveness_points": 0.7175,
+    "coefficient_integer": 574,
+    "orientation_symmetric": true,
+    "pair_id": "COBR__ANTO",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 8
+  },
+  {
+    "attractiveness_points": 0.82,
+    "coefficient_integer": 656,
+    "orientation_symmetric": true,
+    "pair_id": "COBR__ANTO",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 9
+  },
+  {
+    "attractiveness_points": 0.0,
+    "coefficient_integer": 0,
+    "orientation_symmetric": true,
+    "pair_id": "COBR__CSAL",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 1
+  },
+  {
+    "attractiveness_points": 0.1175,
+    "coefficient_integer": 94,
+    "orientation_symmetric": true,
+    "pair_id": "COBR__CSAL",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 2
+  },
+  {
+    "attractiveness_points": 0.235,
+    "coefficient_integer": 188,
+    "orientation_symmetric": true,
+    "pair_id": "COBR__CSAL",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 3
+  },
+  {
+    "attractiveness_points": 0.3525,
+    "coefficient_integer": 282,
+    "orientation_symmetric": true,
+    "pair_id": "COBR__CSAL",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 4
+  },
+  {
+    "attractiveness_points": 0.47,
+    "coefficient_integer": 376,
+    "orientation_symmetric": true,
+    "pair_id": "COBR__CSAL",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 5
+  },
+  {
+    "attractiveness_points": 0.5875,
+    "coefficient_integer": 470,
+    "orientation_symmetric": true,
+    "pair_id": "COBR__CSAL",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 6
+  },
+  {
+    "attractiveness_points": 0.705,
+    "coefficient_integer": 564,
+    "orientation_symmetric": true,
+    "pair_id": "COBR__CSAL",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 7
+  },
+  {
+    "attractiveness_points": 0.8225,
+    "coefficient_integer": 658,
+    "orientation_symmetric": true,
+    "pair_id": "COBR__CSAL",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 8
+  },
+  {
+    "attractiveness_points": 0.94,
+    "coefficient_integer": 752,
+    "orientation_symmetric": true,
+    "pair_id": "COBR__CSAL",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 9
+  },
+  {
+    "attractiveness_points": 0.0,
+    "coefficient_integer": 0,
+    "orientation_symmetric": true,
+    "pair_id": "COBR__COQU",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 1
+  },
+  {
+    "attractiveness_points": 0.11,
+    "coefficient_integer": 88,
+    "orientation_symmetric": true,
+    "pair_id": "COBR__COQU",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 2
+  },
+  {
+    "attractiveness_points": 0.22,
+    "coefficient_integer": 176,
+    "orientation_symmetric": true,
+    "pair_id": "COBR__COQU",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 3
+  },
+  {
+    "attractiveness_points": 0.33,
+    "coefficient_integer": 264,
+    "orientation_symmetric": true,
+    "pair_id": "COBR__COQU",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 4
+  },
+  {
+    "attractiveness_points": 0.44,
+    "coefficient_integer": 352,
+    "orientation_symmetric": true,
+    "pair_id": "COBR__COQU",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 5
+  },
+  {
+    "attractiveness_points": 0.55,
+    "coefficient_integer": 440,
+    "orientation_symmetric": true,
+    "pair_id": "COBR__COQU",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 6
+  },
+  {
+    "attractiveness_points": 0.66,
+    "coefficient_integer": 528,
+    "orientation_symmetric": true,
+    "pair_id": "COBR__COQU",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 7
+  },
+  {
+    "attractiveness_points": 0.77,
+    "coefficient_integer": 616,
+    "orientation_symmetric": true,
+    "pair_id": "COBR__COQU",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 8
+  },
+  {
+    "attractiveness_points": 0.88,
+    "coefficient_integer": 704,
+    "orientation_symmetric": true,
+    "pair_id": "COBR__COQU",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 9
+  },
+  {
+    "attractiveness_points": 0.0,
+    "coefficient_integer": 0,
+    "orientation_symmetric": true,
+    "pair_id": "COBR__COLO",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 1
+  },
+  {
+    "attractiveness_points": 0.0825,
+    "coefficient_integer": 66,
+    "orientation_symmetric": true,
+    "pair_id": "COBR__COLO",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 2
+  },
+  {
+    "attractiveness_points": 0.165,
+    "coefficient_integer": 132,
+    "orientation_symmetric": true,
+    "pair_id": "COBR__COLO",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 3
+  },
+  {
+    "attractiveness_points": 0.2475,
+    "coefficient_integer": 198,
+    "orientation_symmetric": true,
+    "pair_id": "COBR__COLO",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 4
+  },
+  {
+    "attractiveness_points": 0.33,
+    "coefficient_integer": 264,
+    "orientation_symmetric": true,
+    "pair_id": "COBR__COLO",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 5
+  },
+  {
+    "attractiveness_points": 0.4125,
+    "coefficient_integer": 330,
+    "orientation_symmetric": true,
+    "pair_id": "COBR__COLO",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 6
+  },
+  {
+    "attractiveness_points": 0.495,
+    "coefficient_integer": 396,
+    "orientation_symmetric": true,
+    "pair_id": "COBR__COLO",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 7
+  },
+  {
+    "attractiveness_points": 0.5775,
+    "coefficient_integer": 462,
+    "orientation_symmetric": true,
+    "pair_id": "COBR__COLO",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 8
+  },
+  {
+    "attractiveness_points": 0.66,
+    "coefficient_integer": 528,
+    "orientation_symmetric": true,
+    "pair_id": "COBR__COLO",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 9
+  },
+  {
+    "attractiveness_points": 0.0,
+    "coefficient_integer": 0,
+    "orientation_symmetric": true,
+    "pair_id": "COBR__UCHI",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 1
+  },
+  {
+    "attractiveness_points": 0.095,
+    "coefficient_integer": 76,
+    "orientation_symmetric": true,
+    "pair_id": "COBR__UCHI",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 2
+  },
+  {
+    "attractiveness_points": 0.19,
+    "coefficient_integer": 152,
+    "orientation_symmetric": true,
+    "pair_id": "COBR__UCHI",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 3
+  },
+  {
+    "attractiveness_points": 0.285,
+    "coefficient_integer": 228,
+    "orientation_symmetric": true,
+    "pair_id": "COBR__UCHI",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 4
+  },
+  {
+    "attractiveness_points": 0.38,
+    "coefficient_integer": 304,
+    "orientation_symmetric": true,
+    "pair_id": "COBR__UCHI",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 5
+  },
+  {
+    "attractiveness_points": 0.475,
+    "coefficient_integer": 380,
+    "orientation_symmetric": true,
+    "pair_id": "COBR__UCHI",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 6
+  },
+  {
+    "attractiveness_points": 0.57,
+    "coefficient_integer": 456,
+    "orientation_symmetric": true,
+    "pair_id": "COBR__UCHI",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 7
+  },
+  {
+    "attractiveness_points": 0.665,
+    "coefficient_integer": 532,
+    "orientation_symmetric": true,
+    "pair_id": "COBR__UCHI",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 8
+  },
+  {
+    "attractiveness_points": 0.76,
+    "coefficient_integer": 608,
+    "orientation_symmetric": true,
+    "pair_id": "COBR__UCHI",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 9
+  },
+  {
+    "attractiveness_points": 0.0,
+    "coefficient_integer": 0,
+    "orientation_symmetric": true,
+    "pair_id": "COBR__UCAT",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 1
+  },
+  {
+    "attractiveness_points": 0.08875,
+    "coefficient_integer": 71,
+    "orientation_symmetric": true,
+    "pair_id": "COBR__UCAT",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 2
+  },
+  {
+    "attractiveness_points": 0.1775,
+    "coefficient_integer": 142,
+    "orientation_symmetric": true,
+    "pair_id": "COBR__UCAT",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 3
+  },
+  {
+    "attractiveness_points": 0.26625,
+    "coefficient_integer": 213,
+    "orientation_symmetric": true,
+    "pair_id": "COBR__UCAT",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 4
+  },
+  {
+    "attractiveness_points": 0.355,
+    "coefficient_integer": 284,
+    "orientation_symmetric": true,
+    "pair_id": "COBR__UCAT",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 5
+  },
+  {
+    "attractiveness_points": 0.44375,
+    "coefficient_integer": 355,
+    "orientation_symmetric": true,
+    "pair_id": "COBR__UCAT",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 6
+  },
+  {
+    "attractiveness_points": 0.5325,
+    "coefficient_integer": 426,
+    "orientation_symmetric": true,
+    "pair_id": "COBR__UCAT",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 7
+  },
+  {
+    "attractiveness_points": 0.62125,
+    "coefficient_integer": 497,
+    "orientation_symmetric": true,
+    "pair_id": "COBR__UCAT",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 8
+  },
+  {
+    "attractiveness_points": 0.71,
+    "coefficient_integer": 568,
+    "orientation_symmetric": true,
+    "pair_id": "COBR__UCAT",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 9
+  },
+  {
+    "attractiveness_points": 0.0,
+    "coefficient_integer": 0,
+    "orientation_symmetric": true,
+    "pair_id": "COBR__HUAC",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 1
+  },
+  {
+    "attractiveness_points": 0.1175,
+    "coefficient_integer": 94,
+    "orientation_symmetric": true,
+    "pair_id": "COBR__HUAC",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 2
+  },
+  {
+    "attractiveness_points": 0.235,
+    "coefficient_integer": 188,
+    "orientation_symmetric": true,
+    "pair_id": "COBR__HUAC",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 3
+  },
+  {
+    "attractiveness_points": 0.3525,
+    "coefficient_integer": 282,
+    "orientation_symmetric": true,
+    "pair_id": "COBR__HUAC",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 4
+  },
+  {
+    "attractiveness_points": 0.47,
+    "coefficient_integer": 376,
+    "orientation_symmetric": true,
+    "pair_id": "COBR__HUAC",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 5
+  },
+  {
+    "attractiveness_points": 0.5875,
+    "coefficient_integer": 470,
+    "orientation_symmetric": true,
+    "pair_id": "COBR__HUAC",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 6
+  },
+  {
+    "attractiveness_points": 0.705,
+    "coefficient_integer": 564,
+    "orientation_symmetric": true,
+    "pair_id": "COBR__HUAC",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 7
+  },
+  {
+    "attractiveness_points": 0.8225,
+    "coefficient_integer": 658,
+    "orientation_symmetric": true,
+    "pair_id": "COBR__HUAC",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 8
+  },
+  {
+    "attractiveness_points": 0.94,
+    "coefficient_integer": 752,
+    "orientation_symmetric": true,
+    "pair_id": "COBR__HUAC",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 9
+  },
+  {
+    "attractiveness_points": 0.0,
+    "coefficient_integer": 0,
+    "orientation_symmetric": true,
+    "pair_id": "COBR__PMON",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 1
+  },
+  {
+    "attractiveness_points": 0.11,
+    "coefficient_integer": 88,
+    "orientation_symmetric": true,
+    "pair_id": "COBR__PMON",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 2
+  },
+  {
+    "attractiveness_points": 0.22,
+    "coefficient_integer": 176,
+    "orientation_symmetric": true,
+    "pair_id": "COBR__PMON",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 3
+  },
+  {
+    "attractiveness_points": 0.33,
+    "coefficient_integer": 264,
+    "orientation_symmetric": true,
+    "pair_id": "COBR__PMON",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 4
+  },
+  {
+    "attractiveness_points": 0.44,
+    "coefficient_integer": 352,
+    "orientation_symmetric": true,
+    "pair_id": "COBR__PMON",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 5
+  },
+  {
+    "attractiveness_points": 0.55,
+    "coefficient_integer": 440,
+    "orientation_symmetric": true,
+    "pair_id": "COBR__PMON",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 6
+  },
+  {
+    "attractiveness_points": 0.66,
+    "coefficient_integer": 528,
+    "orientation_symmetric": true,
+    "pair_id": "COBR__PMON",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 7
+  },
+  {
+    "attractiveness_points": 0.77,
+    "coefficient_integer": 616,
+    "orientation_symmetric": true,
+    "pair_id": "COBR__PMON",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 8
+  },
+  {
+    "attractiveness_points": 0.88,
+    "coefficient_integer": 704,
+    "orientation_symmetric": true,
+    "pair_id": "COBR__PMON",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 9
+  },
+  {
+    "attractiveness_points": 0.0,
+    "coefficient_integer": 0,
+    "orientation_symmetric": true,
+    "pair_id": "ANTO__CSAL",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 1
+  },
+  {
+    "attractiveness_points": 0.095,
+    "coefficient_integer": 76,
+    "orientation_symmetric": true,
+    "pair_id": "ANTO__CSAL",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 2
+  },
+  {
+    "attractiveness_points": 0.19,
+    "coefficient_integer": 152,
+    "orientation_symmetric": true,
+    "pair_id": "ANTO__CSAL",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 3
+  },
+  {
+    "attractiveness_points": 0.285,
+    "coefficient_integer": 228,
+    "orientation_symmetric": true,
+    "pair_id": "ANTO__CSAL",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 4
+  },
+  {
+    "attractiveness_points": 0.38,
+    "coefficient_integer": 304,
+    "orientation_symmetric": true,
+    "pair_id": "ANTO__CSAL",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 5
+  },
+  {
+    "attractiveness_points": 0.475,
+    "coefficient_integer": 380,
+    "orientation_symmetric": true,
+    "pair_id": "ANTO__CSAL",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 6
+  },
+  {
+    "attractiveness_points": 0.57,
+    "coefficient_integer": 456,
+    "orientation_symmetric": true,
+    "pair_id": "ANTO__CSAL",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 7
+  },
+  {
+    "attractiveness_points": 0.665,
+    "coefficient_integer": 532,
+    "orientation_symmetric": true,
+    "pair_id": "ANTO__CSAL",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 8
+  },
+  {
+    "attractiveness_points": 0.76,
+    "coefficient_integer": 608,
+    "orientation_symmetric": true,
+    "pair_id": "ANTO__CSAL",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 9
+  },
+  {
+    "attractiveness_points": 0.0,
+    "coefficient_integer": 0,
+    "orientation_symmetric": true,
+    "pair_id": "ANTO__COQU",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 1
+  },
+  {
+    "attractiveness_points": 0.0875,
+    "coefficient_integer": 70,
+    "orientation_symmetric": true,
+    "pair_id": "ANTO__COQU",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 2
+  },
+  {
+    "attractiveness_points": 0.175,
+    "coefficient_integer": 140,
+    "orientation_symmetric": true,
+    "pair_id": "ANTO__COQU",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 3
+  },
+  {
+    "attractiveness_points": 0.2625,
+    "coefficient_integer": 210,
+    "orientation_symmetric": true,
+    "pair_id": "ANTO__COQU",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 4
+  },
+  {
+    "attractiveness_points": 0.35,
+    "coefficient_integer": 280,
+    "orientation_symmetric": true,
+    "pair_id": "ANTO__COQU",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 5
+  },
+  {
+    "attractiveness_points": 0.4375,
+    "coefficient_integer": 350,
+    "orientation_symmetric": true,
+    "pair_id": "ANTO__COQU",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 6
+  },
+  {
+    "attractiveness_points": 0.525,
+    "coefficient_integer": 420,
+    "orientation_symmetric": true,
+    "pair_id": "ANTO__COQU",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 7
+  },
+  {
+    "attractiveness_points": 0.6125,
+    "coefficient_integer": 490,
+    "orientation_symmetric": true,
+    "pair_id": "ANTO__COQU",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 8
+  },
+  {
+    "attractiveness_points": 0.7,
+    "coefficient_integer": 560,
+    "orientation_symmetric": true,
+    "pair_id": "ANTO__COQU",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 9
+  },
+  {
+    "attractiveness_points": 0.0,
+    "coefficient_integer": 0,
+    "orientation_symmetric": true,
+    "pair_id": "ANTO__COLO",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 1
+  },
+  {
+    "attractiveness_points": 0.06,
+    "coefficient_integer": 48,
+    "orientation_symmetric": true,
+    "pair_id": "ANTO__COLO",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 2
+  },
+  {
+    "attractiveness_points": 0.12,
+    "coefficient_integer": 96,
+    "orientation_symmetric": true,
+    "pair_id": "ANTO__COLO",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 3
+  },
+  {
+    "attractiveness_points": 0.18,
+    "coefficient_integer": 144,
+    "orientation_symmetric": true,
+    "pair_id": "ANTO__COLO",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 4
+  },
+  {
+    "attractiveness_points": 0.24,
+    "coefficient_integer": 192,
+    "orientation_symmetric": true,
+    "pair_id": "ANTO__COLO",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 5
+  },
+  {
+    "attractiveness_points": 0.3,
+    "coefficient_integer": 240,
+    "orientation_symmetric": true,
+    "pair_id": "ANTO__COLO",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 6
+  },
+  {
+    "attractiveness_points": 0.36,
+    "coefficient_integer": 288,
+    "orientation_symmetric": true,
+    "pair_id": "ANTO__COLO",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 7
+  },
+  {
+    "attractiveness_points": 0.42,
+    "coefficient_integer": 336,
+    "orientation_symmetric": true,
+    "pair_id": "ANTO__COLO",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 8
+  },
+  {
+    "attractiveness_points": 0.48,
+    "coefficient_integer": 384,
+    "orientation_symmetric": true,
+    "pair_id": "ANTO__COLO",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 9
+  },
+  {
+    "attractiveness_points": 0.0,
+    "coefficient_integer": 0,
+    "orientation_symmetric": true,
+    "pair_id": "ANTO__UCHI",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 1
+  },
+  {
+    "attractiveness_points": 0.0725,
+    "coefficient_integer": 58,
+    "orientation_symmetric": true,
+    "pair_id": "ANTO__UCHI",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 2
+  },
+  {
+    "attractiveness_points": 0.145,
+    "coefficient_integer": 116,
+    "orientation_symmetric": true,
+    "pair_id": "ANTO__UCHI",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 3
+  },
+  {
+    "attractiveness_points": 0.2175,
+    "coefficient_integer": 174,
+    "orientation_symmetric": true,
+    "pair_id": "ANTO__UCHI",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 4
+  },
+  {
+    "attractiveness_points": 0.29,
+    "coefficient_integer": 232,
+    "orientation_symmetric": true,
+    "pair_id": "ANTO__UCHI",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 5
+  },
+  {
+    "attractiveness_points": 0.3625,
+    "coefficient_integer": 290,
+    "orientation_symmetric": true,
+    "pair_id": "ANTO__UCHI",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 6
+  },
+  {
+    "attractiveness_points": 0.435,
+    "coefficient_integer": 348,
+    "orientation_symmetric": true,
+    "pair_id": "ANTO__UCHI",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 7
+  },
+  {
+    "attractiveness_points": 0.5075,
+    "coefficient_integer": 406,
+    "orientation_symmetric": true,
+    "pair_id": "ANTO__UCHI",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 8
+  },
+  {
+    "attractiveness_points": 0.58,
+    "coefficient_integer": 464,
+    "orientation_symmetric": true,
+    "pair_id": "ANTO__UCHI",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 9
+  },
+  {
+    "attractiveness_points": 0.0,
+    "coefficient_integer": 0,
+    "orientation_symmetric": true,
+    "pair_id": "ANTO__UCAT",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 1
+  },
+  {
+    "attractiveness_points": 0.06625,
+    "coefficient_integer": 53,
+    "orientation_symmetric": true,
+    "pair_id": "ANTO__UCAT",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 2
+  },
+  {
+    "attractiveness_points": 0.1325,
+    "coefficient_integer": 106,
+    "orientation_symmetric": true,
+    "pair_id": "ANTO__UCAT",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 3
+  },
+  {
+    "attractiveness_points": 0.19875,
+    "coefficient_integer": 159,
+    "orientation_symmetric": true,
+    "pair_id": "ANTO__UCAT",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 4
+  },
+  {
+    "attractiveness_points": 0.265,
+    "coefficient_integer": 212,
+    "orientation_symmetric": true,
+    "pair_id": "ANTO__UCAT",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 5
+  },
+  {
+    "attractiveness_points": 0.33125,
+    "coefficient_integer": 265,
+    "orientation_symmetric": true,
+    "pair_id": "ANTO__UCAT",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 6
+  },
+  {
+    "attractiveness_points": 0.3975,
+    "coefficient_integer": 318,
+    "orientation_symmetric": true,
+    "pair_id": "ANTO__UCAT",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 7
+  },
+  {
+    "attractiveness_points": 0.46375,
+    "coefficient_integer": 371,
+    "orientation_symmetric": true,
+    "pair_id": "ANTO__UCAT",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 8
+  },
+  {
+    "attractiveness_points": 0.53,
+    "coefficient_integer": 424,
+    "orientation_symmetric": true,
+    "pair_id": "ANTO__UCAT",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 9
+  },
+  {
+    "attractiveness_points": 0.0,
+    "coefficient_integer": 0,
+    "orientation_symmetric": true,
+    "pair_id": "ANTO__HUAC",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 1
+  },
+  {
+    "attractiveness_points": 0.11,
+    "coefficient_integer": 88,
+    "orientation_symmetric": true,
+    "pair_id": "ANTO__HUAC",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 2
+  },
+  {
+    "attractiveness_points": 0.22,
+    "coefficient_integer": 176,
+    "orientation_symmetric": true,
+    "pair_id": "ANTO__HUAC",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 3
+  },
+  {
+    "attractiveness_points": 0.33,
+    "coefficient_integer": 264,
+    "orientation_symmetric": true,
+    "pair_id": "ANTO__HUAC",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 4
+  },
+  {
+    "attractiveness_points": 0.44,
+    "coefficient_integer": 352,
+    "orientation_symmetric": true,
+    "pair_id": "ANTO__HUAC",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 5
+  },
+  {
+    "attractiveness_points": 0.55,
+    "coefficient_integer": 440,
+    "orientation_symmetric": true,
+    "pair_id": "ANTO__HUAC",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 6
+  },
+  {
+    "attractiveness_points": 0.66,
+    "coefficient_integer": 528,
+    "orientation_symmetric": true,
+    "pair_id": "ANTO__HUAC",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 7
+  },
+  {
+    "attractiveness_points": 0.77,
+    "coefficient_integer": 616,
+    "orientation_symmetric": true,
+    "pair_id": "ANTO__HUAC",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 8
+  },
+  {
+    "attractiveness_points": 0.88,
+    "coefficient_integer": 704,
+    "orientation_symmetric": true,
+    "pair_id": "ANTO__HUAC",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 9
+  },
+  {
+    "attractiveness_points": 0.0,
+    "coefficient_integer": 0,
+    "orientation_symmetric": true,
+    "pair_id": "ANTO__PMON",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 1
+  },
+  {
+    "attractiveness_points": 0.1175,
+    "coefficient_integer": 94,
+    "orientation_symmetric": true,
+    "pair_id": "ANTO__PMON",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 2
+  },
+  {
+    "attractiveness_points": 0.235,
+    "coefficient_integer": 188,
+    "orientation_symmetric": true,
+    "pair_id": "ANTO__PMON",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 3
+  },
+  {
+    "attractiveness_points": 0.3525,
+    "coefficient_integer": 282,
+    "orientation_symmetric": true,
+    "pair_id": "ANTO__PMON",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 4
+  },
+  {
+    "attractiveness_points": 0.47,
+    "coefficient_integer": 376,
+    "orientation_symmetric": true,
+    "pair_id": "ANTO__PMON",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 5
+  },
+  {
+    "attractiveness_points": 0.5875,
+    "coefficient_integer": 470,
+    "orientation_symmetric": true,
+    "pair_id": "ANTO__PMON",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 6
+  },
+  {
+    "attractiveness_points": 0.705,
+    "coefficient_integer": 564,
+    "orientation_symmetric": true,
+    "pair_id": "ANTO__PMON",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 7
+  },
+  {
+    "attractiveness_points": 0.8225,
+    "coefficient_integer": 658,
+    "orientation_symmetric": true,
+    "pair_id": "ANTO__PMON",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 8
+  },
+  {
+    "attractiveness_points": 0.94,
+    "coefficient_integer": 752,
+    "orientation_symmetric": true,
+    "pair_id": "ANTO__PMON",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 9
+  },
+  {
+    "attractiveness_points": 0.0,
+    "coefficient_integer": 0,
+    "orientation_symmetric": true,
+    "pair_id": "CSAL__COQU",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 1
+  },
+  {
+    "attractiveness_points": 0.1175,
+    "coefficient_integer": 94,
+    "orientation_symmetric": true,
+    "pair_id": "CSAL__COQU",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 2
+  },
+  {
+    "attractiveness_points": 0.235,
+    "coefficient_integer": 188,
+    "orientation_symmetric": true,
+    "pair_id": "CSAL__COQU",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 3
+  },
+  {
+    "attractiveness_points": 0.3525,
+    "coefficient_integer": 282,
+    "orientation_symmetric": true,
+    "pair_id": "CSAL__COQU",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 4
+  },
+  {
+    "attractiveness_points": 0.47,
+    "coefficient_integer": 376,
+    "orientation_symmetric": true,
+    "pair_id": "CSAL__COQU",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 5
+  },
+  {
+    "attractiveness_points": 0.5875,
+    "coefficient_integer": 470,
+    "orientation_symmetric": true,
+    "pair_id": "CSAL__COQU",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 6
+  },
+  {
+    "attractiveness_points": 0.705,
+    "coefficient_integer": 564,
+    "orientation_symmetric": true,
+    "pair_id": "CSAL__COQU",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 7
+  },
+  {
+    "attractiveness_points": 0.8225,
+    "coefficient_integer": 658,
+    "orientation_symmetric": true,
+    "pair_id": "CSAL__COQU",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 8
+  },
+  {
+    "attractiveness_points": 0.94,
+    "coefficient_integer": 752,
+    "orientation_symmetric": true,
+    "pair_id": "CSAL__COQU",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 9
+  },
+  {
+    "attractiveness_points": 0.0,
+    "coefficient_integer": 0,
+    "orientation_symmetric": true,
+    "pair_id": "CSAL__COLO",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 1
+  },
+  {
+    "attractiveness_points": 0.09,
+    "coefficient_integer": 72,
+    "orientation_symmetric": true,
+    "pair_id": "CSAL__COLO",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 2
+  },
+  {
+    "attractiveness_points": 0.18,
+    "coefficient_integer": 144,
+    "orientation_symmetric": true,
+    "pair_id": "CSAL__COLO",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 3
+  },
+  {
+    "attractiveness_points": 0.27,
+    "coefficient_integer": 216,
+    "orientation_symmetric": true,
+    "pair_id": "CSAL__COLO",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 4
+  },
+  {
+    "attractiveness_points": 0.36,
+    "coefficient_integer": 288,
+    "orientation_symmetric": true,
+    "pair_id": "CSAL__COLO",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 5
+  },
+  {
+    "attractiveness_points": 0.45,
+    "coefficient_integer": 360,
+    "orientation_symmetric": true,
+    "pair_id": "CSAL__COLO",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 6
+  },
+  {
+    "attractiveness_points": 0.54,
+    "coefficient_integer": 432,
+    "orientation_symmetric": true,
+    "pair_id": "CSAL__COLO",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 7
+  },
+  {
+    "attractiveness_points": 0.63,
+    "coefficient_integer": 504,
+    "orientation_symmetric": true,
+    "pair_id": "CSAL__COLO",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 8
+  },
+  {
+    "attractiveness_points": 0.72,
+    "coefficient_integer": 576,
+    "orientation_symmetric": true,
+    "pair_id": "CSAL__COLO",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 9
+  },
+  {
+    "attractiveness_points": 0.0,
+    "coefficient_integer": 0,
+    "orientation_symmetric": true,
+    "pair_id": "CSAL__UCHI",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 1
+  },
+  {
+    "attractiveness_points": 0.1025,
+    "coefficient_integer": 82,
+    "orientation_symmetric": true,
+    "pair_id": "CSAL__UCHI",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 2
+  },
+  {
+    "attractiveness_points": 0.205,
+    "coefficient_integer": 164,
+    "orientation_symmetric": true,
+    "pair_id": "CSAL__UCHI",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 3
+  },
+  {
+    "attractiveness_points": 0.3075,
+    "coefficient_integer": 246,
+    "orientation_symmetric": true,
+    "pair_id": "CSAL__UCHI",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 4
+  },
+  {
+    "attractiveness_points": 0.41,
+    "coefficient_integer": 328,
+    "orientation_symmetric": true,
+    "pair_id": "CSAL__UCHI",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 5
+  },
+  {
+    "attractiveness_points": 0.5125,
+    "coefficient_integer": 410,
+    "orientation_symmetric": true,
+    "pair_id": "CSAL__UCHI",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 6
+  },
+  {
+    "attractiveness_points": 0.615,
+    "coefficient_integer": 492,
+    "orientation_symmetric": true,
+    "pair_id": "CSAL__UCHI",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 7
+  },
+  {
+    "attractiveness_points": 0.7175,
+    "coefficient_integer": 574,
+    "orientation_symmetric": true,
+    "pair_id": "CSAL__UCHI",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 8
+  },
+  {
+    "attractiveness_points": 0.82,
+    "coefficient_integer": 656,
+    "orientation_symmetric": true,
+    "pair_id": "CSAL__UCHI",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 9
+  },
+  {
+    "attractiveness_points": 0.0,
+    "coefficient_integer": 0,
+    "orientation_symmetric": true,
+    "pair_id": "CSAL__UCAT",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 1
+  },
+  {
+    "attractiveness_points": 0.09625,
+    "coefficient_integer": 77,
+    "orientation_symmetric": true,
+    "pair_id": "CSAL__UCAT",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 2
+  },
+  {
+    "attractiveness_points": 0.1925,
+    "coefficient_integer": 154,
+    "orientation_symmetric": true,
+    "pair_id": "CSAL__UCAT",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 3
+  },
+  {
+    "attractiveness_points": 0.28875,
+    "coefficient_integer": 231,
+    "orientation_symmetric": true,
+    "pair_id": "CSAL__UCAT",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 4
+  },
+  {
+    "attractiveness_points": 0.385,
+    "coefficient_integer": 308,
+    "orientation_symmetric": true,
+    "pair_id": "CSAL__UCAT",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 5
+  },
+  {
+    "attractiveness_points": 0.48125,
+    "coefficient_integer": 385,
+    "orientation_symmetric": true,
+    "pair_id": "CSAL__UCAT",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 6
+  },
+  {
+    "attractiveness_points": 0.5775,
+    "coefficient_integer": 462,
+    "orientation_symmetric": true,
+    "pair_id": "CSAL__UCAT",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 7
+  },
+  {
+    "attractiveness_points": 0.67375,
+    "coefficient_integer": 539,
+    "orientation_symmetric": true,
+    "pair_id": "CSAL__UCAT",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 8
+  },
+  {
+    "attractiveness_points": 0.77,
+    "coefficient_integer": 616,
+    "orientation_symmetric": true,
+    "pair_id": "CSAL__UCAT",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 9
+  },
+  {
+    "attractiveness_points": 0.0,
+    "coefficient_integer": 0,
+    "orientation_symmetric": true,
+    "pair_id": "CSAL__HUAC",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 1
+  },
+  {
+    "attractiveness_points": 0.11,
+    "coefficient_integer": 88,
+    "orientation_symmetric": true,
+    "pair_id": "CSAL__HUAC",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 2
+  },
+  {
+    "attractiveness_points": 0.22,
+    "coefficient_integer": 176,
+    "orientation_symmetric": true,
+    "pair_id": "CSAL__HUAC",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 3
+  },
+  {
+    "attractiveness_points": 0.33,
+    "coefficient_integer": 264,
+    "orientation_symmetric": true,
+    "pair_id": "CSAL__HUAC",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 4
+  },
+  {
+    "attractiveness_points": 0.44,
+    "coefficient_integer": 352,
+    "orientation_symmetric": true,
+    "pair_id": "CSAL__HUAC",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 5
+  },
+  {
+    "attractiveness_points": 0.55,
+    "coefficient_integer": 440,
+    "orientation_symmetric": true,
+    "pair_id": "CSAL__HUAC",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 6
+  },
+  {
+    "attractiveness_points": 0.66,
+    "coefficient_integer": 528,
+    "orientation_symmetric": true,
+    "pair_id": "CSAL__HUAC",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 7
+  },
+  {
+    "attractiveness_points": 0.77,
+    "coefficient_integer": 616,
+    "orientation_symmetric": true,
+    "pair_id": "CSAL__HUAC",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 8
+  },
+  {
+    "attractiveness_points": 0.88,
+    "coefficient_integer": 704,
+    "orientation_symmetric": true,
+    "pair_id": "CSAL__HUAC",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 9
+  },
+  {
+    "attractiveness_points": 0.0,
+    "coefficient_integer": 0,
+    "orientation_symmetric": true,
+    "pair_id": "CSAL__PMON",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 1
+  },
+  {
+    "attractiveness_points": 0.1025,
+    "coefficient_integer": 82,
+    "orientation_symmetric": true,
+    "pair_id": "CSAL__PMON",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 2
+  },
+  {
+    "attractiveness_points": 0.205,
+    "coefficient_integer": 164,
+    "orientation_symmetric": true,
+    "pair_id": "CSAL__PMON",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 3
+  },
+  {
+    "attractiveness_points": 0.3075,
+    "coefficient_integer": 246,
+    "orientation_symmetric": true,
+    "pair_id": "CSAL__PMON",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 4
+  },
+  {
+    "attractiveness_points": 0.41,
+    "coefficient_integer": 328,
+    "orientation_symmetric": true,
+    "pair_id": "CSAL__PMON",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 5
+  },
+  {
+    "attractiveness_points": 0.5125,
+    "coefficient_integer": 410,
+    "orientation_symmetric": true,
+    "pair_id": "CSAL__PMON",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 6
+  },
+  {
+    "attractiveness_points": 0.615,
+    "coefficient_integer": 492,
+    "orientation_symmetric": true,
+    "pair_id": "CSAL__PMON",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 7
+  },
+  {
+    "attractiveness_points": 0.7175,
+    "coefficient_integer": 574,
+    "orientation_symmetric": true,
+    "pair_id": "CSAL__PMON",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 8
+  },
+  {
+    "attractiveness_points": 0.82,
+    "coefficient_integer": 656,
+    "orientation_symmetric": true,
+    "pair_id": "CSAL__PMON",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 9
+  },
+  {
+    "attractiveness_points": 0.0,
+    "coefficient_integer": 0,
+    "orientation_symmetric": true,
+    "pair_id": "COQU__COLO",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 1
+  },
+  {
+    "attractiveness_points": 0.0975,
+    "coefficient_integer": 78,
+    "orientation_symmetric": true,
+    "pair_id": "COQU__COLO",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 2
+  },
+  {
+    "attractiveness_points": 0.195,
+    "coefficient_integer": 156,
+    "orientation_symmetric": true,
+    "pair_id": "COQU__COLO",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 3
+  },
+  {
+    "attractiveness_points": 0.2925,
+    "coefficient_integer": 234,
+    "orientation_symmetric": true,
+    "pair_id": "COQU__COLO",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 4
+  },
+  {
+    "attractiveness_points": 0.39,
+    "coefficient_integer": 312,
+    "orientation_symmetric": true,
+    "pair_id": "COQU__COLO",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 5
+  },
+  {
+    "attractiveness_points": 0.4875,
+    "coefficient_integer": 390,
+    "orientation_symmetric": true,
+    "pair_id": "COQU__COLO",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 6
+  },
+  {
+    "attractiveness_points": 0.585,
+    "coefficient_integer": 468,
+    "orientation_symmetric": true,
+    "pair_id": "COQU__COLO",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 7
+  },
+  {
+    "attractiveness_points": 0.6825,
+    "coefficient_integer": 546,
+    "orientation_symmetric": true,
+    "pair_id": "COQU__COLO",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 8
+  },
+  {
+    "attractiveness_points": 0.78,
+    "coefficient_integer": 624,
+    "orientation_symmetric": true,
+    "pair_id": "COQU__COLO",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 9
+  },
+  {
+    "attractiveness_points": 0.0,
+    "coefficient_integer": 0,
+    "orientation_symmetric": true,
+    "pair_id": "COQU__UCHI",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 1
+  },
+  {
+    "attractiveness_points": 0.11,
+    "coefficient_integer": 88,
+    "orientation_symmetric": true,
+    "pair_id": "COQU__UCHI",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 2
+  },
+  {
+    "attractiveness_points": 0.22,
+    "coefficient_integer": 176,
+    "orientation_symmetric": true,
+    "pair_id": "COQU__UCHI",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 3
+  },
+  {
+    "attractiveness_points": 0.33,
+    "coefficient_integer": 264,
+    "orientation_symmetric": true,
+    "pair_id": "COQU__UCHI",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 4
+  },
+  {
+    "attractiveness_points": 0.44,
+    "coefficient_integer": 352,
+    "orientation_symmetric": true,
+    "pair_id": "COQU__UCHI",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 5
+  },
+  {
+    "attractiveness_points": 0.55,
+    "coefficient_integer": 440,
+    "orientation_symmetric": true,
+    "pair_id": "COQU__UCHI",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 6
+  },
+  {
+    "attractiveness_points": 0.66,
+    "coefficient_integer": 528,
+    "orientation_symmetric": true,
+    "pair_id": "COQU__UCHI",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 7
+  },
+  {
+    "attractiveness_points": 0.77,
+    "coefficient_integer": 616,
+    "orientation_symmetric": true,
+    "pair_id": "COQU__UCHI",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 8
+  },
+  {
+    "attractiveness_points": 0.88,
+    "coefficient_integer": 704,
+    "orientation_symmetric": true,
+    "pair_id": "COQU__UCHI",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 9
+  },
+  {
+    "attractiveness_points": 0.0,
+    "coefficient_integer": 0,
+    "orientation_symmetric": true,
+    "pair_id": "COQU__UCAT",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 1
+  },
+  {
+    "attractiveness_points": 0.10375,
+    "coefficient_integer": 83,
+    "orientation_symmetric": true,
+    "pair_id": "COQU__UCAT",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 2
+  },
+  {
+    "attractiveness_points": 0.2075,
+    "coefficient_integer": 166,
+    "orientation_symmetric": true,
+    "pair_id": "COQU__UCAT",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 3
+  },
+  {
+    "attractiveness_points": 0.31125,
+    "coefficient_integer": 249,
+    "orientation_symmetric": true,
+    "pair_id": "COQU__UCAT",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 4
+  },
+  {
+    "attractiveness_points": 0.415,
+    "coefficient_integer": 332,
+    "orientation_symmetric": true,
+    "pair_id": "COQU__UCAT",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 5
+  },
+  {
+    "attractiveness_points": 0.51875,
+    "coefficient_integer": 415,
+    "orientation_symmetric": true,
+    "pair_id": "COQU__UCAT",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 6
+  },
+  {
+    "attractiveness_points": 0.6225,
+    "coefficient_integer": 498,
+    "orientation_symmetric": true,
+    "pair_id": "COQU__UCAT",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 7
+  },
+  {
+    "attractiveness_points": 0.72625,
+    "coefficient_integer": 581,
+    "orientation_symmetric": true,
+    "pair_id": "COQU__UCAT",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 8
+  },
+  {
+    "attractiveness_points": 0.83,
+    "coefficient_integer": 664,
+    "orientation_symmetric": true,
+    "pair_id": "COQU__UCAT",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 9
+  },
+  {
+    "attractiveness_points": 0.0,
+    "coefficient_integer": 0,
+    "orientation_symmetric": true,
+    "pair_id": "COQU__HUAC",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 1
+  },
+  {
+    "attractiveness_points": 0.1025,
+    "coefficient_integer": 82,
+    "orientation_symmetric": true,
+    "pair_id": "COQU__HUAC",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 2
+  },
+  {
+    "attractiveness_points": 0.205,
+    "coefficient_integer": 164,
+    "orientation_symmetric": true,
+    "pair_id": "COQU__HUAC",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 3
+  },
+  {
+    "attractiveness_points": 0.3075,
+    "coefficient_integer": 246,
+    "orientation_symmetric": true,
+    "pair_id": "COQU__HUAC",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 4
+  },
+  {
+    "attractiveness_points": 0.41,
+    "coefficient_integer": 328,
+    "orientation_symmetric": true,
+    "pair_id": "COQU__HUAC",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 5
+  },
+  {
+    "attractiveness_points": 0.5125,
+    "coefficient_integer": 410,
+    "orientation_symmetric": true,
+    "pair_id": "COQU__HUAC",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 6
+  },
+  {
+    "attractiveness_points": 0.615,
+    "coefficient_integer": 492,
+    "orientation_symmetric": true,
+    "pair_id": "COQU__HUAC",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 7
+  },
+  {
+    "attractiveness_points": 0.7175,
+    "coefficient_integer": 574,
+    "orientation_symmetric": true,
+    "pair_id": "COQU__HUAC",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 8
+  },
+  {
+    "attractiveness_points": 0.82,
+    "coefficient_integer": 656,
+    "orientation_symmetric": true,
+    "pair_id": "COQU__HUAC",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 9
+  },
+  {
+    "attractiveness_points": 0.0,
+    "coefficient_integer": 0,
+    "orientation_symmetric": true,
+    "pair_id": "COQU__PMON",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 1
+  },
+  {
+    "attractiveness_points": 0.095,
+    "coefficient_integer": 76,
+    "orientation_symmetric": true,
+    "pair_id": "COQU__PMON",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 2
+  },
+  {
+    "attractiveness_points": 0.19,
+    "coefficient_integer": 152,
+    "orientation_symmetric": true,
+    "pair_id": "COQU__PMON",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 3
+  },
+  {
+    "attractiveness_points": 0.285,
+    "coefficient_integer": 228,
+    "orientation_symmetric": true,
+    "pair_id": "COQU__PMON",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 4
+  },
+  {
+    "attractiveness_points": 0.38,
+    "coefficient_integer": 304,
+    "orientation_symmetric": true,
+    "pair_id": "COQU__PMON",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 5
+  },
+  {
+    "attractiveness_points": 0.475,
+    "coefficient_integer": 380,
+    "orientation_symmetric": true,
+    "pair_id": "COQU__PMON",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 6
+  },
+  {
+    "attractiveness_points": 0.57,
+    "coefficient_integer": 456,
+    "orientation_symmetric": true,
+    "pair_id": "COQU__PMON",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 7
+  },
+  {
+    "attractiveness_points": 0.665,
+    "coefficient_integer": 532,
+    "orientation_symmetric": true,
+    "pair_id": "COQU__PMON",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 8
+  },
+  {
+    "attractiveness_points": 0.76,
+    "coefficient_integer": 608,
+    "orientation_symmetric": true,
+    "pair_id": "COQU__PMON",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 9
+  },
+  {
+    "attractiveness_points": 0.0,
+    "coefficient_integer": 0,
+    "orientation_symmetric": true,
+    "pair_id": "COLO__UCHI",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 1
+  },
+  {
+    "attractiveness_points": 0.3625,
+    "coefficient_integer": 290,
+    "orientation_symmetric": true,
+    "pair_id": "COLO__UCHI",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 2
+  },
+  {
+    "attractiveness_points": 0.725,
+    "coefficient_integer": 580,
+    "orientation_symmetric": true,
+    "pair_id": "COLO__UCHI",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 3
+  },
+  {
+    "attractiveness_points": 1.0875,
+    "coefficient_integer": 870,
+    "orientation_symmetric": true,
+    "pair_id": "COLO__UCHI",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 4
+  },
+  {
+    "attractiveness_points": 1.45,
+    "coefficient_integer": 1160,
+    "orientation_symmetric": true,
+    "pair_id": "COLO__UCHI",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 5
+  },
+  {
+    "attractiveness_points": 1.8125,
+    "coefficient_integer": 1450,
+    "orientation_symmetric": true,
+    "pair_id": "COLO__UCHI",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 6
+  },
+  {
+    "attractiveness_points": 2.175,
+    "coefficient_integer": 1740,
+    "orientation_symmetric": true,
+    "pair_id": "COLO__UCHI",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 7
+  },
+  {
+    "attractiveness_points": 2.5375,
+    "coefficient_integer": 2030,
+    "orientation_symmetric": true,
+    "pair_id": "COLO__UCHI",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 8
+  },
+  {
+    "attractiveness_points": 2.9,
+    "coefficient_integer": 2320,
+    "orientation_symmetric": true,
+    "pair_id": "COLO__UCHI",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 9
+  },
+  {
+    "attractiveness_points": 0.0,
+    "coefficient_integer": 0,
+    "orientation_symmetric": true,
+    "pair_id": "COLO__UCAT",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 1
+  },
+  {
+    "attractiveness_points": 0.11875,
+    "coefficient_integer": 95,
+    "orientation_symmetric": true,
+    "pair_id": "COLO__UCAT",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 2
+  },
+  {
+    "attractiveness_points": 0.2375,
+    "coefficient_integer": 190,
+    "orientation_symmetric": true,
+    "pair_id": "COLO__UCAT",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 3
+  },
+  {
+    "attractiveness_points": 0.35625,
+    "coefficient_integer": 285,
+    "orientation_symmetric": true,
+    "pair_id": "COLO__UCAT",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 4
+  },
+  {
+    "attractiveness_points": 0.475,
+    "coefficient_integer": 380,
+    "orientation_symmetric": true,
+    "pair_id": "COLO__UCAT",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 5
+  },
+  {
+    "attractiveness_points": 0.59375,
+    "coefficient_integer": 475,
+    "orientation_symmetric": true,
+    "pair_id": "COLO__UCAT",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 6
+  },
+  {
+    "attractiveness_points": 0.7125,
+    "coefficient_integer": 570,
+    "orientation_symmetric": true,
+    "pair_id": "COLO__UCAT",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 7
+  },
+  {
+    "attractiveness_points": 0.83125,
+    "coefficient_integer": 665,
+    "orientation_symmetric": true,
+    "pair_id": "COLO__UCAT",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 8
+  },
+  {
+    "attractiveness_points": 0.95,
+    "coefficient_integer": 760,
+    "orientation_symmetric": true,
+    "pair_id": "COLO__UCAT",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 9
+  },
+  {
+    "attractiveness_points": 0.0,
+    "coefficient_integer": 0,
+    "orientation_symmetric": true,
+    "pair_id": "COLO__HUAC",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 1
+  },
+  {
+    "attractiveness_points": 0.075,
+    "coefficient_integer": 60,
+    "orientation_symmetric": true,
+    "pair_id": "COLO__HUAC",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 2
+  },
+  {
+    "attractiveness_points": 0.15,
+    "coefficient_integer": 120,
+    "orientation_symmetric": true,
+    "pair_id": "COLO__HUAC",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 3
+  },
+  {
+    "attractiveness_points": 0.225,
+    "coefficient_integer": 180,
+    "orientation_symmetric": true,
+    "pair_id": "COLO__HUAC",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 4
+  },
+  {
+    "attractiveness_points": 0.3,
+    "coefficient_integer": 240,
+    "orientation_symmetric": true,
+    "pair_id": "COLO__HUAC",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 5
+  },
+  {
+    "attractiveness_points": 0.375,
+    "coefficient_integer": 300,
+    "orientation_symmetric": true,
+    "pair_id": "COLO__HUAC",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 6
+  },
+  {
+    "attractiveness_points": 0.45,
+    "coefficient_integer": 360,
+    "orientation_symmetric": true,
+    "pair_id": "COLO__HUAC",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 7
+  },
+  {
+    "attractiveness_points": 0.525,
+    "coefficient_integer": 420,
+    "orientation_symmetric": true,
+    "pair_id": "COLO__HUAC",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 8
+  },
+  {
+    "attractiveness_points": 0.6,
+    "coefficient_integer": 480,
+    "orientation_symmetric": true,
+    "pair_id": "COLO__HUAC",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 9
+  },
+  {
+    "attractiveness_points": 0.0,
+    "coefficient_integer": 0,
+    "orientation_symmetric": true,
+    "pair_id": "COLO__PMON",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 1
+  },
+  {
+    "attractiveness_points": 0.0675,
+    "coefficient_integer": 54,
+    "orientation_symmetric": true,
+    "pair_id": "COLO__PMON",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 2
+  },
+  {
+    "attractiveness_points": 0.135,
+    "coefficient_integer": 108,
+    "orientation_symmetric": true,
+    "pair_id": "COLO__PMON",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 3
+  },
+  {
+    "attractiveness_points": 0.2025,
+    "coefficient_integer": 162,
+    "orientation_symmetric": true,
+    "pair_id": "COLO__PMON",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 4
+  },
+  {
+    "attractiveness_points": 0.27,
+    "coefficient_integer": 216,
+    "orientation_symmetric": true,
+    "pair_id": "COLO__PMON",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 5
+  },
+  {
+    "attractiveness_points": 0.3375,
+    "coefficient_integer": 270,
+    "orientation_symmetric": true,
+    "pair_id": "COLO__PMON",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 6
+  },
+  {
+    "attractiveness_points": 0.405,
+    "coefficient_integer": 324,
+    "orientation_symmetric": true,
+    "pair_id": "COLO__PMON",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 7
+  },
+  {
+    "attractiveness_points": 0.4725,
+    "coefficient_integer": 378,
+    "orientation_symmetric": true,
+    "pair_id": "COLO__PMON",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 8
+  },
+  {
+    "attractiveness_points": 0.54,
+    "coefficient_integer": 432,
+    "orientation_symmetric": true,
+    "pair_id": "COLO__PMON",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 9
+  },
+  {
+    "attractiveness_points": 0.0,
+    "coefficient_integer": 0,
+    "orientation_symmetric": true,
+    "pair_id": "UCHI__UCAT",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 1
+  },
+  {
+    "attractiveness_points": 0.36875,
+    "coefficient_integer": 295,
+    "orientation_symmetric": true,
+    "pair_id": "UCHI__UCAT",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 2
+  },
+  {
+    "attractiveness_points": 0.7375,
+    "coefficient_integer": 590,
+    "orientation_symmetric": true,
+    "pair_id": "UCHI__UCAT",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 3
+  },
+  {
+    "attractiveness_points": 1.10625,
+    "coefficient_integer": 885,
+    "orientation_symmetric": true,
+    "pair_id": "UCHI__UCAT",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 4
+  },
+  {
+    "attractiveness_points": 1.475,
+    "coefficient_integer": 1180,
+    "orientation_symmetric": true,
+    "pair_id": "UCHI__UCAT",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 5
+  },
+  {
+    "attractiveness_points": 1.84375,
+    "coefficient_integer": 1475,
+    "orientation_symmetric": true,
+    "pair_id": "UCHI__UCAT",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 6
+  },
+  {
+    "attractiveness_points": 2.2125,
+    "coefficient_integer": 1770,
+    "orientation_symmetric": true,
+    "pair_id": "UCHI__UCAT",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 7
+  },
+  {
+    "attractiveness_points": 2.58125,
+    "coefficient_integer": 2065,
+    "orientation_symmetric": true,
+    "pair_id": "UCHI__UCAT",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 8
+  },
+  {
+    "attractiveness_points": 2.95,
+    "coefficient_integer": 2360,
+    "orientation_symmetric": true,
+    "pair_id": "UCHI__UCAT",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 9
+  },
+  {
+    "attractiveness_points": 0.0,
+    "coefficient_integer": 0,
+    "orientation_symmetric": true,
+    "pair_id": "UCHI__HUAC",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 1
+  },
+  {
+    "attractiveness_points": 0.0875,
+    "coefficient_integer": 70,
+    "orientation_symmetric": true,
+    "pair_id": "UCHI__HUAC",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 2
+  },
+  {
+    "attractiveness_points": 0.175,
+    "coefficient_integer": 140,
+    "orientation_symmetric": true,
+    "pair_id": "UCHI__HUAC",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 3
+  },
+  {
+    "attractiveness_points": 0.2625,
+    "coefficient_integer": 210,
+    "orientation_symmetric": true,
+    "pair_id": "UCHI__HUAC",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 4
+  },
+  {
+    "attractiveness_points": 0.35,
+    "coefficient_integer": 280,
+    "orientation_symmetric": true,
+    "pair_id": "UCHI__HUAC",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 5
+  },
+  {
+    "attractiveness_points": 0.4375,
+    "coefficient_integer": 350,
+    "orientation_symmetric": true,
+    "pair_id": "UCHI__HUAC",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 6
+  },
+  {
+    "attractiveness_points": 0.525,
+    "coefficient_integer": 420,
+    "orientation_symmetric": true,
+    "pair_id": "UCHI__HUAC",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 7
+  },
+  {
+    "attractiveness_points": 0.6125,
+    "coefficient_integer": 490,
+    "orientation_symmetric": true,
+    "pair_id": "UCHI__HUAC",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 8
+  },
+  {
+    "attractiveness_points": 0.7,
+    "coefficient_integer": 560,
+    "orientation_symmetric": true,
+    "pair_id": "UCHI__HUAC",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 9
+  },
+  {
+    "attractiveness_points": 0.0,
+    "coefficient_integer": 0,
+    "orientation_symmetric": true,
+    "pair_id": "UCHI__PMON",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 1
+  },
+  {
+    "attractiveness_points": 0.08,
+    "coefficient_integer": 64,
+    "orientation_symmetric": true,
+    "pair_id": "UCHI__PMON",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 2
+  },
+  {
+    "attractiveness_points": 0.16,
+    "coefficient_integer": 128,
+    "orientation_symmetric": true,
+    "pair_id": "UCHI__PMON",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 3
+  },
+  {
+    "attractiveness_points": 0.24,
+    "coefficient_integer": 192,
+    "orientation_symmetric": true,
+    "pair_id": "UCHI__PMON",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 4
+  },
+  {
+    "attractiveness_points": 0.32,
+    "coefficient_integer": 256,
+    "orientation_symmetric": true,
+    "pair_id": "UCHI__PMON",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 5
+  },
+  {
+    "attractiveness_points": 0.4,
+    "coefficient_integer": 320,
+    "orientation_symmetric": true,
+    "pair_id": "UCHI__PMON",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 6
+  },
+  {
+    "attractiveness_points": 0.48,
+    "coefficient_integer": 384,
+    "orientation_symmetric": true,
+    "pair_id": "UCHI__PMON",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 7
+  },
+  {
+    "attractiveness_points": 0.56,
+    "coefficient_integer": 448,
+    "orientation_symmetric": true,
+    "pair_id": "UCHI__PMON",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 8
+  },
+  {
+    "attractiveness_points": 0.64,
+    "coefficient_integer": 512,
+    "orientation_symmetric": true,
+    "pair_id": "UCHI__PMON",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 9
+  },
+  {
+    "attractiveness_points": 0.0,
+    "coefficient_integer": 0,
+    "orientation_symmetric": true,
+    "pair_id": "UCAT__HUAC",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 1
+  },
+  {
+    "attractiveness_points": 0.08125,
+    "coefficient_integer": 65,
+    "orientation_symmetric": true,
+    "pair_id": "UCAT__HUAC",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 2
+  },
+  {
+    "attractiveness_points": 0.1625,
+    "coefficient_integer": 130,
+    "orientation_symmetric": true,
+    "pair_id": "UCAT__HUAC",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 3
+  },
+  {
+    "attractiveness_points": 0.24375,
+    "coefficient_integer": 195,
+    "orientation_symmetric": true,
+    "pair_id": "UCAT__HUAC",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 4
+  },
+  {
+    "attractiveness_points": 0.325,
+    "coefficient_integer": 260,
+    "orientation_symmetric": true,
+    "pair_id": "UCAT__HUAC",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 5
+  },
+  {
+    "attractiveness_points": 0.40625,
+    "coefficient_integer": 325,
+    "orientation_symmetric": true,
+    "pair_id": "UCAT__HUAC",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 6
+  },
+  {
+    "attractiveness_points": 0.4875,
+    "coefficient_integer": 390,
+    "orientation_symmetric": true,
+    "pair_id": "UCAT__HUAC",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 7
+  },
+  {
+    "attractiveness_points": 0.56875,
+    "coefficient_integer": 455,
+    "orientation_symmetric": true,
+    "pair_id": "UCAT__HUAC",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 8
+  },
+  {
+    "attractiveness_points": 0.65,
+    "coefficient_integer": 520,
+    "orientation_symmetric": true,
+    "pair_id": "UCAT__HUAC",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 9
+  },
+  {
+    "attractiveness_points": 0.0,
+    "coefficient_integer": 0,
+    "orientation_symmetric": true,
+    "pair_id": "UCAT__PMON",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 1
+  },
+  {
+    "attractiveness_points": 0.07375,
+    "coefficient_integer": 59,
+    "orientation_symmetric": true,
+    "pair_id": "UCAT__PMON",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 2
+  },
+  {
+    "attractiveness_points": 0.1475,
+    "coefficient_integer": 118,
+    "orientation_symmetric": true,
+    "pair_id": "UCAT__PMON",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 3
+  },
+  {
+    "attractiveness_points": 0.22125,
+    "coefficient_integer": 177,
+    "orientation_symmetric": true,
+    "pair_id": "UCAT__PMON",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 4
+  },
+  {
+    "attractiveness_points": 0.295,
+    "coefficient_integer": 236,
+    "orientation_symmetric": true,
+    "pair_id": "UCAT__PMON",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 5
+  },
+  {
+    "attractiveness_points": 0.36875,
+    "coefficient_integer": 295,
+    "orientation_symmetric": true,
+    "pair_id": "UCAT__PMON",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 6
+  },
+  {
+    "attractiveness_points": 0.4425,
+    "coefficient_integer": 354,
+    "orientation_symmetric": true,
+    "pair_id": "UCAT__PMON",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 7
+  },
+  {
+    "attractiveness_points": 0.51625,
+    "coefficient_integer": 413,
+    "orientation_symmetric": true,
+    "pair_id": "UCAT__PMON",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 8
+  },
+  {
+    "attractiveness_points": 0.59,
+    "coefficient_integer": 472,
+    "orientation_symmetric": true,
+    "pair_id": "UCAT__PMON",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 9
+  },
+  {
+    "attractiveness_points": 0.0,
+    "coefficient_integer": 0,
+    "orientation_symmetric": true,
+    "pair_id": "HUAC__PMON",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 1
+  },
+  {
+    "attractiveness_points": 0.1175,
+    "coefficient_integer": 94,
+    "orientation_symmetric": true,
+    "pair_id": "HUAC__PMON",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 2
+  },
+  {
+    "attractiveness_points": 0.235,
+    "coefficient_integer": 188,
+    "orientation_symmetric": true,
+    "pair_id": "HUAC__PMON",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 3
+  },
+  {
+    "attractiveness_points": 0.3525,
+    "coefficient_integer": 282,
+    "orientation_symmetric": true,
+    "pair_id": "HUAC__PMON",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 4
+  },
+  {
+    "attractiveness_points": 0.47,
+    "coefficient_integer": 376,
+    "orientation_symmetric": true,
+    "pair_id": "HUAC__PMON",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 5
+  },
+  {
+    "attractiveness_points": 0.5875,
+    "coefficient_integer": 470,
+    "orientation_symmetric": true,
+    "pair_id": "HUAC__PMON",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 6
+  },
+  {
+    "attractiveness_points": 0.705,
+    "coefficient_integer": 564,
+    "orientation_symmetric": true,
+    "pair_id": "HUAC__PMON",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 7
+  },
+  {
+    "attractiveness_points": 0.8225,
+    "coefficient_integer": 658,
+    "orientation_symmetric": true,
+    "pair_id": "HUAC__PMON",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 8
+  },
+  {
+    "attractiveness_points": 0.94,
+    "coefficient_integer": 752,
+    "orientation_symmetric": true,
+    "pair_id": "HUAC__PMON",
+    "provenance": "MODELING PROXY; not revenue or an observed match value",
+    "round": 9
+  }
+]

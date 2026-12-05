@@ -1,0 +1,33 @@
+{
+  "counts": {
+    "distance_entries": 100,
+    "eligible_traveler_host_pairs": 32,
+    "pair_round_weights": 405,
+    "rounds": 9,
+    "synthetic_requests": 3,
+    "teams": 10,
+    "unordered_pairs": 45
+  },
+  "generated_sha256": {
+    "config.json": "a9419d7e715622f5b55be0d8fab63004809ccaa7c2ccebe36148416d5072820e",
+    "distances.json": "47513ae8a46a78e9f763c16ad6a42e2953f870f5c4ce97b11226d3330e70d5b9",
+    "eligible_two_game_trips.json": "6bcdfb21d3ef13612cb856fe6b54a95f7ff52d1a3042335e34e8307b9832d7e2",
+    "match_weights.json": "53e6bae31797df9be54acc3afbb27a81ee09746d5a24b87dd7df6f36d6ff1a95",
+    "pairs.json": "1ddf8e117177d27e30e046f6090130489d660e81a1fdd25e80f457c34914f1fb",
+    "rounds.json": "97e32016479954c3bd706a66ab53b964c6c5d2e659b654387514987d812ab74a",
+    "synthetic_requests.json": "555e117f9896448467d076d5843b9b1d5d5b8f0378d02ce8908aa25329ab2a2b",
+    "teams.json": "ddefc9b81555122e6d55e48f3b045814c9debbc4d062b10f9e80e5f17e7d8596"
+  },
+  "generator_sha256": "727e09f357f98634802ef668aca21d7e65b91724815813eb49f5bd8e07051176",
+  "important_limit": "No fixture schedule, optimization, feasibility certification, UI, or deployment is generated.",
+  "input_sha256": {
+    "clubs-real.json": "290dcc940357488b6f8008ea5d4116f6842ca360f05f6fa0f8bff6ecd708ad38",
+    "geonames-readme.txt": "b1957379b6c1242c700c98ac9a8aa0a09f56c3c0a50ee72175527005f48ef2c5",
+    "geonames-selected.tsv": "7c57f43bbc94ddba1c854a52d5948a46c888425bdb9fa4149569b3ff4177bee5",
+    "rivalries-real.json": "e73ade28dda697dadc0f1169984e043fc34787e12fdf63f812365769004c73f0",
+    "sources.json": "9c641e28ce602db09a8581850d20e7792c1114a89eb1c21265c16904a65abceb"
+  },
+  "master_seed": 6460,
+  "schema_version": "1.0",
+  "source_register_file": "../inputs/sources.json"
+}

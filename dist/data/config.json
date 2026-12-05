@@ -1,0 +1,59 @@
+{
+  "default_lambda_attractiveness_points_per_team_break": 0.25,
+  "default_lambda_integer_penalty": 200,
+  "feasibility_status": "NOT SOLVED. Dataset validated structurally; global model feasibility and runtime await the next authorized stage.",
+  "master_seed": 6460,
+  "n_rounds": 9,
+  "n_teams": 10,
+  "policy_defaults": {
+    "forbid_endpoint_breaks": true,
+    "forbid_three_equal_venue_statuses": true,
+    "home_away_totals_balance": true,
+    "optional_away_break_cap": 1,
+    "optional_home_break_cap": 1,
+    "per_team_break_caps_enabled": false,
+    "rivalry_pin_enabled": false,
+    "synthetic_closures_enabled": false
+  },
+  "random_generator": {
+    "algorithm": "LCG32; Fisher-Yates shuffle; rejection-sampled bounded draws",
+    "increment": 1013904223,
+    "modulus": 4294967296,
+    "multiplier": 1664525,
+    "rating_seed": 6460,
+    "request_seed": 6461
+  },
+  "rivalry_bonus_similarity_units": 200,
+  "schema_version": "1.0",
+  "score_scale": 800,
+  "strength_grid": {
+    "other_clubs_synthetic": [
+      42,
+      48,
+      54,
+      60,
+      66,
+      72,
+      78
+    ],
+    "paper_top_trio_synthetic": [
+      84,
+      89,
+      94
+    ]
+  },
+  "tournament_label": "Illustrative ten-club Chilean scheduling scenario; not an actual season",
+  "travel_policy": {
+    "combination_rule": "Combine two eligible consecutive away visits in either host order; return home after the second. Windows 2-3 and 5-6 are disjoint.",
+    "eligible_start_rounds": [
+      2,
+      5
+    ],
+    "enabled_for_secondary_metric": true,
+    "max_calendar_gap_days": 3,
+    "maximum_distance_between_hosts_km": 300,
+    "minimum_one_way_distance_to_each_host_km": 500,
+    "otherwise": "Separate out-and-back trip for each away game",
+    "provenance": "SYNTHETIC policy illustrating paper mechanism; not claimed as original production thresholds"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "distances.json": true,
+  "match_weights.json": true,
+  "pairs.json": true,
+  "synthetic_requests.json": true,
+  "config.json": true,
+  "teams.json": true,
+  "rounds.json": true,
+  "eligible_two_game_trips.json": true,
+  "manifest.json": true
+}

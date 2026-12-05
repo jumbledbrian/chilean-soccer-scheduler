@@ -1,0 +1,412 @@
+[
+  {
+    "anfp_report_page": 4,
+    "club_source_url": "https://www.anfp.cl/clubes/",
+    "coordinate_download_url": "https://download.geonames.org/export/dump/CL.zip",
+    "coordinate_record_url": "https://www.geonames.org/3887127/",
+    "coordinate_scope": "GeoNames locality/division reference point; not a stadium or address geocode",
+    "country_code": "CL",
+    "expected_admin1_code": "15",
+    "expected_feature_code": "PPLA",
+    "geoname_id": 3887127,
+    "geonames_feature_class": "P",
+    "geonames_feature_code": "PPLA",
+    "geonames_modified_date": "2026-04-13",
+    "id": "IQUI",
+    "latitude": -20.21326,
+    "locality_source_url": "https://www.anfp.cl/?jet_download=8402099e6cb850de419f7385acaaa7fc88c62b67#page=4",
+    "longitude": -70.15027,
+    "name": "Deportes Iquique",
+    "paper_top_trio_anchor": false,
+    "real_field_source_ids": {
+      "latitude": [
+        "GEONAMES-CL"
+      ],
+      "longitude": [
+        "GEONAMES-CL"
+      ],
+      "name": [
+        "ANFP-CLUBS",
+        "ANFP-2024"
+      ],
+      "reference_locality": [
+        "ANFP-2024"
+      ]
+    },
+    "reference_locality": "Iquique",
+    "strength_provenance": "SYNTHETIC; two-tier classroom scenario, not observed performance",
+    "strength_structure_anchor": "Synthetic remainder tier",
+    "strength_synthetic_0_100": 78,
+    "zone_modeling_group": "North",
+    "zone_provenance": "DERIVED classroom latitude cutoffs: North > -32; South < -35; otherwise Center"
+  },
+  {
+    "anfp_report_page": 4,
+    "club_source_url": "https://www.anfp.cl/clubes/",
+    "coordinate_download_url": "https://download.geonames.org/export/dump/CL.zip",
+    "coordinate_record_url": "https://www.geonames.org/3897347/",
+    "coordinate_scope": "GeoNames locality/division reference point; not a stadium or address geocode",
+    "country_code": "CL",
+    "expected_admin1_code": "03",
+    "expected_feature_code": "PPLA2",
+    "geoname_id": 3897347,
+    "geonames_feature_class": "P",
+    "geonames_feature_code": "PPLA2",
+    "geonames_modified_date": "2025-04-02",
+    "id": "COBR",
+    "latitude": -22.45667,
+    "locality_source_url": "https://www.anfp.cl/?jet_download=8402099e6cb850de419f7385acaaa7fc88c62b67#page=4",
+    "longitude": -68.92371,
+    "name": "Cobreloa",
+    "paper_top_trio_anchor": false,
+    "real_field_source_ids": {
+      "latitude": [
+        "GEONAMES-CL"
+      ],
+      "longitude": [
+        "GEONAMES-CL"
+      ],
+      "name": [
+        "ANFP-CLUBS",
+        "ANFP-2024"
+      ],
+      "reference_locality": [
+        "ANFP-2024"
+      ]
+    },
+    "reference_locality": "Calama",
+    "strength_provenance": "SYNTHETIC; two-tier classroom scenario, not observed performance",
+    "strength_structure_anchor": "Synthetic remainder tier",
+    "strength_synthetic_0_100": 60,
+    "zone_modeling_group": "North",
+    "zone_provenance": "DERIVED classroom latitude cutoffs: North > -32; South < -35; otherwise Center"
+  },
+  {
+    "anfp_report_page": 6,
+    "club_source_url": "https://www.anfp.cl/clubes/",
+    "coordinate_download_url": "https://download.geonames.org/export/dump/CL.zip",
+    "coordinate_record_url": "https://www.geonames.org/3899539/",
+    "coordinate_scope": "GeoNames locality/division reference point; not a stadium or address geocode",
+    "country_code": "CL",
+    "expected_admin1_code": "03",
+    "expected_feature_code": "PPLA",
+    "geoname_id": 3899539,
+    "geonames_feature_class": "P",
+    "geonames_feature_code": "PPLA",
+    "geonames_modified_date": "2026-04-13",
+    "id": "ANTO",
+    "latitude": -23.65094,
+    "locality_source_url": "https://www.anfp.cl/?jet_download=8402099e6cb850de419f7385acaaa7fc88c62b67#page=6",
+    "longitude": -70.39752,
+    "name": "Deportes Antofagasta",
+    "paper_top_trio_anchor": false,
+    "real_field_source_ids": {
+      "latitude": [
+        "GEONAMES-CL"
+      ],
+      "longitude": [
+        "GEONAMES-CL"
+      ],
+      "name": [
+        "ANFP-CLUBS",
+        "ANFP-2024"
+      ],
+      "reference_locality": [
+        "ANFP-2024"
+      ]
+    },
+    "reference_locality": "Antofagasta",
+    "strength_provenance": "SYNTHETIC; two-tier classroom scenario, not observed performance",
+    "strength_structure_anchor": "Synthetic remainder tier",
+    "strength_synthetic_0_100": 42,
+    "zone_modeling_group": "North",
+    "zone_provenance": "DERIVED classroom latitude cutoffs: North > -32; South < -35; otherwise Center"
+  },
+  {
+    "anfp_report_page": 4,
+    "club_source_url": "https://www.anfp.cl/clubes/",
+    "coordinate_download_url": "https://download.geonames.org/export/dump/CL.zip",
+    "coordinate_record_url": "https://www.geonames.org/3890417/",
+    "coordinate_scope": "GeoNames locality/division reference point; not a stadium or address geocode",
+    "country_code": "CL",
+    "expected_admin1_code": "05",
+    "expected_feature_code": "PPLX",
+    "geoname_id": 3890417,
+    "geonames_feature_class": "P",
+    "geonames_feature_code": "PPLX",
+    "geonames_modified_date": "2023-04-30",
+    "id": "CSAL",
+    "latitude": -26.24398,
+    "locality_source_url": "https://www.anfp.cl/?jet_download=8402099e6cb850de419f7385acaaa7fc88c62b67#page=4",
+    "longitude": -69.62546,
+    "name": "Cobresal",
+    "paper_top_trio_anchor": false,
+    "real_field_source_ids": {
+      "latitude": [
+        "GEONAMES-CL"
+      ],
+      "longitude": [
+        "GEONAMES-CL"
+      ],
+      "name": [
+        "ANFP-CLUBS",
+        "ANFP-2024"
+      ],
+      "reference_locality": [
+        "ANFP-2024"
+      ]
+    },
+    "reference_locality": "El Salvador",
+    "strength_provenance": "SYNTHETIC; two-tier classroom scenario, not observed performance",
+    "strength_structure_anchor": "Synthetic remainder tier",
+    "strength_synthetic_0_100": 66,
+    "zone_modeling_group": "North",
+    "zone_provenance": "DERIVED classroom latitude cutoffs: North > -32; South < -35; otherwise Center"
+  },
+  {
+    "anfp_report_page": 4,
+    "club_source_url": "https://www.anfp.cl/clubes/",
+    "coordinate_download_url": "https://download.geonames.org/export/dump/CL.zip",
+    "coordinate_record_url": "https://www.geonames.org/3893629/",
+    "coordinate_scope": "GeoNames locality/division reference point; not a stadium or address geocode",
+    "country_code": "CL",
+    "expected_admin1_code": "07",
+    "expected_feature_code": "PPLA2",
+    "geoname_id": 3893629,
+    "geonames_feature_class": "P",
+    "geonames_feature_code": "PPLA2",
+    "geonames_modified_date": "2018-02-06",
+    "id": "COQU",
+    "latitude": -29.95332,
+    "locality_source_url": "https://www.anfp.cl/?jet_download=8402099e6cb850de419f7385acaaa7fc88c62b67#page=4",
+    "longitude": -71.33947,
+    "name": "Coquimbo Unido",
+    "paper_top_trio_anchor": false,
+    "real_field_source_ids": {
+      "latitude": [
+        "GEONAMES-CL"
+      ],
+      "longitude": [
+        "GEONAMES-CL"
+      ],
+      "name": [
+        "ANFP-CLUBS",
+        "ANFP-2024"
+      ],
+      "reference_locality": [
+        "ANFP-2024"
+      ]
+    },
+    "reference_locality": "Coquimbo",
+    "strength_provenance": "SYNTHETIC; two-tier classroom scenario, not observed performance",
+    "strength_structure_anchor": "Synthetic remainder tier",
+    "strength_synthetic_0_100": 72,
+    "zone_modeling_group": "North",
+    "zone_provenance": "DERIVED classroom latitude cutoffs: North > -32; South < -35; otherwise Center"
+  },
+  {
+    "anfp_report_page": 4,
+    "club_source_url": "https://www.anfp.cl/clubes/",
+    "coordinate_download_url": "https://download.geonames.org/export/dump/CL.zip",
+    "coordinate_record_url": "https://www.geonames.org/8261194/",
+    "coordinate_scope": "GeoNames locality/division reference point; not a stadium or address geocode",
+    "country_code": "CL",
+    "expected_admin1_code": "12",
+    "expected_feature_code": "ADM3",
+    "geoname_id": 8261194,
+    "geonames_feature_class": "A",
+    "geonames_feature_code": "ADM3",
+    "geonames_modified_date": "2016-05-09",
+    "id": "COLO",
+    "latitude": -33.49023,
+    "locality_source_url": "https://www.anfp.cl/?jet_download=8402099e6cb850de419f7385acaaa7fc88c62b67#page=4",
+    "longitude": -70.60108,
+    "name": "Colo-Colo",
+    "paper_top_trio_anchor": true,
+    "real_field_source_ids": {
+      "latitude": [
+        "GEONAMES-CL"
+      ],
+      "longitude": [
+        "GEONAMES-CL"
+      ],
+      "name": [
+        "ANFP-CLUBS",
+        "ANFP-2024"
+      ],
+      "reference_locality": [
+        "ANFP-2024"
+      ]
+    },
+    "reference_locality": "Macul",
+    "strength_provenance": "SYNTHETIC; two-tier classroom scenario, not observed performance",
+    "strength_structure_anchor": "Paper 2017 p.54 qualitative top-trio distinction",
+    "strength_synthetic_0_100": 94,
+    "zone_modeling_group": "Center",
+    "zone_provenance": "DERIVED classroom latitude cutoffs: North > -32; South < -35; otherwise Center"
+  },
+  {
+    "anfp_report_page": 5,
+    "club_source_url": "https://www.anfp.cl/clubes/",
+    "coordinate_download_url": "https://download.geonames.org/export/dump/CL.zip",
+    "coordinate_record_url": "https://www.geonames.org/8261372/",
+    "coordinate_scope": "GeoNames locality/division reference point; not a stadium or address geocode",
+    "country_code": "CL",
+    "expected_admin1_code": "12",
+    "expected_feature_code": "ADM3",
+    "geoname_id": 8261372,
+    "geonames_feature_class": "A",
+    "geonames_feature_code": "ADM3",
+    "geonames_modified_date": "2016-05-09",
+    "id": "UCHI",
+    "latitude": -33.53021,
+    "locality_source_url": "https://www.anfp.cl/?jet_download=8402099e6cb850de419f7385acaaa7fc88c62b67#page=5",
+    "longitude": -70.66415,
+    "name": "Universidad de Chile",
+    "paper_top_trio_anchor": true,
+    "real_field_source_ids": {
+      "latitude": [
+        "GEONAMES-CL"
+      ],
+      "longitude": [
+        "GEONAMES-CL"
+      ],
+      "name": [
+        "ANFP-CLUBS",
+        "ANFP-2024"
+      ],
+      "reference_locality": [
+        "ANFP-2024"
+      ]
+    },
+    "reference_locality": "La Cisterna",
+    "strength_provenance": "SYNTHETIC; two-tier classroom scenario, not observed performance",
+    "strength_structure_anchor": "Paper 2017 p.54 qualitative top-trio distinction",
+    "strength_synthetic_0_100": 84,
+    "zone_modeling_group": "Center",
+    "zone_provenance": "DERIVED classroom latitude cutoffs: North > -32; South < -35; otherwise Center"
+  },
+  {
+    "anfp_report_page": 5,
+    "club_source_url": "https://www.anfp.cl/clubes/",
+    "coordinate_download_url": "https://download.geonames.org/export/dump/CL.zip",
+    "coordinate_record_url": "https://www.geonames.org/8261428/",
+    "coordinate_scope": "GeoNames locality/division reference point; not a stadium or address geocode",
+    "country_code": "CL",
+    "expected_admin1_code": "12",
+    "expected_feature_code": "ADM3",
+    "geoname_id": 8261428,
+    "geonames_feature_class": "A",
+    "geonames_feature_code": "ADM3",
+    "geonames_modified_date": "2016-05-09",
+    "id": "UCAT",
+    "latitude": -33.42068,
+    "locality_source_url": "https://www.anfp.cl/?jet_download=8402099e6cb850de419f7385acaaa7fc88c62b67#page=5",
+    "longitude": -70.50189,
+    "name": "Universidad Católica",
+    "paper_top_trio_anchor": true,
+    "real_field_source_ids": {
+      "latitude": [
+        "GEONAMES-CL"
+      ],
+      "longitude": [
+        "GEONAMES-CL"
+      ],
+      "name": [
+        "ANFP-CLUBS",
+        "ANFP-2024"
+      ],
+      "reference_locality": [
+        "ANFP-2024"
+      ]
+    },
+    "reference_locality": "Las Condes",
+    "strength_provenance": "SYNTHETIC; two-tier classroom scenario, not observed performance",
+    "strength_structure_anchor": "Paper 2017 p.54 qualitative top-trio distinction",
+    "strength_synthetic_0_100": 89,
+    "zone_modeling_group": "Center",
+    "zone_provenance": "DERIVED classroom latitude cutoffs: North > -32; South < -35; otherwise Center"
+  },
+  {
+    "anfp_report_page": 4,
+    "club_source_url": "https://www.anfp.cl/clubes/",
+    "coordinate_download_url": "https://download.geonames.org/export/dump/CL.zip",
+    "coordinate_record_url": "https://www.geonames.org/3870282/",
+    "coordinate_scope": "GeoNames locality/division reference point; not a stadium or address geocode",
+    "country_code": "CL",
+    "expected_admin1_code": "06",
+    "expected_feature_code": "PPL",
+    "geoname_id": 3870282,
+    "geonames_feature_class": "P",
+    "geonames_feature_code": "PPL",
+    "geonames_modified_date": "2025-11-04",
+    "id": "HUAC",
+    "latitude": -36.72494,
+    "locality_source_url": "https://www.anfp.cl/?jet_download=8402099e6cb850de419f7385acaaa7fc88c62b67#page=4",
+    "longitude": -73.11684,
+    "name": "Huachipato",
+    "paper_top_trio_anchor": false,
+    "real_field_source_ids": {
+      "latitude": [
+        "GEONAMES-CL"
+      ],
+      "longitude": [
+        "GEONAMES-CL"
+      ],
+      "name": [
+        "ANFP-CLUBS",
+        "ANFP-2024"
+      ],
+      "reference_locality": [
+        "ANFP-2024"
+      ]
+    },
+    "reference_locality": "Talcahuano",
+    "strength_provenance": "SYNTHETIC; two-tier classroom scenario, not observed performance",
+    "strength_structure_anchor": "Synthetic remainder tier",
+    "strength_synthetic_0_100": 54,
+    "zone_modeling_group": "South",
+    "zone_provenance": "DERIVED classroom latitude cutoffs: North > -32; South < -35; otherwise Center"
+  },
+  {
+    "anfp_report_page": 8,
+    "club_source_url": "https://www.anfp.cl/clubes/",
+    "coordinate_download_url": "https://download.geonames.org/export/dump/CL.zip",
+    "coordinate_record_url": "https://www.geonames.org/3874960/",
+    "coordinate_scope": "GeoNames locality/division reference point; not a stadium or address geocode",
+    "country_code": "CL",
+    "expected_admin1_code": "14",
+    "expected_feature_code": "PPLA",
+    "geoname_id": 3874960,
+    "geonames_feature_class": "P",
+    "geonames_feature_code": "PPLA",
+    "geonames_modified_date": "2026-04-13",
+    "id": "PMON",
+    "latitude": -41.4693,
+    "locality_source_url": "https://www.anfp.cl/?jet_download=8402099e6cb850de419f7385acaaa7fc88c62b67#page=8",
+    "longitude": -72.94237,
+    "name": "Deportes Puerto Montt",
+    "paper_top_trio_anchor": false,
+    "real_field_source_ids": {
+      "latitude": [
+        "GEONAMES-CL"
+      ],
+      "longitude": [
+        "GEONAMES-CL"
+      ],
+      "name": [
+        "ANFP-CLUBS",
+        "ANFP-2024"
+      ],
+      "reference_locality": [
+        "ANFP-2024"
+      ]
+    },
+    "reference_locality": "Puerto Montt",
+    "strength_provenance": "SYNTHETIC; two-tier classroom scenario, not observed performance",
+    "strength_structure_anchor": "Synthetic remainder tier",
+    "strength_synthetic_0_100": 48,
+    "zone_modeling_group": "South",
+    "zone_provenance": "DERIVED classroom latitude cutoffs: North > -32; South < -35; otherwise Center"
+  }
+]

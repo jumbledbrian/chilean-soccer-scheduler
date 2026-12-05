@@ -1,0 +1,101 @@
+{
+  "schema_version": "1.0",
+  "access_date_basis": "Client date, America/New_York",
+  "sources": [
+    {
+      "id": "PAPER-2017",
+      "title": "Alarcón et al. (2017), Operations Research Transforms the Scheduling of Chilean Soccer Leagues and South American World Cup Qualifiers",
+      "url": "https://doi.org/10.1287/inte.2016.0861",
+      "accessed_date": "2026-12-05",
+      "access_method": "User-supplied local PDF, fully reviewed in paper-analysis stages",
+      "supports": [
+        "Scheduling decisions and simplified models, pp.65-67",
+        "Qualitative historically strong top trio, p.54",
+        "Travel-combination mechanism, pp.59,63"
+      ],
+      "snapshot_sha256": "7022e9eccd3a79dc51fc14a3951e33c3526db8d045455c8fcbd96127b9982fc9",
+      "note": "Paper is not bundled. Numeric strengths and prototype thresholds are our synthetic choices."
+    },
+    {
+      "id": "ANFP-CLUBS",
+      "title": "ANFP official club directory",
+      "url": "https://www.anfp.cl/clubes/",
+      "accessed_date": "2026-12-05",
+      "access_method": "Web reader",
+      "supports": [
+        "All ten selected club identities"
+      ],
+      "note": "Used only to confirm names. We do not infer a current common division or a current ten-team competition."
+    },
+    {
+      "id": "ANFP-2024",
+      "title": "ANFP Memoria Institucional 2024",
+      "url": "https://www.anfp.cl/?jet_download=8402099e6cb850de419f7385acaaa7fc88c62b67",
+      "accessed_date": "2026-12-05",
+      "access_method": "Downloaded PDF and web reader; selected pages visually checked",
+      "supports": [
+        "Club reference localities, printed/PDF pp.4,5,6,8"
+      ],
+      "snapshot_sha256": "3557756ef810204ba78b87d85c2dc5f1794b20215e5c058cd15e8708e3958264",
+      "note": "Cover and page headings say 2024; embedded metadata says MEMORIA_2023-v01. Citation year follows visible report, not stale metadata. These are listed club-address localities, not geocoded stadiums or current address guarantees."
+    },
+    {
+      "id": "GEONAMES-CL",
+      "title": "GeoNames Chile gazetteer, frozen selected records",
+      "url": "https://download.geonames.org/export/dump/CL.zip",
+      "accessed_date": "2026-12-05",
+      "access_method": "Downloaded country archive; parsed CL.txt by numeric ID",
+      "supports": [
+        "WGS84 decimal coordinates, feature types, region codes, and modification dates for ten representative places"
+      ],
+      "archive_sha256": "7e9c289dae270dae972e5db5cf7419f25a0bacb48cb510c03d3264eeba2ecc07",
+      "selected_rows_file": "geonames-selected.tsv",
+      "selected_rows_sha256": "7c57f43bbc94ddba1c854a52d5948a46c888425bdb9fa4149569b3ff4177bee5",
+      "record_link_template": "https://www.geonames.org/{geoname_id}/",
+      "record_link_note": "Record links identify the parsed record; the authoritative extraction was from the downloaded archive. Not every record page was individually retrieved.",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "Contains modified/selected GeoNames data; https://www.geonames.org/",
+      "modifications": "Selected ten records and joined them to clubs. Derived distances are our calculations."
+    },
+    {
+      "id": "GEONAMES-README",
+      "title": "GeoNames extract format and license",
+      "url": "https://download.geonames.org/export/dump/readme.txt",
+      "accessed_date": "2026-12-05",
+      "access_method": "Web reader and readme included in downloaded archive",
+      "supports": [
+        "Tab-separated 19-column schema",
+        "Latitude/longitude are WGS84 decimal degrees",
+        "Creative Commons Attribution 4.0 license"
+      ],
+      "frozen_file": "geonames-readme.txt"
+    },
+    {
+      "id": "CH-RIVALRY",
+      "title": "Campeonato Chileno: Superclásico 200",
+      "url": "https://www.campeonatochileno.cl/noticias/superclasico-200/",
+      "accessed_date": "2026-12-05",
+      "source_publication_date": "2026-08-21",
+      "access_method": "Full web reader text; direct shell download returned 403",
+      "supports": [
+        "Colo-Colo vs Universidad de Chile is the Superclásico",
+        "The article also identifies Universidad de Chile vs Universidad Católica as the Clásico Universitario"
+      ],
+      "note": "Only those two rivalry flags are selected. No statistics, results, rosters, or attendance are imported."
+    },
+    {
+      "id": "NASA-EARTH",
+      "title": "NASA Earth Fact Sheet",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html",
+      "accessed_date": "2026-12-05",
+      "access_method": "Downloaded page and web search",
+      "supports": [
+        "6371.000 km volumetric mean radius"
+      ],
+      "snapshot_sha256": "1b06e3ec31249d063d40d1b38837fac89ddcd2f4b25268b38e8a6d5f413e70ef",
+      "note": "We choose a spherical Earth with radius 6371 km for an explicitly approximate great-circle metric."
+    }
+  ],
+  "source_status_note": "Dates record retrieval, not freshness guarantees. Synthetic fields have no factual source; their generator and assumptions are documented separately."
+}

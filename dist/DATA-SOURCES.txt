@@ -1,0 +1,49 @@
+DATA SOURCE LINKS
+Access date: 2026-12-05 (America/New_York)
+
+PAPER-2017 | Alarcón et al. (2017), Operations Research Transforms the Scheduling of Chilean Soccer Leagues and South American World Cup Qualifiers
+https://doi.org/10.1287/inte.2016.0861
+Supports: Scheduling decisions and simplified models, pp.65-67; Qualitative historically strong top trio, p.54; Travel-combination mechanism, pp.59,63
+Access: User-supplied local PDF, fully reviewed in paper-analysis stages
+Paper is not bundled. Numeric strengths and prototype thresholds are our synthetic choices.
+
+ANFP-CLUBS | ANFP official club directory
+https://www.anfp.cl/clubes/
+Supports: All ten selected club identities
+Access: Web reader
+Used only to confirm names. We do not infer a current common division or a current ten-team competition.
+
+ANFP-2024 | ANFP Memoria Institucional 2024
+https://www.anfp.cl/?jet_download=8402099e6cb850de419f7385acaaa7fc88c62b67
+Supports: Club reference localities, printed/PDF pp.4,5,6,8
+Access: Downloaded PDF and web reader; selected pages visually checked
+Cover and page headings say 2024; embedded metadata says MEMORIA_2023-v01. Citation year follows visible report, not stale metadata. These are listed club-address localities, not geocoded stadiums or current address guarantees.
+
+GEONAMES-CL | GeoNames Chile gazetteer, frozen selected records
+https://download.geonames.org/export/dump/CL.zip
+Supports: WGS84 decimal coordinates, feature types, region codes, and modification dates for ten representative places
+Access: Downloaded country archive; parsed CL.txt by numeric ID
+
+
+GEONAMES-README | GeoNames extract format and license
+https://download.geonames.org/export/dump/readme.txt
+Supports: Tab-separated 19-column schema; Latitude/longitude are WGS84 decimal degrees; Creative Commons Attribution 4.0 license
+Access: Web reader and readme included in downloaded archive
+
+
+CH-RIVALRY | Campeonato Chileno: Superclásico 200
+https://www.campeonatochileno.cl/noticias/superclasico-200/
+Supports: Colo-Colo vs Universidad de Chile is the Superclásico; The article also identifies Universidad de Chile vs Universidad Católica as the Clásico Universitario
+Access: Full web reader text; direct shell download returned 403
+Only those two rivalry flags are selected. No statistics, results, rosters, or attendance are imported.
+
+NASA-EARTH | NASA Earth Fact Sheet
+https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html
+Supports: 6371.000 km volumetric mean radius
+Access: Downloaded page and web search
+We choose a spherical Earth with radius 6371 km for an explicitly approximate great-circle metric.
+
+GeoNames attribution: Contains selected/modified GeoNames data, https://www.geonames.org/
+License: https://creativecommons.org/licenses/by/4.0/
+Club-to-locality mappings use ANFP report pp.4,5,6,8. Every team record includes its PDF page link and GeoNames record link.
+Full source PDFs/HTML are retained in the work audit folder, not redistributed in the package. The rivalry page was read through the web tool; no raw snapshot is claimed.

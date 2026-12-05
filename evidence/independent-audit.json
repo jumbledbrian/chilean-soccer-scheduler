@@ -1,0 +1,148 @@
+{
+  "browser_records_audited": 7,
+  "records": [
+    {
+      "file": "browser-record-01.json",
+      "result": {
+        "F": 22.4425,
+        "B": 10,
+        "score": 19.9425,
+        "policy_violations": [],
+        "status": "timeLimit",
+        "baseline": {
+          "F": 19.4525,
+          "B": 8,
+          "score": 17.4525,
+          "policy_violations": [
+            "endpoint",
+            "endpoint"
+          ]
+        }
+      }
+    },
+    {
+      "file": "browser-record-02.json",
+      "result": {
+        "F": 20.7125,
+        "B": 8,
+        "score": 18.7125,
+        "policy_violations": [],
+        "status": "timeLimit",
+        "baseline": {
+          "F": 19.4525,
+          "B": 8,
+          "score": 17.4525,
+          "policy_violations": [
+            "endpoint",
+            "endpoint",
+            "pin"
+          ]
+        }
+      }
+    },
+    {
+      "file": "browser-record-03.json",
+      "result": {
+        "F": 50,
+        "B": 4,
+        "score": 49.0,
+        "policy_violations": [],
+        "status": "optimal"
+      }
+    },
+    {
+      "file": "browser-record-04.json",
+      "result": {
+        "F": 22.4425,
+        "B": 10,
+        "score": 19.9425,
+        "policy_violations": [],
+        "status": "timeLimit",
+        "baseline": {
+          "F": 19.4525,
+          "B": 8,
+          "score": 17.4525,
+          "policy_violations": [
+            "endpoint",
+            "endpoint"
+          ]
+        }
+      }
+    },
+    {
+      "file": "browser-record-05.json",
+      "result": {
+        "status": "infeasible",
+        "independent_proof": "At least n-2 team breaks are necessary; all-team zero caps contradict this.",
+        "baseline": {
+          "F": 19.4525,
+          "B": 8,
+          "score": 17.4525,
+          "policy_violations": [
+            "endpoint",
+            "cap",
+            "cap",
+            "cap",
+            "cap",
+            "cap",
+            "cap",
+            "cap",
+            "endpoint",
+            "cap",
+            "pin"
+          ]
+        }
+      }
+    },
+    {
+      "file": "browser-record-06.json",
+      "result": {
+        "F": 22.56,
+        "B": 22,
+        "score": 22.56,
+        "policy_violations": [],
+        "status": "optimal",
+        "baseline": {
+          "F": 19.4525,
+          "B": 8,
+          "score": 19.4525,
+          "policy_violations": [
+            "endpoint",
+            "endpoint"
+          ]
+        }
+      }
+    },
+    {
+      "file": "browser-record-07.json",
+      "result": {
+        "F": 22.4875,
+        "B": 10,
+        "score": 19.9875,
+        "policy_violations": [],
+        "status": "timeLimit",
+        "baseline": {
+          "F": 19.4525,
+          "B": 8,
+          "score": 17.4525,
+          "policy_violations": [
+            "endpoint",
+            "endpoint"
+          ]
+        }
+      }
+    }
+  ],
+  "download_export_valid": true,
+  "original_data_hashes_match": {
+    "config.json": true,
+    "distances.json": true,
+    "eligible_two_game_trips.json": true,
+    "match_weights.json": true,
+    "pairs.json": true,
+    "rounds.json": true,
+    "synthetic_requests.json": true,
+    "teams.json": true
+  },
+  "passed": true
+}

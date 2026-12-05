@@ -1,36 +1,73 @@
 CHILEAN SOCCER SCHEDULER
 
-A ten-club integer programming classroom prototype based on Alarcón et al. (2017):
+This is a reproducible classroom adaptation of Alarcón et al. (2017),
+Operations Research Transforms the Scheduling of Chilean Soccer Leagues and
+South American World Cup Qualifiers, Interfaces 47(1):52–69.
 https://doi.org/10.1287/inte.2016.0861
 
-The public app URL will be shown by the successful GitHub Pages deployment.
-This repository contains chilean-soccer-scheduler-source.zip: the complete app, binary solver,
-reproducible data generator, frozen real inputs, source links and verification.
-Download and extract that ZIP; the included README.txt explains every file.
-
-Open locally:
+START LOCALLY
+If cloning the GitHub repository, first run:
+  python3 bootstrap_solver.py
+This restores highs@1.15.4 from its official npm archive and verifies both the
+package integrity and the exact tested vendor-file hashes. The complete code ZIP
+already includes that runtime. Then run:
   python3 preview.py
-Then open the printed localhost URL in your browser. The solver runs in a browser
-Web Worker using bundled HiGHS WebAssembly. No extra Python packages or license.
+Open the printed browser URL. No extra Python packages or solver license are needed.
+The browser runs the included HiGHS WebAssembly solver, not a chatbot or cached
+answer. Serve over HTTP; do not open index.html directly using file://.
 
-The GitHub Actions workflow verifies the source ZIP checksum, extracts it, checks
-that all app assets match the reviewed dashboard, verifies baseline logic and
-saved browser decisions, and publishes build/dist/ to GitHub Pages. No API keys
-or account credentials are part of the project.
+REGENERATE DATA
+  python3 generate_data.py --seed 6460 --output regenerated
+The original frozen data are in dist/data; real inputs in inputs/. The generator
+uses only Python's standard library. All nine generated files reproduce exactly.
 
-Model: binary host/visitor/round decisions for 10 teams and 9 rounds; maximize
-synthetic late-match attractiveness minus a penalty for team home/away breaks.
-Manager controls include rivalry round, break penalty, venue rules and requests.
-Real club names, reference localities, geographic points and selected rivalries
-retain direct source links. Strengths, scheduling requests and policy thresholds
-are clearly labeled synthetic. Source data seed 6460; baseline draw seed 6462.
+MODEL AND DATA
+10 clubs, 9 rounds, one meeting per pair. Binary host/visitor/round decisions;
+mandatory format and selected venue rules. Maximize declared synthetic late-round
+attractiveness minus lambda times team breaks. All individually admissible H/A
+patterns are included in an equivalent extended formulation; a valid B>=n-2
+inequality strengthens the relaxation. Optional closures and rivalry pins are hard.
+Real club identities and reference geography are sourced; strengths, requests,
+round calendar and policy thresholds are synthetic. GeoNames CC BY 4.0 attribution
+and the solver MIT license are retained. Follow Model & sources in the app or
+read dist/DATA-SOURCES.txt and dist/inputs/sources.json for direct links and scopes.
 
-The six-team in-app validation check has a proven optimum of 49 (F=50, four breaks,
-penalty .25). The fixed canonical-draw baseline remains unchanged across what-ifs.
-A time-limited incumbent is never labeled as a proven optimum.
+VERIFY
+  node tests/core-checks.mjs
+  node tests/ui-evidence-check.mjs
+  node tests/deployment-assets.mjs
+  python3 tests/audit.py
+The evidence folder preserves actual browser calculations and independent checks.
+The six-team in-app check has a proven optimum of 49: F=50, four breaks, lambda=.25.
+A time-limited valid incumbent is labeled with its remaining optimality gap.
 
-Limitations: illustrative league rather than a real season; locality-based travel
-proxy, outside the objective; synthetic strengths and attractiveness weights.
-No claim to reproduce the paper's production requirements or economic impact.
+BASELINE
+Fixed seed-6462 club-to-slot draw on a circle template with the declared home/away
+convention. This represents the kind of prior method described on paper p.55,
+not an actual historical fixture list. It has F=19.4525 and eight breaks, but
+violates endpoint rules for two teams. The baseline stays fixed across what-ifs.
+When it violates selected policies, it is a descriptive reference, not a feasible
+competing solution. The optimizer need not improve every separate metric.
 
-Retain this repository and Pages deployment until class grades are posted.
+DEMO
+Show the template, solve defaults, then pin COLO/UCHI to round 2 and solve again.
+Show the actual fixture decision, component metrics, selected-rule compliance,
+and solver status/gap. Use Verify model for the known-answer check.
+
+LIMITS
+Illustrative league, not a real common division/season. Geographic proxy points,
+not stadium coordinates or road distances. Travel is a secondary evaluated
+measure and is not optimized. Ratings and attractiveness weights do not predict
+attendance, money, final standings or which games decide the title. Time-limited
+solutions may vary with hardware and prior compatible warm starts.
+
+HOSTING
+The complete static application is in dist/. It needs only static HTTPS hosting,
+including correct WebAssembly MIME type application/wasm and module JavaScript.
+The GitHub Actions workflow restores the pinned solver, runs checks and publishes
+dist/. The verified deployment URL and commit are recorded in the deployment handoff.
+Keep the public deployment available until grades are posted; no deletion or
+expiry schedule is configured by this project.
+
+Presentation slides are a separate deliverable; this package contains the code,
+data generator, sources and model/verification evidence.

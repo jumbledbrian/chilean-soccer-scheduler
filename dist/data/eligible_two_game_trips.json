@@ -1,0 +1,450 @@
+[
+  {
+    "either_visit_order_allowed": true,
+    "eligible_start_rounds": [
+      2,
+      5
+    ],
+    "host_ids": [
+      "COLO",
+      "UCHI"
+    ],
+    "provenance": "DERIVED eligibility under synthetic stay-away policy, not a historical itinerary",
+    "savings_proxy_km": 2951.305417,
+    "traveler_id": "IQUI"
+  },
+  {
+    "either_visit_order_allowed": true,
+    "eligible_start_rounds": [
+      2,
+      5
+    ],
+    "host_ids": [
+      "COLO",
+      "UCAT"
+    ],
+    "provenance": "DERIVED eligibility under synthetic stay-away policy, not a historical itinerary",
+    "savings_proxy_km": 2933.992677,
+    "traveler_id": "IQUI"
+  },
+  {
+    "either_visit_order_allowed": true,
+    "eligible_start_rounds": [
+      2,
+      5
+    ],
+    "host_ids": [
+      "UCHI",
+      "UCAT"
+    ],
+    "provenance": "DERIVED eligibility under synthetic stay-away policy, not a historical itinerary",
+    "savings_proxy_km": 2931.29621,
+    "traveler_id": "IQUI"
+  },
+  {
+    "either_visit_order_allowed": true,
+    "eligible_start_rounds": [
+      2,
+      5
+    ],
+    "host_ids": [
+      "COLO",
+      "UCHI"
+    ],
+    "provenance": "DERIVED eligibility under synthetic stay-away policy, not a historical itinerary",
+    "savings_proxy_km": 2473.531354,
+    "traveler_id": "COBR"
+  },
+  {
+    "either_visit_order_allowed": true,
+    "eligible_start_rounds": [
+      2,
+      5
+    ],
+    "host_ids": [
+      "COLO",
+      "UCAT"
+    ],
+    "provenance": "DERIVED eligibility under synthetic stay-away policy, not a historical itinerary",
+    "savings_proxy_km": 2454.706477,
+    "traveler_id": "COBR"
+  },
+  {
+    "either_visit_order_allowed": true,
+    "eligible_start_rounds": [
+      2,
+      5
+    ],
+    "host_ids": [
+      "UCHI",
+      "UCAT"
+    ],
+    "provenance": "DERIVED eligibility under synthetic stay-away policy, not a historical itinerary",
+    "savings_proxy_km": 2452.599511,
+    "traveler_id": "COBR"
+  },
+  {
+    "either_visit_order_allowed": true,
+    "eligible_start_rounds": [
+      2,
+      5
+    ],
+    "host_ids": [
+      "COLO",
+      "UCHI"
+    ],
+    "provenance": "DERIVED eligibility under synthetic stay-away policy, not a historical itinerary",
+    "savings_proxy_km": 2185.745112,
+    "traveler_id": "ANTO"
+  },
+  {
+    "either_visit_order_allowed": true,
+    "eligible_start_rounds": [
+      2,
+      5
+    ],
+    "host_ids": [
+      "COLO",
+      "UCAT"
+    ],
+    "provenance": "DERIVED eligibility under synthetic stay-away policy, not a historical itinerary",
+    "savings_proxy_km": 2168.631791,
+    "traveler_id": "ANTO"
+  },
+  {
+    "either_visit_order_allowed": true,
+    "eligible_start_rounds": [
+      2,
+      5
+    ],
+    "host_ids": [
+      "UCHI",
+      "UCAT"
+    ],
+    "provenance": "DERIVED eligibility under synthetic stay-away policy, not a historical itinerary",
+    "savings_proxy_km": 2165.864447,
+    "traveler_id": "ANTO"
+  },
+  {
+    "either_visit_order_allowed": true,
+    "eligible_start_rounds": [
+      2,
+      5
+    ],
+    "host_ids": [
+      "COLO",
+      "UCHI"
+    ],
+    "provenance": "DERIVED eligibility under synthetic stay-away policy, not a historical itinerary",
+    "savings_proxy_km": 1620.199757,
+    "traveler_id": "CSAL"
+  },
+  {
+    "either_visit_order_allowed": true,
+    "eligible_start_rounds": [
+      2,
+      5
+    ],
+    "host_ids": [
+      "COLO",
+      "UCAT"
+    ],
+    "provenance": "DERIVED eligibility under synthetic stay-away policy, not a historical itinerary",
+    "savings_proxy_km": 1601.651426,
+    "traveler_id": "CSAL"
+  },
+  {
+    "either_visit_order_allowed": true,
+    "eligible_start_rounds": [
+      2,
+      5
+    ],
+    "host_ids": [
+      "UCHI",
+      "UCAT"
+    ],
+    "provenance": "DERIVED eligibility under synthetic stay-away policy, not a historical itinerary",
+    "savings_proxy_km": 1599.446333,
+    "traveler_id": "CSAL"
+  },
+  {
+    "either_visit_order_allowed": true,
+    "eligible_start_rounds": [
+      2,
+      5
+    ],
+    "host_ids": [
+      "IQUI",
+      "COBR"
+    ],
+    "provenance": "DERIVED eligibility under synthetic stay-away policy, not a historical itinerary",
+    "savings_proxy_km": 1677.331943,
+    "traveler_id": "COQU"
+  },
+  {
+    "either_visit_order_allowed": true,
+    "eligible_start_rounds": [
+      2,
+      5
+    ],
+    "host_ids": [
+      "COBR",
+      "ANTO"
+    ],
+    "provenance": "DERIVED eligibility under synthetic stay-away policy, not a historical itinerary",
+    "savings_proxy_km": 1373.710427,
+    "traveler_id": "COQU"
+  },
+  {
+    "either_visit_order_allowed": true,
+    "eligible_start_rounds": [
+      2,
+      5
+    ],
+    "host_ids": [
+      "IQUI",
+      "COBR"
+    ],
+    "provenance": "DERIVED eligibility under synthetic stay-away policy, not a historical itinerary",
+    "savings_proxy_km": 2434.888927,
+    "traveler_id": "COLO"
+  },
+  {
+    "either_visit_order_allowed": true,
+    "eligible_start_rounds": [
+      2,
+      5
+    ],
+    "host_ids": [
+      "COBR",
+      "ANTO"
+    ],
+    "provenance": "DERIVED eligibility under synthetic stay-away policy, not a historical itinerary",
+    "savings_proxy_km": 2131.153209,
+    "traveler_id": "COLO"
+  },
+  {
+    "either_visit_order_allowed": true,
+    "eligible_start_rounds": [
+      2,
+      5
+    ],
+    "host_ids": [
+      "ANTO",
+      "CSAL"
+    ],
+    "provenance": "DERIVED eligibility under synthetic stay-away policy, not a historical itinerary",
+    "savings_proxy_km": 1606.81188,
+    "traveler_id": "COLO"
+  },
+  {
+    "either_visit_order_allowed": true,
+    "eligible_start_rounds": [
+      2,
+      5
+    ],
+    "host_ids": [
+      "IQUI",
+      "COBR"
+    ],
+    "provenance": "DERIVED eligibility under synthetic stay-away policy, not a historical itinerary",
+    "savings_proxy_km": 2444.765798,
+    "traveler_id": "UCHI"
+  },
+  {
+    "either_visit_order_allowed": true,
+    "eligible_start_rounds": [
+      2,
+      5
+    ],
+    "host_ids": [
+      "COBR",
+      "ANTO"
+    ],
+    "provenance": "DERIVED eligibility under synthetic stay-away policy, not a historical itinerary",
+    "savings_proxy_km": 2140.959203,
+    "traveler_id": "UCHI"
+  },
+  {
+    "either_visit_order_allowed": true,
+    "eligible_start_rounds": [
+      2,
+      5
+    ],
+    "host_ids": [
+      "ANTO",
+      "CSAL"
+    ],
+    "provenance": "DERIVED eligibility under synthetic stay-away policy, not a historical itinerary",
+    "savings_proxy_km": 1616.519747,
+    "traveler_id": "UCHI"
+  },
+  {
+    "either_visit_order_allowed": true,
+    "eligible_start_rounds": [
+      2,
+      5
+    ],
+    "host_ids": [
+      "IQUI",
+      "COBR"
+    ],
+    "provenance": "DERIVED eligibility under synthetic stay-away policy, not a historical itinerary",
+    "savings_proxy_km": 2417.977771,
+    "traveler_id": "UCAT"
+  },
+  {
+    "either_visit_order_allowed": true,
+    "eligible_start_rounds": [
+      2,
+      5
+    ],
+    "host_ids": [
+      "COBR",
+      "ANTO"
+    ],
+    "provenance": "DERIVED eligibility under synthetic stay-away policy, not a historical itinerary",
+    "savings_proxy_km": 2114.370595,
+    "traveler_id": "UCAT"
+  },
+  {
+    "either_visit_order_allowed": true,
+    "eligible_start_rounds": [
+      2,
+      5
+    ],
+    "host_ids": [
+      "ANTO",
+      "CSAL"
+    ],
+    "provenance": "DERIVED eligibility under synthetic stay-away policy, not a historical itinerary",
+    "savings_proxy_km": 1590.207685,
+    "traveler_id": "UCAT"
+  },
+  {
+    "either_visit_order_allowed": true,
+    "eligible_start_rounds": [
+      2,
+      5
+    ],
+    "host_ids": [
+      "IQUI",
+      "COBR"
+    ],
+    "provenance": "DERIVED eligibility under synthetic stay-away policy, not a historical itinerary",
+    "savings_proxy_km": 3215.567673,
+    "traveler_id": "HUAC"
+  },
+  {
+    "either_visit_order_allowed": true,
+    "eligible_start_rounds": [
+      2,
+      5
+    ],
+    "host_ids": [
+      "COBR",
+      "ANTO"
+    ],
+    "provenance": "DERIVED eligibility under synthetic stay-away policy, not a historical itinerary",
+    "savings_proxy_km": 2912.967134,
+    "traveler_id": "HUAC"
+  },
+  {
+    "either_visit_order_allowed": true,
+    "eligible_start_rounds": [
+      2,
+      5
+    ],
+    "host_ids": [
+      "ANTO",
+      "CSAL"
+    ],
+    "provenance": "DERIVED eligibility under synthetic stay-away policy, not a historical itinerary",
+    "savings_proxy_km": 2389.484224,
+    "traveler_id": "HUAC"
+  },
+  {
+    "either_visit_order_allowed": true,
+    "eligible_start_rounds": [
+      2,
+      5
+    ],
+    "host_ids": [
+      "IQUI",
+      "COBR"
+    ],
+    "provenance": "DERIVED eligibility under synthetic stay-away policy, not a historical itinerary",
+    "savings_proxy_km": 4245.410396,
+    "traveler_id": "PMON"
+  },
+  {
+    "either_visit_order_allowed": true,
+    "eligible_start_rounds": [
+      2,
+      5
+    ],
+    "host_ids": [
+      "COBR",
+      "ANTO"
+    ],
+    "provenance": "DERIVED eligibility under synthetic stay-away policy, not a historical itinerary",
+    "savings_proxy_km": 3941.58605,
+    "traveler_id": "PMON"
+  },
+  {
+    "either_visit_order_allowed": true,
+    "eligible_start_rounds": [
+      2,
+      5
+    ],
+    "host_ids": [
+      "ANTO",
+      "CSAL"
+    ],
+    "provenance": "DERIVED eligibility under synthetic stay-away policy, not a historical itinerary",
+    "savings_proxy_km": 3416.784553,
+    "traveler_id": "PMON"
+  },
+  {
+    "either_visit_order_allowed": true,
+    "eligible_start_rounds": [
+      2,
+      5
+    ],
+    "host_ids": [
+      "COLO",
+      "UCHI"
+    ],
+    "provenance": "DERIVED eligibility under synthetic stay-away policy, not a historical itinerary",
+    "savings_proxy_km": 1808.792146,
+    "traveler_id": "PMON"
+  },
+  {
+    "either_visit_order_allowed": true,
+    "eligible_start_rounds": [
+      2,
+      5
+    ],
+    "host_ids": [
+      "COLO",
+      "UCAT"
+    ],
+    "provenance": "DERIVED eligibility under synthetic stay-away policy, not a historical itinerary",
+    "savings_proxy_km": 1819.259855,
+    "traveler_id": "PMON"
+  },
+  {
+    "either_visit_order_allowed": true,
+    "eligible_start_rounds": [
+      2,
+      5
+    ],
+    "host_ids": [
+      "UCHI",
+      "UCAT"
+    ],
+    "provenance": "DERIVED eligibility under synthetic stay-away policy, not a historical itinerary",
+    "savings_proxy_km": 1806.332649,
+    "traveler_id": "PMON"
+  }
+]

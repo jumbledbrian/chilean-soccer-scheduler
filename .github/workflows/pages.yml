@@ -1,0 +1,38 @@
+name: Publish Chilean Soccer Scheduler
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Check out project
+        uses: actions/checkout@v6
+      - name: Restore the pinned solver and verify its integrity
+        run: python3 bootstrap_solver.py
+      - name: Verify approved app assets
+        run: node tests/deployment-assets.mjs
+      - name: Check baseline and comparison logic
+        run: node tests/core-checks.mjs
+      - name: Audit saved browser decisions
+        run: python3 tests/audit.py
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+      - name: Upload the static app
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+      - name: Publish to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

@@ -1,0 +1,209 @@
+[
+  {
+    "check": "Default displays a checked incumbent, status and gap",
+    "status": "◷\nValid schedule · not yet proven best\n\n15.0 s solve · 3.10% optimality gap · λ = 0.25",
+    "metrics": "Attractiveness\n\n22.44points\n\nTemplate 19.45 points\n\nHigher favors desirable late matches\n\nTeam breaks\n\n10\n\nTemplate 8\n\nHH and AA transitions, summed by team\n\nTravel proxy\n\n82,970km\n\nTemplate 82,970 km\n\nUnder the stated combined-trip policy\n\nWeighted score\n\n19.94\n\nTemplate 17.45\n\nAttractiveness − 0.25 × breaks",
+    "rivalry": "COLO / UCHI · round 9"
+  },
+  {
+    "check": "Changed input leaves previous comparison explicitly stale",
+    "stale": true,
+    "metrics": "Attractiveness\n\n22.44points\n\nTemplate 19.45 points\n\nHigher favors desirable late matches\n\nTeam breaks\n\n10\n\nTemplate 8\n\nHH and AA transitions, summed by team\n\nTravel proxy\n\n82,970km\n\nTemplate 82,970 km\n\nUnder the stated combined-trip policy\n\nWeighted score\n\n19.94\n\nTemplate 17.45\n\nAttractiveness − 0.25 × breaks"
+  },
+  {
+    "check": "View changes remain responsive while solver runs",
+    "roundView": "true"
+  },
+  {
+    "check": "Round-two request is reflected in actual solver decision",
+    "rivalry": "COLO / UCHI · round 2",
+    "metrics": "Attractiveness\n\n20.71points\n\nTemplate 19.45 points\n\nHigher favors desirable late matches\n\nTeam breaks\n\n8\n\nTemplate 8\n\nHH and AA transitions, summed by team\n\nTravel proxy\n\n82,970km\n\nTemplate 82,970 km\n\nUnder the stated combined-trip policy\n\nWeighted score\n\n18.71\n\nTemplate 17.45\n\nAttractiveness − 0.25 × breaks",
+    "status": "◷\nValid schedule · not yet proven best\n\n15.0 s solve · 0.96% optimality gap · λ = 0.25"
+  },
+  {
+    "check": "In-app known-answer solver check passes",
+    "text": "Check passed · independently verified\n\nAttractiveness 50 · breaks 4 · objective 49\n\nSolver status: optimal · 0.060 s solve · 0.07 s including setup.\n\nRound 1: A–E, C–D, F–B\nRound 2: B–C, D–A, E–F\nRound 3: B–D, C–E, F–A\nRound 4: A–C, E–B, F–D\nRound 5: B–A, C–F, D–E"
+  },
+  {
+    "check": "Cancel terminates a calculation and preserves the previous result",
+    "status": "◷\nCalculation cancelled.\n\nThe previous completed comparison is still shown. You can change inputs and run again.",
+    "rivalry": "COLO / UCHI · round 9"
+  },
+  {
+    "check": "Infeasible scenario removes old optimized metrics and decision",
+    "status": "!\nNo schedule satisfies these rules.\n\nThe solver proved this scenario infeasible. Relax a request or venue rule and try again.",
+    "metrics": "Attractiveness\n\n—\n\nTemplate 19.45 points\n\nHigher favors desirable late matches\n\nTeam breaks\n\n—\n\nTemplate 8\n\nHH and AA transitions, summed by team\n\nTravel proxy\n\n—\n\nTemplate 82,970 km\n\nUnder the stated combined-trip policy\n\nWeighted score\n\n—\n\nTemplate 17.45\n\nAttractiveness − 0.25 × breaks",
+    "optimizedDisabled": true
+  },
+  {
+    "check": "Reset restores round and penalty defaults after correction",
+    "round": "0",
+    "lambda": "0.25"
+  },
+  {
+    "check": "Mobile page fits viewport while schedule scrolls within its own region",
+    "sizes": {
+      "gridScrollWidth": 670,
+      "gridWidth": 339,
+      "scrollWidth": 375,
+      "width": 375
+    }
+  },
+  {
+    "check": "Source panel exposes direct citations and ten sourced club records",
+    "sourceLinks": [
+      {
+        "href": "https://www.anfp.cl/clubes/",
+        "text": "Deportes Iquique"
+      },
+      {
+        "href": "https://www.geonames.org/3887127/",
+        "text": "Iquique"
+      },
+      {
+        "href": "https://www.anfp.cl/clubes/",
+        "text": "Cobreloa"
+      },
+      {
+        "href": "https://www.geonames.org/3897347/",
+        "text": "Calama"
+      },
+      {
+        "href": "https://www.anfp.cl/clubes/",
+        "text": "Deportes Antofagasta"
+      },
+      {
+        "href": "https://www.geonames.org/3899539/",
+        "text": "Antofagasta"
+      },
+      {
+        "href": "https://www.anfp.cl/clubes/",
+        "text": "Cobresal"
+      },
+      {
+        "href": "https://www.geonames.org/3890417/",
+        "text": "El Salvador"
+      },
+      {
+        "href": "https://www.anfp.cl/clubes/",
+        "text": "Coquimbo Unido"
+      },
+      {
+        "href": "https://www.geonames.org/3893629/",
+        "text": "Coquimbo"
+      },
+      {
+        "href": "https://www.anfp.cl/clubes/",
+        "text": "Colo-Colo"
+      },
+      {
+        "href": "https://www.geonames.org/8261194/",
+        "text": "Macul"
+      },
+      {
+        "href": "https://www.anfp.cl/clubes/",
+        "text": "Universidad de Chile"
+      },
+      {
+        "href": "https://www.geonames.org/8261372/",
+        "text": "La Cisterna"
+      },
+      {
+        "href": "https://www.anfp.cl/clubes/",
+        "text": "Universidad Católica"
+      },
+      {
+        "href": "https://www.geonames.org/8261428/",
+        "text": "Las Condes"
+      },
+      {
+        "href": "https://www.anfp.cl/clubes/",
+        "text": "Huachipato"
+      },
+      {
+        "href": "https://www.geonames.org/3870282/",
+        "text": "Talcahuano"
+      },
+      {
+        "href": "https://www.anfp.cl/clubes/",
+        "text": "Deportes Puerto Montt"
+      },
+      {
+        "href": "https://www.geonames.org/3874960/",
+        "text": "Puerto Montt"
+      },
+      {
+        "href": "https://doi.org/10.1287/inte.2016.0861",
+        "text": "Alarcón et al. (2017)"
+      },
+      {
+        "href": "https://www.anfp.cl/clubes/",
+        "text": "ANFP club directory"
+      },
+      {
+        "href": "https://www.anfp.cl/?jet_download=8402099e6cb850de419f7385acaaa7fc88c62b67",
+        "text": "visible 2024 institutional report"
+      },
+      {
+        "href": "https://download.geonames.org/export/dump/CL.zip",
+        "text": "GeoNames Chile gazetteer"
+      },
+      {
+        "href": "https://download.geonames.org/export/dump/readme.txt",
+        "text": "schema and CC BY 4.0 attribution"
+      },
+      {
+        "href": "https://www.campeonatochileno.cl/noticias/superclasico-200/",
+        "text": "Official league rivalry article"
+      },
+      {
+        "href": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html",
+        "text": "NASA Earth Fact Sheet"
+      },
+      {
+        "href": "https://highs.dev/",
+        "text": "HiGHS"
+      },
+      {
+        "href": "https://github.com/ERGO-Code/highs-js",
+        "text": "JavaScript wrapper"
+      },
+      {
+        "href": "DATA-SOURCES.txt",
+        "text": "Download the full data source register"
+      },
+      {
+        "href": "solver-sources.txt",
+        "text": "Solver source links"
+      },
+      {
+        "href": "data/manifest.json",
+        "text": "Frozen data manifest"
+      }
+    ],
+    "dataRows": 10
+  },
+  {
+    "check": "Zero break penalty is applied to a real optimization",
+    "status": "✓\nOptimal schedule · independently checked\n\n6.0 s solve · 0.00% optimality gap · λ = 0",
+    "metrics": "Attractiveness\n\n22.56points\n\nTemplate 19.45 points\n\nHigher favors desirable late matches\n\nTeam breaks\n\n22\n\nTemplate 8\n\nHH and AA transitions, summed by team\n\nTravel proxy\n\n81,371km\n\nTemplate 82,970 km\n\nUnder the stated combined-trip policy\n\nWeighted score\n\n22.56\n\nTemplate 19.45\n\nAttractiveness − 0 × breaks"
+  },
+  {
+    "check": "Final default result after prior solve remains labeled with its warm start and gap",
+    "status": "◷\nValid schedule · not yet proven best\n\n15.0 s solve · 2.86% optimality gap · λ = 0.25 · checked prior schedule used as a warm start",
+    "metrics": "Attractiveness\n\n22.49points\n\nTemplate 19.45 points\n\nHigher favors desirable late matches\n\nTeam breaks\n\n10\n\nTemplate 8\n\nHH and AA transitions, summed by team\n\nTravel proxy\n\n82,970km\n\nTemplate 82,970 km\n\nUnder the stated combined-trip policy\n\nWeighted score\n\n19.99\n\nTemplate 17.45\n\nAttractiveness − 0.25 × breaks"
+  },
+  {
+    "check": "Desktop page fits its tested breakpoint",
+    "sizes": {
+      "scrollWidth": 1280,
+      "width": 1280
+    }
+  },
+  {
+    "check": "Fresh-session reset restores defaults without runtime errors",
+    "round": "0",
+    "lambda": "0.25",
+    "errors": []
+  }
+]

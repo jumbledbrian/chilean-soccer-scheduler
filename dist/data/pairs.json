@@ -1,0 +1,767 @@
+[
+  {
+    "importance_points": 82,
+    "pair_id": "IQUI__COBR",
+    "rivalry_label": null,
+    "rivalry_source_id": null,
+    "rivalry_source_locator": null,
+    "rivalry_source_url": null,
+    "score_provenance": "DERIVED from synthetic strengths, selected real rivalry, and chosen bonus 200",
+    "selected_rivalry_bonus_applies": 0,
+    "similarity_points_0_100": 82,
+    "strength_difference": 18,
+    "team_ids": [
+      "IQUI",
+      "COBR"
+    ],
+    "zero_flag_meaning": "No rivalry bonus modeled; not a claim that no rivalry exists"
+  },
+  {
+    "importance_points": 64,
+    "pair_id": "IQUI__ANTO",
+    "rivalry_label": null,
+    "rivalry_source_id": null,
+    "rivalry_source_locator": null,
+    "rivalry_source_url": null,
+    "score_provenance": "DERIVED from synthetic strengths, selected real rivalry, and chosen bonus 200",
+    "selected_rivalry_bonus_applies": 0,
+    "similarity_points_0_100": 64,
+    "strength_difference": 36,
+    "team_ids": [
+      "IQUI",
+      "ANTO"
+    ],
+    "zero_flag_meaning": "No rivalry bonus modeled; not a claim that no rivalry exists"
+  },
+  {
+    "importance_points": 88,
+    "pair_id": "IQUI__CSAL",
+    "rivalry_label": null,
+    "rivalry_source_id": null,
+    "rivalry_source_locator": null,
+    "rivalry_source_url": null,
+    "score_provenance": "DERIVED from synthetic strengths, selected real rivalry, and chosen bonus 200",
+    "selected_rivalry_bonus_applies": 0,
+    "similarity_points_0_100": 88,
+    "strength_difference": 12,
+    "team_ids": [
+      "IQUI",
+      "CSAL"
+    ],
+    "zero_flag_meaning": "No rivalry bonus modeled; not a claim that no rivalry exists"
+  },
+  {
+    "importance_points": 94,
+    "pair_id": "IQUI__COQU",
+    "rivalry_label": null,
+    "rivalry_source_id": null,
+    "rivalry_source_locator": null,
+    "rivalry_source_url": null,
+    "score_provenance": "DERIVED from synthetic strengths, selected real rivalry, and chosen bonus 200",
+    "selected_rivalry_bonus_applies": 0,
+    "similarity_points_0_100": 94,
+    "strength_difference": 6,
+    "team_ids": [
+      "IQUI",
+      "COQU"
+    ],
+    "zero_flag_meaning": "No rivalry bonus modeled; not a claim that no rivalry exists"
+  },
+  {
+    "importance_points": 84,
+    "pair_id": "IQUI__COLO",
+    "rivalry_label": null,
+    "rivalry_source_id": null,
+    "rivalry_source_locator": null,
+    "rivalry_source_url": null,
+    "score_provenance": "DERIVED from synthetic strengths, selected real rivalry, and chosen bonus 200",
+    "selected_rivalry_bonus_applies": 0,
+    "similarity_points_0_100": 84,
+    "strength_difference": 16,
+    "team_ids": [
+      "IQUI",
+      "COLO"
+    ],
+    "zero_flag_meaning": "No rivalry bonus modeled; not a claim that no rivalry exists"
+  },
+  {
+    "importance_points": 94,
+    "pair_id": "IQUI__UCHI",
+    "rivalry_label": null,
+    "rivalry_source_id": null,
+    "rivalry_source_locator": null,
+    "rivalry_source_url": null,
+    "score_provenance": "DERIVED from synthetic strengths, selected real rivalry, and chosen bonus 200",
+    "selected_rivalry_bonus_applies": 0,
+    "similarity_points_0_100": 94,
+    "strength_difference": 6,
+    "team_ids": [
+      "IQUI",
+      "UCHI"
+    ],
+    "zero_flag_meaning": "No rivalry bonus modeled; not a claim that no rivalry exists"
+  },
+  {
+    "importance_points": 89,
+    "pair_id": "IQUI__UCAT",
+    "rivalry_label": null,
+    "rivalry_source_id": null,
+    "rivalry_source_locator": null,
+    "rivalry_source_url": null,
+    "score_provenance": "DERIVED from synthetic strengths, selected real rivalry, and chosen bonus 200",
+    "selected_rivalry_bonus_applies": 0,
+    "similarity_points_0_100": 89,
+    "strength_difference": 11,
+    "team_ids": [
+      "IQUI",
+      "UCAT"
+    ],
+    "zero_flag_meaning": "No rivalry bonus modeled; not a claim that no rivalry exists"
+  },
+  {
+    "importance_points": 76,
+    "pair_id": "IQUI__HUAC",
+    "rivalry_label": null,
+    "rivalry_source_id": null,
+    "rivalry_source_locator": null,
+    "rivalry_source_url": null,
+    "score_provenance": "DERIVED from synthetic strengths, selected real rivalry, and chosen bonus 200",
+    "selected_rivalry_bonus_applies": 0,
+    "similarity_points_0_100": 76,
+    "strength_difference": 24,
+    "team_ids": [
+      "IQUI",
+      "HUAC"
+    ],
+    "zero_flag_meaning": "No rivalry bonus modeled; not a claim that no rivalry exists"
+  },
+  {
+    "importance_points": 70,
+    "pair_id": "IQUI__PMON",
+    "rivalry_label": null,
+    "rivalry_source_id": null,
+    "rivalry_source_locator": null,
+    "rivalry_source_url": null,
+    "score_provenance": "DERIVED from synthetic strengths, selected real rivalry, and chosen bonus 200",
+    "selected_rivalry_bonus_applies": 0,
+    "similarity_points_0_100": 70,
+    "strength_difference": 30,
+    "team_ids": [
+      "IQUI",
+      "PMON"
+    ],
+    "zero_flag_meaning": "No rivalry bonus modeled; not a claim that no rivalry exists"
+  },
+  {
+    "importance_points": 82,
+    "pair_id": "COBR__ANTO",
+    "rivalry_label": null,
+    "rivalry_source_id": null,
+    "rivalry_source_locator": null,
+    "rivalry_source_url": null,
+    "score_provenance": "DERIVED from synthetic strengths, selected real rivalry, and chosen bonus 200",
+    "selected_rivalry_bonus_applies": 0,
+    "similarity_points_0_100": 82,
+    "strength_difference": 18,
+    "team_ids": [
+      "COBR",
+      "ANTO"
+    ],
+    "zero_flag_meaning": "No rivalry bonus modeled; not a claim that no rivalry exists"
+  },
+  {
+    "importance_points": 94,
+    "pair_id": "COBR__CSAL",
+    "rivalry_label": null,
+    "rivalry_source_id": null,
+    "rivalry_source_locator": null,
+    "rivalry_source_url": null,
+    "score_provenance": "DERIVED from synthetic strengths, selected real rivalry, and chosen bonus 200",
+    "selected_rivalry_bonus_applies": 0,
+    "similarity_points_0_100": 94,
+    "strength_difference": 6,
+    "team_ids": [
+      "COBR",
+      "CSAL"
+    ],
+    "zero_flag_meaning": "No rivalry bonus modeled; not a claim that no rivalry exists"
+  },
+  {
+    "importance_points": 88,
+    "pair_id": "COBR__COQU",
+    "rivalry_label": null,
+    "rivalry_source_id": null,
+    "rivalry_source_locator": null,
+    "rivalry_source_url": null,
+    "score_provenance": "DERIVED from synthetic strengths, selected real rivalry, and chosen bonus 200",
+    "selected_rivalry_bonus_applies": 0,
+    "similarity_points_0_100": 88,
+    "strength_difference": 12,
+    "team_ids": [
+      "COBR",
+      "COQU"
+    ],
+    "zero_flag_meaning": "No rivalry bonus modeled; not a claim that no rivalry exists"
+  },
+  {
+    "importance_points": 66,
+    "pair_id": "COBR__COLO",
+    "rivalry_label": null,
+    "rivalry_source_id": null,
+    "rivalry_source_locator": null,
+    "rivalry_source_url": null,
+    "score_provenance": "DERIVED from synthetic strengths, selected real rivalry, and chosen bonus 200",
+    "selected_rivalry_bonus_applies": 0,
+    "similarity_points_0_100": 66,
+    "strength_difference": 34,
+    "team_ids": [
+      "COBR",
+      "COLO"
+    ],
+    "zero_flag_meaning": "No rivalry bonus modeled; not a claim that no rivalry exists"
+  },
+  {
+    "importance_points": 76,
+    "pair_id": "COBR__UCHI",
+    "rivalry_label": null,
+    "rivalry_source_id": null,
+    "rivalry_source_locator": null,
+    "rivalry_source_url": null,
+    "score_provenance": "DERIVED from synthetic strengths, selected real rivalry, and chosen bonus 200",
+    "selected_rivalry_bonus_applies": 0,
+    "similarity_points_0_100": 76,
+    "strength_difference": 24,
+    "team_ids": [
+      "COBR",
+      "UCHI"
+    ],
+    "zero_flag_meaning": "No rivalry bonus modeled; not a claim that no rivalry exists"
+  },
+  {
+    "importance_points": 71,
+    "pair_id": "COBR__UCAT",
+    "rivalry_label": null,
+    "rivalry_source_id": null,
+    "rivalry_source_locator": null,
+    "rivalry_source_url": null,
+    "score_provenance": "DERIVED from synthetic strengths, selected real rivalry, and chosen bonus 200",
+    "selected_rivalry_bonus_applies": 0,
+    "similarity_points_0_100": 71,
+    "strength_difference": 29,
+    "team_ids": [
+      "COBR",
+      "UCAT"
+    ],
+    "zero_flag_meaning": "No rivalry bonus modeled; not a claim that no rivalry exists"
+  },
+  {
+    "importance_points": 94,
+    "pair_id": "COBR__HUAC",
+    "rivalry_label": null,
+    "rivalry_source_id": null,
+    "rivalry_source_locator": null,
+    "rivalry_source_url": null,
+    "score_provenance": "DERIVED from synthetic strengths, selected real rivalry, and chosen bonus 200",
+    "selected_rivalry_bonus_applies": 0,
+    "similarity_points_0_100": 94,
+    "strength_difference": 6,
+    "team_ids": [
+      "COBR",
+      "HUAC"
+    ],
+    "zero_flag_meaning": "No rivalry bonus modeled; not a claim that no rivalry exists"
+  },
+  {
+    "importance_points": 88,
+    "pair_id": "COBR__PMON",
+    "rivalry_label": null,
+    "rivalry_source_id": null,
+    "rivalry_source_locator": null,
+    "rivalry_source_url": null,
+    "score_provenance": "DERIVED from synthetic strengths, selected real rivalry, and chosen bonus 200",
+    "selected_rivalry_bonus_applies": 0,
+    "similarity_points_0_100": 88,
+    "strength_difference": 12,
+    "team_ids": [
+      "COBR",
+      "PMON"
+    ],
+    "zero_flag_meaning": "No rivalry bonus modeled; not a claim that no rivalry exists"
+  },
+  {
+    "importance_points": 76,
+    "pair_id": "ANTO__CSAL",
+    "rivalry_label": null,
+    "rivalry_source_id": null,
+    "rivalry_source_locator": null,
+    "rivalry_source_url": null,
+    "score_provenance": "DERIVED from synthetic strengths, selected real rivalry, and chosen bonus 200",
+    "selected_rivalry_bonus_applies": 0,
+    "similarity_points_0_100": 76,
+    "strength_difference": 24,
+    "team_ids": [
+      "ANTO",
+      "CSAL"
+    ],
+    "zero_flag_meaning": "No rivalry bonus modeled; not a claim that no rivalry exists"
+  },
+  {
+    "importance_points": 70,
+    "pair_id": "ANTO__COQU",
+    "rivalry_label": null,
+    "rivalry_source_id": null,
+    "rivalry_source_locator": null,
+    "rivalry_source_url": null,
+    "score_provenance": "DERIVED from synthetic strengths, selected real rivalry, and chosen bonus 200",
+    "selected_rivalry_bonus_applies": 0,
+    "similarity_points_0_100": 70,
+    "strength_difference": 30,
+    "team_ids": [
+      "ANTO",
+      "COQU"
+    ],
+    "zero_flag_meaning": "No rivalry bonus modeled; not a claim that no rivalry exists"
+  },
+  {
+    "importance_points": 48,
+    "pair_id": "ANTO__COLO",
+    "rivalry_label": null,
+    "rivalry_source_id": null,
+    "rivalry_source_locator": null,
+    "rivalry_source_url": null,
+    "score_provenance": "DERIVED from synthetic strengths, selected real rivalry, and chosen bonus 200",
+    "selected_rivalry_bonus_applies": 0,
+    "similarity_points_0_100": 48,
+    "strength_difference": 52,
+    "team_ids": [
+      "ANTO",
+      "COLO"
+    ],
+    "zero_flag_meaning": "No rivalry bonus modeled; not a claim that no rivalry exists"
+  },
+  {
+    "importance_points": 58,
+    "pair_id": "ANTO__UCHI",
+    "rivalry_label": null,
+    "rivalry_source_id": null,
+    "rivalry_source_locator": null,
+    "rivalry_source_url": null,
+    "score_provenance": "DERIVED from synthetic strengths, selected real rivalry, and chosen bonus 200",
+    "selected_rivalry_bonus_applies": 0,
+    "similarity_points_0_100": 58,
+    "strength_difference": 42,
+    "team_ids": [
+      "ANTO",
+      "UCHI"
+    ],
+    "zero_flag_meaning": "No rivalry bonus modeled; not a claim that no rivalry exists"
+  },
+  {
+    "importance_points": 53,
+    "pair_id": "ANTO__UCAT",
+    "rivalry_label": null,
+    "rivalry_source_id": null,
+    "rivalry_source_locator": null,
+    "rivalry_source_url": null,
+    "score_provenance": "DERIVED from synthetic strengths, selected real rivalry, and chosen bonus 200",
+    "selected_rivalry_bonus_applies": 0,
+    "similarity_points_0_100": 53,
+    "strength_difference": 47,
+    "team_ids": [
+      "ANTO",
+      "UCAT"
+    ],
+    "zero_flag_meaning": "No rivalry bonus modeled; not a claim that no rivalry exists"
+  },
+  {
+    "importance_points": 88,
+    "pair_id": "ANTO__HUAC",
+    "rivalry_label": null,
+    "rivalry_source_id": null,
+    "rivalry_source_locator": null,
+    "rivalry_source_url": null,
+    "score_provenance": "DERIVED from synthetic strengths, selected real rivalry, and chosen bonus 200",
+    "selected_rivalry_bonus_applies": 0,
+    "similarity_points_0_100": 88,
+    "strength_difference": 12,
+    "team_ids": [
+      "ANTO",
+      "HUAC"
+    ],
+    "zero_flag_meaning": "No rivalry bonus modeled; not a claim that no rivalry exists"
+  },
+  {
+    "importance_points": 94,
+    "pair_id": "ANTO__PMON",
+    "rivalry_label": null,
+    "rivalry_source_id": null,
+    "rivalry_source_locator": null,
+    "rivalry_source_url": null,
+    "score_provenance": "DERIVED from synthetic strengths, selected real rivalry, and chosen bonus 200",
+    "selected_rivalry_bonus_applies": 0,
+    "similarity_points_0_100": 94,
+    "strength_difference": 6,
+    "team_ids": [
+      "ANTO",
+      "PMON"
+    ],
+    "zero_flag_meaning": "No rivalry bonus modeled; not a claim that no rivalry exists"
+  },
+  {
+    "importance_points": 94,
+    "pair_id": "CSAL__COQU",
+    "rivalry_label": null,
+    "rivalry_source_id": null,
+    "rivalry_source_locator": null,
+    "rivalry_source_url": null,
+    "score_provenance": "DERIVED from synthetic strengths, selected real rivalry, and chosen bonus 200",
+    "selected_rivalry_bonus_applies": 0,
+    "similarity_points_0_100": 94,
+    "strength_difference": 6,
+    "team_ids": [
+      "CSAL",
+      "COQU"
+    ],
+    "zero_flag_meaning": "No rivalry bonus modeled; not a claim that no rivalry exists"
+  },
+  {
+    "importance_points": 72,
+    "pair_id": "CSAL__COLO",
+    "rivalry_label": null,
+    "rivalry_source_id": null,
+    "rivalry_source_locator": null,
+    "rivalry_source_url": null,
+    "score_provenance": "DERIVED from synthetic strengths, selected real rivalry, and chosen bonus 200",
+    "selected_rivalry_bonus_applies": 0,
+    "similarity_points_0_100": 72,
+    "strength_difference": 28,
+    "team_ids": [
+      "CSAL",
+      "COLO"
+    ],
+    "zero_flag_meaning": "No rivalry bonus modeled; not a claim that no rivalry exists"
+  },
+  {
+    "importance_points": 82,
+    "pair_id": "CSAL__UCHI",
+    "rivalry_label": null,
+    "rivalry_source_id": null,
+    "rivalry_source_locator": null,
+    "rivalry_source_url": null,
+    "score_provenance": "DERIVED from synthetic strengths, selected real rivalry, and chosen bonus 200",
+    "selected_rivalry_bonus_applies": 0,
+    "similarity_points_0_100": 82,
+    "strength_difference": 18,
+    "team_ids": [
+      "CSAL",
+      "UCHI"
+    ],
+    "zero_flag_meaning": "No rivalry bonus modeled; not a claim that no rivalry exists"
+  },
+  {
+    "importance_points": 77,
+    "pair_id": "CSAL__UCAT",
+    "rivalry_label": null,
+    "rivalry_source_id": null,
+    "rivalry_source_locator": null,
+    "rivalry_source_url": null,
+    "score_provenance": "DERIVED from synthetic strengths, selected real rivalry, and chosen bonus 200",
+    "selected_rivalry_bonus_applies": 0,
+    "similarity_points_0_100": 77,
+    "strength_difference": 23,
+    "team_ids": [
+      "CSAL",
+      "UCAT"
+    ],
+    "zero_flag_meaning": "No rivalry bonus modeled; not a claim that no rivalry exists"
+  },
+  {
+    "importance_points": 88,
+    "pair_id": "CSAL__HUAC",
+    "rivalry_label": null,
+    "rivalry_source_id": null,
+    "rivalry_source_locator": null,
+    "rivalry_source_url": null,
+    "score_provenance": "DERIVED from synthetic strengths, selected real rivalry, and chosen bonus 200",
+    "selected_rivalry_bonus_applies": 0,
+    "similarity_points_0_100": 88,
+    "strength_difference": 12,
+    "team_ids": [
+      "CSAL",
+      "HUAC"
+    ],
+    "zero_flag_meaning": "No rivalry bonus modeled; not a claim that no rivalry exists"
+  },
+  {
+    "importance_points": 82,
+    "pair_id": "CSAL__PMON",
+    "rivalry_label": null,
+    "rivalry_source_id": null,
+    "rivalry_source_locator": null,
+    "rivalry_source_url": null,
+    "score_provenance": "DERIVED from synthetic strengths, selected real rivalry, and chosen bonus 200",
+    "selected_rivalry_bonus_applies": 0,
+    "similarity_points_0_100": 82,
+    "strength_difference": 18,
+    "team_ids": [
+      "CSAL",
+      "PMON"
+    ],
+    "zero_flag_meaning": "No rivalry bonus modeled; not a claim that no rivalry exists"
+  },
+  {
+    "importance_points": 78,
+    "pair_id": "COQU__COLO",
+    "rivalry_label": null,
+    "rivalry_source_id": null,
+    "rivalry_source_locator": null,
+    "rivalry_source_url": null,
+    "score_provenance": "DERIVED from synthetic strengths, selected real rivalry, and chosen bonus 200",
+    "selected_rivalry_bonus_applies": 0,
+    "similarity_points_0_100": 78,
+    "strength_difference": 22,
+    "team_ids": [
+      "COQU",
+      "COLO"
+    ],
+    "zero_flag_meaning": "No rivalry bonus modeled; not a claim that no rivalry exists"
+  },
+  {
+    "importance_points": 88,
+    "pair_id": "COQU__UCHI",
+    "rivalry_label": null,
+    "rivalry_source_id": null,
+    "rivalry_source_locator": null,
+    "rivalry_source_url": null,
+    "score_provenance": "DERIVED from synthetic strengths, selected real rivalry, and chosen bonus 200",
+    "selected_rivalry_bonus_applies": 0,
+    "similarity_points_0_100": 88,
+    "strength_difference": 12,
+    "team_ids": [
+      "COQU",
+      "UCHI"
+    ],
+    "zero_flag_meaning": "No rivalry bonus modeled; not a claim that no rivalry exists"
+  },
+  {
+    "importance_points": 83,
+    "pair_id": "COQU__UCAT",
+    "rivalry_label": null,
+    "rivalry_source_id": null,
+    "rivalry_source_locator": null,
+    "rivalry_source_url": null,
+    "score_provenance": "DERIVED from synthetic strengths, selected real rivalry, and chosen bonus 200",
+    "selected_rivalry_bonus_applies": 0,
+    "similarity_points_0_100": 83,
+    "strength_difference": 17,
+    "team_ids": [
+      "COQU",
+      "UCAT"
+    ],
+    "zero_flag_meaning": "No rivalry bonus modeled; not a claim that no rivalry exists"
+  },
+  {
+    "importance_points": 82,
+    "pair_id": "COQU__HUAC",
+    "rivalry_label": null,
+    "rivalry_source_id": null,
+    "rivalry_source_locator": null,
+    "rivalry_source_url": null,
+    "score_provenance": "DERIVED from synthetic strengths, selected real rivalry, and chosen bonus 200",
+    "selected_rivalry_bonus_applies": 0,
+    "similarity_points_0_100": 82,
+    "strength_difference": 18,
+    "team_ids": [
+      "COQU",
+      "HUAC"
+    ],
+    "zero_flag_meaning": "No rivalry bonus modeled; not a claim that no rivalry exists"
+  },
+  {
+    "importance_points": 76,
+    "pair_id": "COQU__PMON",
+    "rivalry_label": null,
+    "rivalry_source_id": null,
+    "rivalry_source_locator": null,
+    "rivalry_source_url": null,
+    "score_provenance": "DERIVED from synthetic strengths, selected real rivalry, and chosen bonus 200",
+    "selected_rivalry_bonus_applies": 0,
+    "similarity_points_0_100": 76,
+    "strength_difference": 24,
+    "team_ids": [
+      "COQU",
+      "PMON"
+    ],
+    "zero_flag_meaning": "No rivalry bonus modeled; not a claim that no rivalry exists"
+  },
+  {
+    "importance_points": 290,
+    "pair_id": "COLO__UCHI",
+    "rivalry_label": "Superclásico",
+    "rivalry_source_id": "CH-RIVALRY",
+    "rivalry_source_locator": "Opening description and rivalry section",
+    "rivalry_source_url": "https://www.campeonatochileno.cl/noticias/superclasico-200/",
+    "score_provenance": "DERIVED from synthetic strengths, selected real rivalry, and chosen bonus 200",
+    "selected_rivalry_bonus_applies": 1,
+    "similarity_points_0_100": 90,
+    "strength_difference": 10,
+    "team_ids": [
+      "COLO",
+      "UCHI"
+    ],
+    "zero_flag_meaning": "No rivalry bonus modeled; not a claim that no rivalry exists"
+  },
+  {
+    "importance_points": 95,
+    "pair_id": "COLO__UCAT",
+    "rivalry_label": null,
+    "rivalry_source_id": null,
+    "rivalry_source_locator": null,
+    "rivalry_source_url": null,
+    "score_provenance": "DERIVED from synthetic strengths, selected real rivalry, and chosen bonus 200",
+    "selected_rivalry_bonus_applies": 0,
+    "similarity_points_0_100": 95,
+    "strength_difference": 5,
+    "team_ids": [
+      "COLO",
+      "UCAT"
+    ],
+    "zero_flag_meaning": "No rivalry bonus modeled; not a claim that no rivalry exists"
+  },
+  {
+    "importance_points": 60,
+    "pair_id": "COLO__HUAC",
+    "rivalry_label": null,
+    "rivalry_source_id": null,
+    "rivalry_source_locator": null,
+    "rivalry_source_url": null,
+    "score_provenance": "DERIVED from synthetic strengths, selected real rivalry, and chosen bonus 200",
+    "selected_rivalry_bonus_applies": 0,
+    "similarity_points_0_100": 60,
+    "strength_difference": 40,
+    "team_ids": [
+      "COLO",
+      "HUAC"
+    ],
+    "zero_flag_meaning": "No rivalry bonus modeled; not a claim that no rivalry exists"
+  },
+  {
+    "importance_points": 54,
+    "pair_id": "COLO__PMON",
+    "rivalry_label": null,
+    "rivalry_source_id": null,
+    "rivalry_source_locator": null,
+    "rivalry_source_url": null,
+    "score_provenance": "DERIVED from synthetic strengths, selected real rivalry, and chosen bonus 200",
+    "selected_rivalry_bonus_applies": 0,
+    "similarity_points_0_100": 54,
+    "strength_difference": 46,
+    "team_ids": [
+      "COLO",
+      "PMON"
+    ],
+    "zero_flag_meaning": "No rivalry bonus modeled; not a claim that no rivalry exists"
+  },
+  {
+    "importance_points": 295,
+    "pair_id": "UCHI__UCAT",
+    "rivalry_label": "Clásico Universitario",
+    "rivalry_source_id": "CH-RIVALRY",
+    "rivalry_source_locator": "Section: El primer Superclásico de Fernando Gago; names the Universidad de Chile vs Universidad Católica match",
+    "rivalry_source_url": "https://www.campeonatochileno.cl/noticias/superclasico-200/",
+    "score_provenance": "DERIVED from synthetic strengths, selected real rivalry, and chosen bonus 200",
+    "selected_rivalry_bonus_applies": 1,
+    "similarity_points_0_100": 95,
+    "strength_difference": 5,
+    "team_ids": [
+      "UCHI",
+      "UCAT"
+    ],
+    "zero_flag_meaning": "No rivalry bonus modeled; not a claim that no rivalry exists"
+  },
+  {
+    "importance_points": 70,
+    "pair_id": "UCHI__HUAC",
+    "rivalry_label": null,
+    "rivalry_source_id": null,
+    "rivalry_source_locator": null,
+    "rivalry_source_url": null,
+    "score_provenance": "DERIVED from synthetic strengths, selected real rivalry, and chosen bonus 200",
+    "selected_rivalry_bonus_applies": 0,
+    "similarity_points_0_100": 70,
+    "strength_difference": 30,
+    "team_ids": [
+      "UCHI",
+      "HUAC"
+    ],
+    "zero_flag_meaning": "No rivalry bonus modeled; not a claim that no rivalry exists"
+  },
+  {
+    "importance_points": 64,
+    "pair_id": "UCHI__PMON",
+    "rivalry_label": null,
+    "rivalry_source_id": null,
+    "rivalry_source_locator": null,
+    "rivalry_source_url": null,
+    "score_provenance": "DERIVED from synthetic strengths, selected real rivalry, and chosen bonus 200",
+    "selected_rivalry_bonus_applies": 0,
+    "similarity_points_0_100": 64,
+    "strength_difference": 36,
+    "team_ids": [
+      "UCHI",
+      "PMON"
+    ],
+    "zero_flag_meaning": "No rivalry bonus modeled; not a claim that no rivalry exists"
+  },
+  {
+    "importance_points": 65,
+    "pair_id": "UCAT__HUAC",
+    "rivalry_label": null,
+    "rivalry_source_id": null,
+    "rivalry_source_locator": null,
+    "rivalry_source_url": null,
+    "score_provenance": "DERIVED from synthetic strengths, selected real rivalry, and chosen bonus 200",
+    "selected_rivalry_bonus_applies": 0,
+    "similarity_points_0_100": 65,
+    "strength_difference": 35,
+    "team_ids": [
+      "UCAT",
+      "HUAC"
+    ],
+    "zero_flag_meaning": "No rivalry bonus modeled; not a claim that no rivalry exists"
+  },
+  {
+    "importance_points": 59,
+    "pair_id": "UCAT__PMON",
+    "rivalry_label": null,
+    "rivalry_source_id": null,
+    "rivalry_source_locator": null,
+    "rivalry_source_url": null,
+    "score_provenance": "DERIVED from synthetic strengths, selected real rivalry, and chosen bonus 200",
+    "selected_rivalry_bonus_applies": 0,
+    "similarity_points_0_100": 59,
+    "strength_difference": 41,
+    "team_ids": [
+      "UCAT",
+      "PMON"
+    ],
+    "zero_flag_meaning": "No rivalry bonus modeled; not a claim that no rivalry exists"
+  },
+  {
+    "importance_points": 94,
+    "pair_id": "HUAC__PMON",
+    "rivalry_label": null,
+    "rivalry_source_id": null,
+    "rivalry_source_locator": null,
+    "rivalry_source_url": null,
+    "score_provenance": "DERIVED from synthetic strengths, selected real rivalry, and chosen bonus 200",
+    "selected_rivalry_bonus_applies": 0,
+    "similarity_points_0_100": 94,
+    "strength_difference": 6,
+    "team_ids": [
+      "HUAC",
+      "PMON"
+    ],
+    "zero_flag_meaning": "No rivalry bonus modeled; not a claim that no rivalry exists"
+  }
+]

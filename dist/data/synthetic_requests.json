@@ -1,0 +1,30 @@
+[
+  {
+    "enabled_by_default": false,
+    "id": "CL1",
+    "kind": "no_home",
+    "provenance": "SYNTHETIC illustrative closure; no real club or authority requested it",
+    "round": 7,
+    "team_id": "COQU"
+  },
+  {
+    "enabled_by_default": false,
+    "id": "CL2",
+    "kind": "no_home",
+    "provenance": "SYNTHETIC illustrative closure; no real club or authority requested it",
+    "round": 4,
+    "team_id": "HUAC"
+  },
+  {
+    "enabled_by_default": false,
+    "host": "either",
+    "id": "PIN1",
+    "kind": "pin_pair_round",
+    "provenance": "SYNTHETIC requested timing for a documented real rivalry; not an actual fixture",
+    "round": 8,
+    "team_ids": [
+      "COLO",
+      "UCHI"
+    ]
+  }
+]

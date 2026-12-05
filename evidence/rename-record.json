@@ -1,0 +1,9 @@
+{
+  "user_requested_title": "Chilean Soccer Scheduler",
+  "changed_assets": [
+    "dist/app.mjs",
+    "dist/index.html",
+    "dist/styles.css"
+  ],
+  "scope": "Display title, result download filename and header layout only; all model/data assets unchanged."
+}

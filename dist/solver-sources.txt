@@ -1,0 +1,23 @@
+SOLVER SOURCES — accessed 2026-12-05
+
+HiGHS official project and license/background
+https://highs.dev/
+
+JavaScript/WebAssembly wrapper upstream repository (redirect from lovasoa/highs-js)
+https://github.com/ERGO-Code/highs-js
+
+Current wrapper documentation
+https://ergo-code.github.io/highs-js/
+
+Exact installed npm package version
+https://www.npmjs.com/package/highs/v/1.15.4
+https://registry.npmjs.org/highs/-/highs-1.15.4.tgz
+
+Exact API reference used: vendor/types.d.ts in this package.
+dependency-lock.json in the code package pins the registry tarball and integrity checksum. The included
+MIT LICENSE remains in vendor/LICENSE. Registry package metadata
+still names the former lovasoa repository; the live URL redirects to ERGO-Code.
+Do not assume future web documentation matches every pinned API method.
+
+Options used: output_flag false, presolve on, time_limit 15 seconds,
+mip_rel_gap 0, random_seed 6460. Browser work occurs in a module Web Worker.

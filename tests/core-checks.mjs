@@ -1,0 +1,17 @@
+import fs from 'node:fs/promises';
+import assert from 'node:assert/strict';
+import {canonicalBaseline,evaluateFixtures,compatibleSeed} from '../dist/core/baseline.mjs';
+import {normalizeScenario} from '../dist/core/model.mjs';
+const root=new URL('../',import.meta.url),data={};for(const n of ['teams','rounds','pairs','match_weights','config','distances'])data[n]=JSON.parse(await fs.readFile(new URL(`dist/data/${n}.json`,root)));
+const checks=[],check=(s,f)=>{f();checks.push(s);};
+const b=canonicalBaseline(data),e=evaluateFixtures(data,b.fixtures);
+check('All 45 unordered pairs covered exactly once',()=>{assert.equal(b.fixtures.length,45);assert.equal(new Set(b.fixtures.map(f=>[f.home,f.away].sort().join('|'))).size,45);});
+check('One match per club per round and 4/5 home totals',()=>{for(let k=1;k<=9;k++){const matches=b.fixtures.filter(f=>f.round===k);assert.equal(matches.length,5);assert.equal(new Set(matches.flatMap(f=>[f.home,f.away])).size,10);}for(const t of data.teams)assert.ok([4,5].includes(b.fixtures.filter(f=>f.home===t.id).length));});
+check('Baseline seed draw is frozen and reproducible',()=>{assert.deepEqual(canonicalBaseline(data),b);assert.deepEqual(b.slots,['HUAC','PMON','IQUI','CSAL','UCHI','COLO','ANTO','UCAT','COQU','COBR']);});
+check('Baseline metrics and selected-rule violations match independent witness',()=>{assert.equal(e.attractiveness,19.4525);assert.equal(e.breaks,8);assert.equal(e.objective,17.4525);assert.deepEqual(e.policyViolations,['Endpoint break IQUI','Endpoint break PMON']);});
+check('Baseline does not change when request and penalty change',()=>{const pin=evaluateFixtures(data,b.fixtures,{lambda:1,pins:[{team_ids:['COLO','UCHI'],round:2}]});assert.equal(pin.attractiveness,e.attractiveness);assert.equal(pin.breaks,8);assert.equal(pin.objective,11.4525);assert.ok(pin.policyViolations.some(v=>v.startsWith('Pin violated')));assert.deepEqual(canonicalBaseline(data).fixtures,b.fixtures);});
+check('Changing rule requirements changes validity but does not repair baseline',()=>{const loose=evaluateFixtures(data,b.fixtures,{endpoints:false});assert.equal(loose.policyValid,true);assert.deepEqual(loose.fixtures,e.fixtures);assert.deepEqual(loose.travel,e.travel);});
+check('Incompatible baseline is not offered as a solver warm start',()=>{assert.equal(compatibleSeed(data,normalizeScenario(data),[b]),null);});
+check('Valid prior schedule is rescored under a changed penalty',()=>{const seed=compatibleSeed(data,normalizeScenario(data,{endpoints:false,lambda:1}),[b]);assert.equal(seed.objective,11.4525);});
+check('Travel proxy exists even when baseline violates optional policies',()=>assert.equal(e.travel.separateTripsProxyKm,82970.298034));
+const result={passed:checks.length,checks,baseline:{...b,evaluation:e}};await fs.writeFile(new URL('evidence/core-checks.json',root),JSON.stringify(result,null,2)+'\n');console.log(JSON.stringify({passed:checks.length,checks}));

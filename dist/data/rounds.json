@@ -1,0 +1,56 @@
+[
+  {
+    "day_label": "Saturday",
+    "day_offset": 0,
+    "provenance": "SYNTHETIC relative calendar; no actual season date",
+    "round": 1
+  },
+  {
+    "day_label": "Saturday",
+    "day_offset": 7,
+    "provenance": "SYNTHETIC relative calendar; no actual season date",
+    "round": 2
+  },
+  {
+    "day_label": "Tuesday",
+    "day_offset": 10,
+    "provenance": "SYNTHETIC relative calendar; no actual season date",
+    "round": 3
+  },
+  {
+    "day_label": "Saturday",
+    "day_offset": 14,
+    "provenance": "SYNTHETIC relative calendar; no actual season date",
+    "round": 4
+  },
+  {
+    "day_label": "Saturday",
+    "day_offset": 21,
+    "provenance": "SYNTHETIC relative calendar; no actual season date",
+    "round": 5
+  },
+  {
+    "day_label": "Tuesday",
+    "day_offset": 24,
+    "provenance": "SYNTHETIC relative calendar; no actual season date",
+    "round": 6
+  },
+  {
+    "day_label": "Saturday",
+    "day_offset": 28,
+    "provenance": "SYNTHETIC relative calendar; no actual season date",
+    "round": 7
+  },
+  {
+    "day_label": "Saturday",
+    "day_offset": 35,
+    "provenance": "SYNTHETIC relative calendar; no actual season date",
+    "round": 8
+  },
+  {
+    "day_label": "Saturday",
+    "day_offset": 42,
+    "provenance": "SYNTHETIC relative calendar; no actual season date",
+    "round": 9
+  }
+]
