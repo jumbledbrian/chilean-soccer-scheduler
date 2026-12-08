@@ -1,0 +1,1551 @@
+{
+  "teams": [
+    {
+      "anfp_report_page": 4,
+      "club_source_url": "https://www.anfp.cl/clubes/",
+      "coordinate_download_url": "https://download.geonames.org/export/dump/CL.zip",
+      "coordinate_record_url": "https://www.geonames.org/3887127/",
+      "coordinate_scope": "GeoNames locality/division reference point; not a stadium or address geocode",
+      "country_code": "CL",
+      "expected_admin1_code": "15",
+      "expected_feature_code": "PPLA",
+      "geoname_id": 3887127,
+      "geonames_feature_class": "P",
+      "geonames_feature_code": "PPLA",
+      "geonames_modified_date": "2026-04-13",
+      "id": "IQUI",
+      "latitude": -20.21326,
+      "locality_source_url": "https://www.anfp.cl/?jet_download=8402099e6cb850de419f7385acaaa7fc88c62b67#page=4",
+      "longitude": -70.15027,
+      "name": "Deportes Iquique",
+      "paper_top_trio_anchor": false,
+      "real_field_source_ids": {
+        "latitude": [
+          "GEONAMES-CL"
+        ],
+        "longitude": [
+          "GEONAMES-CL"
+        ],
+        "name": [
+          "ANFP-CLUBS",
+          "ANFP-2024"
+        ],
+        "reference_locality": [
+          "ANFP-2024"
+        ]
+      },
+      "reference_locality": "Iquique",
+      "strength_provenance": "SYNTHETIC; two-tier classroom scenario, not observed performance",
+      "strength_structure_anchor": "Synthetic remainder tier",
+      "strength_synthetic_0_100": 78,
+      "zone_modeling_group": "North",
+      "zone_provenance": "DERIVED classroom latitude cutoffs: North > -32; South < -35; otherwise Center"
+    },
+    {
+      "anfp_report_page": 4,
+      "club_source_url": "https://www.anfp.cl/clubes/",
+      "coordinate_download_url": "https://download.geonames.org/export/dump/CL.zip",
+      "coordinate_record_url": "https://www.geonames.org/3897347/",
+      "coordinate_scope": "GeoNames locality/division reference point; not a stadium or address geocode",
+      "country_code": "CL",
+      "expected_admin1_code": "03",
+      "expected_feature_code": "PPLA2",
+      "geoname_id": 3897347,
+      "geonames_feature_class": "P",
+      "geonames_feature_code": "PPLA2",
+      "geonames_modified_date": "2025-04-02",
+      "id": "COBR",
+      "latitude": -22.45667,
+      "locality_source_url": "https://www.anfp.cl/?jet_download=8402099e6cb850de419f7385acaaa7fc88c62b67#page=4",
+      "longitude": -68.92371,
+      "name": "Cobreloa",
+      "paper_top_trio_anchor": false,
+      "real_field_source_ids": {
+        "latitude": [
+          "GEONAMES-CL"
+        ],
+        "longitude": [
+          "GEONAMES-CL"
+        ],
+        "name": [
+          "ANFP-CLUBS",
+          "ANFP-2024"
+        ],
+        "reference_locality": [
+          "ANFP-2024"
+        ]
+      },
+      "reference_locality": "Calama",
+      "strength_provenance": "SYNTHETIC; two-tier classroom scenario, not observed performance",
+      "strength_structure_anchor": "Synthetic remainder tier",
+      "strength_synthetic_0_100": 60,
+      "zone_modeling_group": "North",
+      "zone_provenance": "DERIVED classroom latitude cutoffs: North > -32; South < -35; otherwise Center"
+    },
+    {
+      "anfp_report_page": 6,
+      "club_source_url": "https://www.anfp.cl/clubes/",
+      "coordinate_download_url": "https://download.geonames.org/export/dump/CL.zip",
+      "coordinate_record_url": "https://www.geonames.org/3899539/",
+      "coordinate_scope": "GeoNames locality/division reference point; not a stadium or address geocode",
+      "country_code": "CL",
+      "expected_admin1_code": "03",
+      "expected_feature_code": "PPLA",
+      "geoname_id": 3899539,
+      "geonames_feature_class": "P",
+      "geonames_feature_code": "PPLA",
+      "geonames_modified_date": "2026-04-13",
+      "id": "ANTO",
+      "latitude": -23.65094,
+      "locality_source_url": "https://www.anfp.cl/?jet_download=8402099e6cb850de419f7385acaaa7fc88c62b67#page=6",
+      "longitude": -70.39752,
+      "name": "Deportes Antofagasta",
+      "paper_top_trio_anchor": false,
+      "real_field_source_ids": {
+        "latitude": [
+          "GEONAMES-CL"
+        ],
+        "longitude": [
+          "GEONAMES-CL"
+        ],
+        "name": [
+          "ANFP-CLUBS",
+          "ANFP-2024"
+        ],
+        "reference_locality": [
+          "ANFP-2024"
+        ]
+      },
+      "reference_locality": "Antofagasta",
+      "strength_provenance": "SYNTHETIC; two-tier classroom scenario, not observed performance",
+      "strength_structure_anchor": "Synthetic remainder tier",
+      "strength_synthetic_0_100": 42,
+      "zone_modeling_group": "North",
+      "zone_provenance": "DERIVED classroom latitude cutoffs: North > -32; South < -35; otherwise Center"
+    },
+    {
+      "anfp_report_page": 4,
+      "club_source_url": "https://www.anfp.cl/clubes/",
+      "coordinate_download_url": "https://download.geonames.org/export/dump/CL.zip",
+      "coordinate_record_url": "https://www.geonames.org/3890417/",
+      "coordinate_scope": "GeoNames locality/division reference point; not a stadium or address geocode",
+      "country_code": "CL",
+      "expected_admin1_code": "05",
+      "expected_feature_code": "PPLX",
+      "geoname_id": 3890417,
+      "geonames_feature_class": "P",
+      "geonames_feature_code": "PPLX",
+      "geonames_modified_date": "2023-04-30",
+      "id": "CSAL",
+      "latitude": -26.24398,
+      "locality_source_url": "https://www.anfp.cl/?jet_download=8402099e6cb850de419f7385acaaa7fc88c62b67#page=4",
+      "longitude": -69.62546,
+      "name": "Cobresal",
+      "paper_top_trio_anchor": false,
+      "real_field_source_ids": {
+        "latitude": [
+          "GEONAMES-CL"
+        ],
+        "longitude": [
+          "GEONAMES-CL"
+        ],
+        "name": [
+          "ANFP-CLUBS",
+          "ANFP-2024"
+        ],
+        "reference_locality": [
+          "ANFP-2024"
+        ]
+      },
+      "reference_locality": "El Salvador",
+      "strength_provenance": "SYNTHETIC; two-tier classroom scenario, not observed performance",
+      "strength_structure_anchor": "Synthetic remainder tier",
+      "strength_synthetic_0_100": 66,
+      "zone_modeling_group": "North",
+      "zone_provenance": "DERIVED classroom latitude cutoffs: North > -32; South < -35; otherwise Center"
+    },
+    {
+      "anfp_report_page": 4,
+      "club_source_url": "https://www.anfp.cl/clubes/",
+      "coordinate_download_url": "https://download.geonames.org/export/dump/CL.zip",
+      "coordinate_record_url": "https://www.geonames.org/3893629/",
+      "coordinate_scope": "GeoNames locality/division reference point; not a stadium or address geocode",
+      "country_code": "CL",
+      "expected_admin1_code": "07",
+      "expected_feature_code": "PPLA2",
+      "geoname_id": 3893629,
+      "geonames_feature_class": "P",
+      "geonames_feature_code": "PPLA2",
+      "geonames_modified_date": "2018-02-06",
+      "id": "COQU",
+      "latitude": -29.95332,
+      "locality_source_url": "https://www.anfp.cl/?jet_download=8402099e6cb850de419f7385acaaa7fc88c62b67#page=4",
+      "longitude": -71.33947,
+      "name": "Coquimbo Unido",
+      "paper_top_trio_anchor": false,
+      "real_field_source_ids": {
+        "latitude": [
+          "GEONAMES-CL"
+        ],
+        "longitude": [
+          "GEONAMES-CL"
+        ],
+        "name": [
+          "ANFP-CLUBS",
+          "ANFP-2024"
+        ],
+        "reference_locality": [
+          "ANFP-2024"
+        ]
+      },
+      "reference_locality": "Coquimbo",
+      "strength_provenance": "SYNTHETIC; two-tier classroom scenario, not observed performance",
+      "strength_structure_anchor": "Synthetic remainder tier",
+      "strength_synthetic_0_100": 72,
+      "zone_modeling_group": "North",
+      "zone_provenance": "DERIVED classroom latitude cutoffs: North > -32; South < -35; otherwise Center"
+    },
+    {
+      "anfp_report_page": 4,
+      "club_source_url": "https://www.anfp.cl/clubes/",
+      "coordinate_download_url": "https://download.geonames.org/export/dump/CL.zip",
+      "coordinate_record_url": "https://www.geonames.org/8261194/",
+      "coordinate_scope": "GeoNames locality/division reference point; not a stadium or address geocode",
+      "country_code": "CL",
+      "expected_admin1_code": "12",
+      "expected_feature_code": "ADM3",
+      "geoname_id": 8261194,
+      "geonames_feature_class": "A",
+      "geonames_feature_code": "ADM3",
+      "geonames_modified_date": "2016-05-09",
+      "id": "COLO",
+      "latitude": -33.49023,
+      "locality_source_url": "https://www.anfp.cl/?jet_download=8402099e6cb850de419f7385acaaa7fc88c62b67#page=4",
+      "longitude": -70.60108,
+      "name": "Colo-Colo",
+      "paper_top_trio_anchor": true,
+      "real_field_source_ids": {
+        "latitude": [
+          "GEONAMES-CL"
+        ],
+        "longitude": [
+          "GEONAMES-CL"
+        ],
+        "name": [
+          "ANFP-CLUBS",
+          "ANFP-2024"
+        ],
+        "reference_locality": [
+          "ANFP-2024"
+        ]
+      },
+      "reference_locality": "Macul",
+      "strength_provenance": "SYNTHETIC; two-tier classroom scenario, not observed performance",
+      "strength_structure_anchor": "Paper 2017 p.54 qualitative top-trio distinction",
+      "strength_synthetic_0_100": 94,
+      "zone_modeling_group": "Center",
+      "zone_provenance": "DERIVED classroom latitude cutoffs: North > -32; South < -35; otherwise Center"
+    },
+    {
+      "anfp_report_page": 5,
+      "club_source_url": "https://www.anfp.cl/clubes/",
+      "coordinate_download_url": "https://download.geonames.org/export/dump/CL.zip",
+      "coordinate_record_url": "https://www.geonames.org/8261372/",
+      "coordinate_scope": "GeoNames locality/division reference point; not a stadium or address geocode",
+      "country_code": "CL",
+      "expected_admin1_code": "12",
+      "expected_feature_code": "ADM3",
+      "geoname_id": 8261372,
+      "geonames_feature_class": "A",
+      "geonames_feature_code": "ADM3",
+      "geonames_modified_date": "2016-05-09",
+      "id": "UCHI",
+      "latitude": -33.53021,
+      "locality_source_url": "https://www.anfp.cl/?jet_download=8402099e6cb850de419f7385acaaa7fc88c62b67#page=5",
+      "longitude": -70.66415,
+      "name": "Universidad de Chile",
+      "paper_top_trio_anchor": true,
+      "real_field_source_ids": {
+        "latitude": [
+          "GEONAMES-CL"
+        ],
+        "longitude": [
+          "GEONAMES-CL"
+        ],
+        "name": [
+          "ANFP-CLUBS",
+          "ANFP-2024"
+        ],
+        "reference_locality": [
+          "ANFP-2024"
+        ]
+      },
+      "reference_locality": "La Cisterna",
+      "strength_provenance": "SYNTHETIC; two-tier classroom scenario, not observed performance",
+      "strength_structure_anchor": "Paper 2017 p.54 qualitative top-trio distinction",
+      "strength_synthetic_0_100": 84,
+      "zone_modeling_group": "Center",
+      "zone_provenance": "DERIVED classroom latitude cutoffs: North > -32; South < -35; otherwise Center"
+    },
+    {
+      "anfp_report_page": 5,
+      "club_source_url": "https://www.anfp.cl/clubes/",
+      "coordinate_download_url": "https://download.geonames.org/export/dump/CL.zip",
+      "coordinate_record_url": "https://www.geonames.org/8261428/",
+      "coordinate_scope": "GeoNames locality/division reference point; not a stadium or address geocode",
+      "country_code": "CL",
+      "expected_admin1_code": "12",
+      "expected_feature_code": "ADM3",
+      "geoname_id": 8261428,
+      "geonames_feature_class": "A",
+      "geonames_feature_code": "ADM3",
+      "geonames_modified_date": "2016-05-09",
+      "id": "UCAT",
+      "latitude": -33.42068,
+      "locality_source_url": "https://www.anfp.cl/?jet_download=8402099e6cb850de419f7385acaaa7fc88c62b67#page=5",
+      "longitude": -70.50189,
+      "name": "Universidad Católica",
+      "paper_top_trio_anchor": true,
+      "real_field_source_ids": {
+        "latitude": [
+          "GEONAMES-CL"
+        ],
+        "longitude": [
+          "GEONAMES-CL"
+        ],
+        "name": [
+          "ANFP-CLUBS",
+          "ANFP-2024"
+        ],
+        "reference_locality": [
+          "ANFP-2024"
+        ]
+      },
+      "reference_locality": "Las Condes",
+      "strength_provenance": "SYNTHETIC; two-tier classroom scenario, not observed performance",
+      "strength_structure_anchor": "Paper 2017 p.54 qualitative top-trio distinction",
+      "strength_synthetic_0_100": 89,
+      "zone_modeling_group": "Center",
+      "zone_provenance": "DERIVED classroom latitude cutoffs: North > -32; South < -35; otherwise Center"
+    },
+    {
+      "anfp_report_page": 4,
+      "club_source_url": "https://www.anfp.cl/clubes/",
+      "coordinate_download_url": "https://download.geonames.org/export/dump/CL.zip",
+      "coordinate_record_url": "https://www.geonames.org/3870282/",
+      "coordinate_scope": "GeoNames locality/division reference point; not a stadium or address geocode",
+      "country_code": "CL",
+      "expected_admin1_code": "06",
+      "expected_feature_code": "PPL",
+      "geoname_id": 3870282,
+      "geonames_feature_class": "P",
+      "geonames_feature_code": "PPL",
+      "geonames_modified_date": "2025-11-04",
+      "id": "HUAC",
+      "latitude": -36.72494,
+      "locality_source_url": "https://www.anfp.cl/?jet_download=8402099e6cb850de419f7385acaaa7fc88c62b67#page=4",
+      "longitude": -73.11684,
+      "name": "Huachipato",
+      "paper_top_trio_anchor": false,
+      "real_field_source_ids": {
+        "latitude": [
+          "GEONAMES-CL"
+        ],
+        "longitude": [
+          "GEONAMES-CL"
+        ],
+        "name": [
+          "ANFP-CLUBS",
+          "ANFP-2024"
+        ],
+        "reference_locality": [
+          "ANFP-2024"
+        ]
+      },
+      "reference_locality": "Talcahuano",
+      "strength_provenance": "SYNTHETIC; two-tier classroom scenario, not observed performance",
+      "strength_structure_anchor": "Synthetic remainder tier",
+      "strength_synthetic_0_100": 54,
+      "zone_modeling_group": "South",
+      "zone_provenance": "DERIVED classroom latitude cutoffs: North > -32; South < -35; otherwise Center"
+    },
+    {
+      "anfp_report_page": 8,
+      "club_source_url": "https://www.anfp.cl/clubes/",
+      "coordinate_download_url": "https://download.geonames.org/export/dump/CL.zip",
+      "coordinate_record_url": "https://www.geonames.org/3874960/",
+      "coordinate_scope": "GeoNames locality/division reference point; not a stadium or address geocode",
+      "country_code": "CL",
+      "expected_admin1_code": "14",
+      "expected_feature_code": "PPLA",
+      "geoname_id": 3874960,
+      "geonames_feature_class": "P",
+      "geonames_feature_code": "PPLA",
+      "geonames_modified_date": "2026-04-13",
+      "id": "PMON",
+      "latitude": -41.4693,
+      "locality_source_url": "https://www.anfp.cl/?jet_download=8402099e6cb850de419f7385acaaa7fc88c62b67#page=8",
+      "longitude": -72.94237,
+      "name": "Deportes Puerto Montt",
+      "paper_top_trio_anchor": false,
+      "real_field_source_ids": {
+        "latitude": [
+          "GEONAMES-CL"
+        ],
+        "longitude": [
+          "GEONAMES-CL"
+        ],
+        "name": [
+          "ANFP-CLUBS",
+          "ANFP-2024"
+        ],
+        "reference_locality": [
+          "ANFP-2024"
+        ]
+      },
+      "reference_locality": "Puerto Montt",
+      "strength_provenance": "SYNTHETIC; two-tier classroom scenario, not observed performance",
+      "strength_structure_anchor": "Synthetic remainder tier",
+      "strength_synthetic_0_100": 48,
+      "zone_modeling_group": "South",
+      "zone_provenance": "DERIVED classroom latitude cutoffs: North > -32; South < -35; otherwise Center"
+    }
+  ],
+  "baseline": {
+    "patterns": {
+      "IQUI": "AHAHAHAHH",
+      "COBR": "AHAHAHAHA",
+      "ANTO": "AHAHHAHAH",
+      "CSAL": "HAHAHAAHA",
+      "COQU": "AHHAHAHAH",
+      "COLO": "HAHAAHAHA",
+      "UCHI": "AHAHAHHAH",
+      "UCAT": "HAAHAHAHA",
+      "HUAC": "HAHAHAHAH",
+      "PMON": "HAHAHAHAA"
+    },
+    "attractiveness": 19.4525,
+    "breaks": 8,
+    "score": 17.4525,
+    "violations": [
+      "Endpoint break IQUI",
+      "Endpoint break PMON"
+    ],
+    "rivalryRound": 1,
+    "fixtures": [
+      {
+        "round": 1,
+        "home": "HUAC",
+        "away": "COBR"
+      },
+      {
+        "round": 1,
+        "home": "PMON",
+        "away": "COQU"
+      },
+      {
+        "round": 1,
+        "home": "UCAT",
+        "away": "IQUI"
+      },
+      {
+        "round": 1,
+        "home": "CSAL",
+        "away": "ANTO"
+      },
+      {
+        "round": 1,
+        "home": "COLO",
+        "away": "UCHI"
+      },
+      {
+        "round": 2,
+        "home": "COQU",
+        "away": "HUAC"
+      },
+      {
+        "round": 2,
+        "home": "COBR",
+        "away": "UCAT"
+      },
+      {
+        "round": 2,
+        "home": "ANTO",
+        "away": "PMON"
+      },
+      {
+        "round": 2,
+        "home": "IQUI",
+        "away": "COLO"
+      },
+      {
+        "round": 2,
+        "home": "UCHI",
+        "away": "CSAL"
+      },
+      {
+        "round": 3,
+        "home": "HUAC",
+        "away": "UCAT"
+      },
+      {
+        "round": 3,
+        "home": "COQU",
+        "away": "ANTO"
+      },
+      {
+        "round": 3,
+        "home": "COLO",
+        "away": "COBR"
+      },
+      {
+        "round": 3,
+        "home": "PMON",
+        "away": "UCHI"
+      },
+      {
+        "round": 3,
+        "home": "CSAL",
+        "away": "IQUI"
+      },
+      {
+        "round": 4,
+        "home": "ANTO",
+        "away": "HUAC"
+      },
+      {
+        "round": 4,
+        "home": "UCAT",
+        "away": "COLO"
+      },
+      {
+        "round": 4,
+        "home": "UCHI",
+        "away": "COQU"
+      },
+      {
+        "round": 4,
+        "home": "COBR",
+        "away": "CSAL"
+      },
+      {
+        "round": 4,
+        "home": "IQUI",
+        "away": "PMON"
+      },
+      {
+        "round": 5,
+        "home": "HUAC",
+        "away": "COLO"
+      },
+      {
+        "round": 5,
+        "home": "ANTO",
+        "away": "UCHI"
+      },
+      {
+        "round": 5,
+        "home": "CSAL",
+        "away": "UCAT"
+      },
+      {
+        "round": 5,
+        "home": "COQU",
+        "away": "IQUI"
+      },
+      {
+        "round": 5,
+        "home": "PMON",
+        "away": "COBR"
+      },
+      {
+        "round": 6,
+        "home": "UCHI",
+        "away": "HUAC"
+      },
+      {
+        "round": 6,
+        "home": "COLO",
+        "away": "CSAL"
+      },
+      {
+        "round": 6,
+        "home": "IQUI",
+        "away": "ANTO"
+      },
+      {
+        "round": 6,
+        "home": "UCAT",
+        "away": "PMON"
+      },
+      {
+        "round": 6,
+        "home": "COBR",
+        "away": "COQU"
+      },
+      {
+        "round": 7,
+        "home": "HUAC",
+        "away": "CSAL"
+      },
+      {
+        "round": 7,
+        "home": "UCHI",
+        "away": "IQUI"
+      },
+      {
+        "round": 7,
+        "home": "PMON",
+        "away": "COLO"
+      },
+      {
+        "round": 7,
+        "home": "ANTO",
+        "away": "COBR"
+      },
+      {
+        "round": 7,
+        "home": "COQU",
+        "away": "UCAT"
+      },
+      {
+        "round": 8,
+        "home": "IQUI",
+        "away": "HUAC"
+      },
+      {
+        "round": 8,
+        "home": "CSAL",
+        "away": "PMON"
+      },
+      {
+        "round": 8,
+        "home": "COBR",
+        "away": "UCHI"
+      },
+      {
+        "round": 8,
+        "home": "COLO",
+        "away": "COQU"
+      },
+      {
+        "round": 8,
+        "home": "UCAT",
+        "away": "ANTO"
+      },
+      {
+        "round": 9,
+        "home": "HUAC",
+        "away": "PMON"
+      },
+      {
+        "round": 9,
+        "home": "IQUI",
+        "away": "COBR"
+      },
+      {
+        "round": 9,
+        "home": "COQU",
+        "away": "CSAL"
+      },
+      {
+        "round": 9,
+        "home": "UCHI",
+        "away": "UCAT"
+      },
+      {
+        "round": 9,
+        "home": "ANTO",
+        "away": "COLO"
+      }
+    ]
+  },
+  "cases": [
+    {
+      "patterns": {
+        "IQUI": "AHAHHAHAH",
+        "COBR": "HAHAHAHHA",
+        "ANTO": "HAHHAHAHA",
+        "CSAL": "HAHAHHAHA",
+        "COQU": "AHAAHAHAH",
+        "COLO": "AHAHAAHHA",
+        "UCHI": "AHAHAHAAH",
+        "UCAT": "AHAHAHAHA",
+        "HUAC": "HAHAAHAAH",
+        "PMON": "HAHAHAHAH"
+      },
+      "attractiveness": 22.56,
+      "breaks": 10,
+      "score": 20.06,
+      "violations": [],
+      "rivalryRound": 8,
+      "fixtures": [
+        {
+          "round": 1,
+          "home": "ANTO",
+          "away": "UCAT"
+        },
+        {
+          "round": 1,
+          "home": "COBR",
+          "away": "UCHI"
+        },
+        {
+          "round": 1,
+          "home": "CSAL",
+          "away": "COLO"
+        },
+        {
+          "round": 1,
+          "home": "HUAC",
+          "away": "IQUI"
+        },
+        {
+          "round": 1,
+          "home": "PMON",
+          "away": "COQU"
+        },
+        {
+          "round": 2,
+          "home": "COLO",
+          "away": "PMON"
+        },
+        {
+          "round": 2,
+          "home": "COQU",
+          "away": "HUAC"
+        },
+        {
+          "round": 2,
+          "home": "IQUI",
+          "away": "COBR"
+        },
+        {
+          "round": 2,
+          "home": "UCAT",
+          "away": "CSAL"
+        },
+        {
+          "round": 2,
+          "home": "UCHI",
+          "away": "ANTO"
+        },
+        {
+          "round": 3,
+          "home": "ANTO",
+          "away": "COLO"
+        },
+        {
+          "round": 3,
+          "home": "COBR",
+          "away": "COQU"
+        },
+        {
+          "round": 3,
+          "home": "CSAL",
+          "away": "UCHI"
+        },
+        {
+          "round": 3,
+          "home": "HUAC",
+          "away": "UCAT"
+        },
+        {
+          "round": 3,
+          "home": "PMON",
+          "away": "IQUI"
+        },
+        {
+          "round": 4,
+          "home": "ANTO",
+          "away": "CSAL"
+        },
+        {
+          "round": 4,
+          "home": "COLO",
+          "away": "COBR"
+        },
+        {
+          "round": 4,
+          "home": "IQUI",
+          "away": "COQU"
+        },
+        {
+          "round": 4,
+          "home": "UCAT",
+          "away": "PMON"
+        },
+        {
+          "round": 4,
+          "home": "UCHI",
+          "away": "HUAC"
+        },
+        {
+          "round": 5,
+          "home": "COBR",
+          "away": "UCAT"
+        },
+        {
+          "round": 5,
+          "home": "COQU",
+          "away": "COLO"
+        },
+        {
+          "round": 5,
+          "home": "CSAL",
+          "away": "HUAC"
+        },
+        {
+          "round": 5,
+          "home": "IQUI",
+          "away": "ANTO"
+        },
+        {
+          "round": 5,
+          "home": "PMON",
+          "away": "UCHI"
+        },
+        {
+          "round": 6,
+          "home": "ANTO",
+          "away": "COBR"
+        },
+        {
+          "round": 6,
+          "home": "CSAL",
+          "away": "PMON"
+        },
+        {
+          "round": 6,
+          "home": "HUAC",
+          "away": "COLO"
+        },
+        {
+          "round": 6,
+          "home": "UCAT",
+          "away": "IQUI"
+        },
+        {
+          "round": 6,
+          "home": "UCHI",
+          "away": "COQU"
+        },
+        {
+          "round": 7,
+          "home": "COBR",
+          "away": "CSAL"
+        },
+        {
+          "round": 7,
+          "home": "COLO",
+          "away": "UCAT"
+        },
+        {
+          "round": 7,
+          "home": "COQU",
+          "away": "ANTO"
+        },
+        {
+          "round": 7,
+          "home": "IQUI",
+          "away": "UCHI"
+        },
+        {
+          "round": 7,
+          "home": "PMON",
+          "away": "HUAC"
+        },
+        {
+          "round": 8,
+          "home": "ANTO",
+          "away": "HUAC"
+        },
+        {
+          "round": 8,
+          "home": "COBR",
+          "away": "PMON"
+        },
+        {
+          "round": 8,
+          "home": "COLO",
+          "away": "UCHI"
+        },
+        {
+          "round": 8,
+          "home": "CSAL",
+          "away": "IQUI"
+        },
+        {
+          "round": 8,
+          "home": "UCAT",
+          "away": "COQU"
+        },
+        {
+          "round": 9,
+          "home": "COQU",
+          "away": "CSAL"
+        },
+        {
+          "round": 9,
+          "home": "HUAC",
+          "away": "COBR"
+        },
+        {
+          "round": 9,
+          "home": "IQUI",
+          "away": "COLO"
+        },
+        {
+          "round": 9,
+          "home": "PMON",
+          "away": "ANTO"
+        },
+        {
+          "round": 9,
+          "home": "UCHI",
+          "away": "UCAT"
+        }
+      ],
+      "name": "Default IP",
+      "status": "timeLimit",
+      "gap": 0.02492522432701337,
+      "seconds": 60.21480000001192,
+      "travelKm": 82970.298034,
+      "combinedTrips": 0,
+      "sourceFile": "/Users/brian/Documents/Codex/2026-12-05/i-want-you-to-help-me/outputs/chilean-soccer-scheduler/public-verification/default-export.json",
+      "sourceSha256": "bf1262308715551c1e7fe095a9b27b9161880f39cf06effda08a9a1a98229fd3",
+      "scenario": {
+        "lambda": 0.25,
+        "noThree": true,
+        "endpoints": true,
+        "caps": false,
+        "homeCap": 1,
+        "awayCap": 1,
+        "closures": [],
+        "pins": [],
+        "breakLowerBound": true,
+        "patternExtension": true
+      }
+    },
+    {
+      "patterns": {
+        "IQUI": "HAHAHAAHA",
+        "COBR": "AHHAHAHAH",
+        "ANTO": "HAAHAHAHA",
+        "CSAL": "AHAHAHAHA",
+        "COQU": "AHAHAHAAH",
+        "COLO": "HAHAHAHAH",
+        "UCHI": "AHAAHAHAH",
+        "UCAT": "HAHHAHAHA",
+        "HUAC": "AHAHAHHAH",
+        "PMON": "HAHAHAHHA"
+      },
+      "attractiveness": 20.64,
+      "breaks": 8,
+      "score": 18.64,
+      "violations": [],
+      "rivalryRound": 2,
+      "fixtures": [
+        {
+          "round": 1,
+          "home": "ANTO",
+          "away": "COQU"
+        },
+        {
+          "round": 1,
+          "home": "COLO",
+          "away": "COBR"
+        },
+        {
+          "round": 1,
+          "home": "IQUI",
+          "away": "HUAC"
+        },
+        {
+          "round": 1,
+          "home": "PMON",
+          "away": "UCHI"
+        },
+        {
+          "round": 1,
+          "home": "UCAT",
+          "away": "CSAL"
+        },
+        {
+          "round": 2,
+          "home": "COBR",
+          "away": "IQUI"
+        },
+        {
+          "round": 2,
+          "home": "COQU",
+          "away": "PMON"
+        },
+        {
+          "round": 2,
+          "home": "CSAL",
+          "away": "ANTO"
+        },
+        {
+          "round": 2,
+          "home": "HUAC",
+          "away": "UCAT"
+        },
+        {
+          "round": 2,
+          "home": "UCHI",
+          "away": "COLO"
+        },
+        {
+          "round": 3,
+          "home": "COBR",
+          "away": "UCHI"
+        },
+        {
+          "round": 3,
+          "home": "COLO",
+          "away": "HUAC"
+        },
+        {
+          "round": 3,
+          "home": "IQUI",
+          "away": "COQU"
+        },
+        {
+          "round": 3,
+          "home": "PMON",
+          "away": "CSAL"
+        },
+        {
+          "round": 3,
+          "home": "UCAT",
+          "away": "ANTO"
+        },
+        {
+          "round": 4,
+          "home": "ANTO",
+          "away": "COLO"
+        },
+        {
+          "round": 4,
+          "home": "COQU",
+          "away": "COBR"
+        },
+        {
+          "round": 4,
+          "home": "CSAL",
+          "away": "IQUI"
+        },
+        {
+          "round": 4,
+          "home": "HUAC",
+          "away": "UCHI"
+        },
+        {
+          "round": 4,
+          "home": "UCAT",
+          "away": "PMON"
+        },
+        {
+          "round": 5,
+          "home": "COBR",
+          "away": "UCAT"
+        },
+        {
+          "round": 5,
+          "home": "COLO",
+          "away": "CSAL"
+        },
+        {
+          "round": 5,
+          "home": "IQUI",
+          "away": "ANTO"
+        },
+        {
+          "round": 5,
+          "home": "PMON",
+          "away": "HUAC"
+        },
+        {
+          "round": 5,
+          "home": "UCHI",
+          "away": "COQU"
+        },
+        {
+          "round": 6,
+          "home": "ANTO",
+          "away": "PMON"
+        },
+        {
+          "round": 6,
+          "home": "COQU",
+          "away": "COLO"
+        },
+        {
+          "round": 6,
+          "home": "CSAL",
+          "away": "UCHI"
+        },
+        {
+          "round": 6,
+          "home": "HUAC",
+          "away": "COBR"
+        },
+        {
+          "round": 6,
+          "home": "UCAT",
+          "away": "IQUI"
+        },
+        {
+          "round": 7,
+          "home": "COBR",
+          "away": "CSAL"
+        },
+        {
+          "round": 7,
+          "home": "COLO",
+          "away": "UCAT"
+        },
+        {
+          "round": 7,
+          "home": "HUAC",
+          "away": "COQU"
+        },
+        {
+          "round": 7,
+          "home": "PMON",
+          "away": "IQUI"
+        },
+        {
+          "round": 7,
+          "home": "UCHI",
+          "away": "ANTO"
+        },
+        {
+          "round": 8,
+          "home": "ANTO",
+          "away": "COBR"
+        },
+        {
+          "round": 8,
+          "home": "CSAL",
+          "away": "HUAC"
+        },
+        {
+          "round": 8,
+          "home": "IQUI",
+          "away": "UCHI"
+        },
+        {
+          "round": 8,
+          "home": "PMON",
+          "away": "COLO"
+        },
+        {
+          "round": 8,
+          "home": "UCAT",
+          "away": "COQU"
+        },
+        {
+          "round": 9,
+          "home": "COBR",
+          "away": "PMON"
+        },
+        {
+          "round": 9,
+          "home": "COLO",
+          "away": "IQUI"
+        },
+        {
+          "round": 9,
+          "home": "COQU",
+          "away": "CSAL"
+        },
+        {
+          "round": 9,
+          "home": "HUAC",
+          "away": "ANTO"
+        },
+        {
+          "round": 9,
+          "home": "UCHI",
+          "away": "UCAT"
+        }
+      ],
+      "name": "Rivalry in round 2",
+      "status": "timeLimit",
+      "gap": 0.013546137339066358,
+      "seconds": 60.237900000035765,
+      "travelKm": 82970.298034,
+      "combinedTrips": 0,
+      "sourceFile": "/Users/brian/Documents/Codex/2026-12-05/i-want-you-to-help-me/outputs/chilean-soccer-scheduler/public-verification/rivalry-round-2-export.json",
+      "sourceSha256": "74dc706ddca185f61b38da596ec020b66ec408f37ed97e6ff8164c582293e6b9",
+      "scenario": {
+        "lambda": 0.25,
+        "noThree": true,
+        "endpoints": true,
+        "caps": false,
+        "homeCap": 1,
+        "awayCap": 1,
+        "closures": [],
+        "pins": [
+          {
+            "team_ids": [
+              "COLO",
+              "UCHI"
+            ],
+            "round": 2
+          }
+        ],
+        "breakLowerBound": true,
+        "patternExtension": true
+      }
+    }
+  ],
+  "known": {
+    "patterns": [
+      {
+        "pattern": "AHAAH",
+        "breaks": 1
+      },
+      {
+        "pattern": "AHAHA",
+        "breaks": 0
+      },
+      {
+        "pattern": "AHHAH",
+        "breaks": 1
+      },
+      {
+        "pattern": "HAAHA",
+        "breaks": 1
+      },
+      {
+        "pattern": "HAHAH",
+        "breaks": 0
+      },
+      {
+        "pattern": "HAHHA",
+        "breaks": 1
+      }
+    ],
+    "witness": [
+      {
+        "round": 1,
+        "home": "A",
+        "away": "E"
+      },
+      {
+        "round": 1,
+        "home": "C",
+        "away": "D"
+      },
+      {
+        "round": 1,
+        "home": "F",
+        "away": "B"
+      },
+      {
+        "round": 2,
+        "home": "B",
+        "away": "C"
+      },
+      {
+        "round": 2,
+        "home": "D",
+        "away": "A"
+      },
+      {
+        "round": 2,
+        "home": "E",
+        "away": "F"
+      },
+      {
+        "round": 3,
+        "home": "B",
+        "away": "D"
+      },
+      {
+        "round": 3,
+        "home": "C",
+        "away": "E"
+      },
+      {
+        "round": 3,
+        "home": "F",
+        "away": "A"
+      },
+      {
+        "round": 4,
+        "home": "A",
+        "away": "C"
+      },
+      {
+        "round": 4,
+        "home": "E",
+        "away": "B"
+      },
+      {
+        "round": 4,
+        "home": "F",
+        "away": "D"
+      },
+      {
+        "round": 5,
+        "home": "B",
+        "away": "A"
+      },
+      {
+        "round": 5,
+        "home": "C",
+        "away": "F"
+      },
+      {
+        "round": 5,
+        "home": "D",
+        "away": "E"
+      }
+    ],
+    "teamPatterns": {
+      "A": "HAAHA",
+      "B": "AHHAH",
+      "C": "HAHAH",
+      "D": "AHAAH",
+      "E": "AHAHA",
+      "F": "HAHHA"
+    },
+    "F": 50,
+    "B": 4,
+    "lambda": 0.25,
+    "score": 49,
+    "status": "optimal"
+  },
+  "impact": [
+    {
+      "label": "Ticket revenue",
+      "millions": 23.9,
+      "pages": "62"
+    },
+    {
+      "label": "TV operating trips",
+      "millions": 2.1,
+      "pages": "62–63"
+    },
+    {
+      "label": "Pay-TV subscriptions",
+      "millions": 27.8,
+      "pages": "63"
+    },
+    {
+      "label": "Team travel",
+      "millions": 5.2,
+      "pages": "63"
+    }
+  ],
+  "sourceRegister": {
+    "schema_version": "1.0",
+    "access_date_basis": "Client date, America/New_York",
+    "sources": [
+      {
+        "id": "PAPER-2017",
+        "title": "Alarcón et al. (2017), Operations Research Transforms the Scheduling of Chilean Soccer Leagues and South American World Cup Qualifiers",
+        "url": "https://doi.org/10.1287/inte.2016.0861",
+        "accessed_date": "2026-12-05",
+        "access_method": "User-supplied local PDF, fully reviewed in paper-analysis stages",
+        "supports": [
+          "Scheduling decisions and simplified models, pp.65-67",
+          "Qualitative historically strong top trio, p.54",
+          "Travel-combination mechanism, pp.59,63"
+        ],
+        "snapshot_sha256": "7022e9eccd3a79dc51fc14a3951e33c3526db8d045455c8fcbd96127b9982fc9",
+        "note": "Paper is not bundled. Numeric strengths and prototype thresholds are our synthetic choices."
+      },
+      {
+        "id": "ANFP-CLUBS",
+        "title": "ANFP official club directory",
+        "url": "https://www.anfp.cl/clubes/",
+        "accessed_date": "2026-12-05",
+        "access_method": "Web reader",
+        "supports": [
+          "All ten selected club identities"
+        ],
+        "note": "Used only to confirm names. We do not infer a current common division or a current ten-team competition."
+      },
+      {
+        "id": "ANFP-2024",
+        "title": "ANFP Memoria Institucional 2024",
+        "url": "https://www.anfp.cl/?jet_download=8402099e6cb850de419f7385acaaa7fc88c62b67",
+        "accessed_date": "2026-12-05",
+        "access_method": "Downloaded PDF and web reader; selected pages visually checked",
+        "supports": [
+          "Club reference localities, printed/PDF pp.4,5,6,8"
+        ],
+        "snapshot_sha256": "3557756ef810204ba78b87d85c2dc5f1794b20215e5c058cd15e8708e3958264",
+        "note": "Cover and page headings say 2024; embedded metadata says MEMORIA_2023-v01. Citation year follows visible report, not stale metadata. These are listed club-address localities, not geocoded stadiums or current address guarantees."
+      },
+      {
+        "id": "GEONAMES-CL",
+        "title": "GeoNames Chile gazetteer, frozen selected records",
+        "url": "https://download.geonames.org/export/dump/CL.zip",
+        "accessed_date": "2026-12-05",
+        "access_method": "Downloaded country archive; parsed CL.txt by numeric ID",
+        "supports": [
+          "WGS84 decimal coordinates, feature types, region codes, and modification dates for ten representative places"
+        ],
+        "archive_sha256": "7e9c289dae270dae972e5db5cf7419f25a0bacb48cb510c03d3264eeba2ecc07",
+        "selected_rows_file": "geonames-selected.tsv",
+        "selected_rows_sha256": "7c57f43bbc94ddba1c854a52d5948a46c888425bdb9fa4149569b3ff4177bee5",
+        "record_link_template": "https://www.geonames.org/{geoname_id}/",
+        "record_link_note": "Record links identify the parsed record; the authoritative extraction was from the downloaded archive. Not every record page was individually retrieved.",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution": "Contains modified/selected GeoNames data; https://www.geonames.org/",
+        "modifications": "Selected ten records and joined them to clubs. Derived distances are our calculations."
+      },
+      {
+        "id": "GEONAMES-README",
+        "title": "GeoNames extract format and license",
+        "url": "https://download.geonames.org/export/dump/readme.txt",
+        "accessed_date": "2026-12-05",
+        "access_method": "Web reader and readme included in downloaded archive",
+        "supports": [
+          "Tab-separated 19-column schema",
+          "Latitude/longitude are WGS84 decimal degrees",
+          "Creative Commons Attribution 4.0 license"
+        ],
+        "frozen_file": "geonames-readme.txt"
+      },
+      {
+        "id": "CH-RIVALRY",
+        "title": "Campeonato Chileno: Superclásico 200",
+        "url": "https://www.campeonatochileno.cl/noticias/superclasico-200/",
+        "accessed_date": "2026-12-05",
+        "source_publication_date": "2026-08-21",
+        "access_method": "Full web reader text; direct shell download returned 403",
+        "supports": [
+          "Colo-Colo vs Universidad de Chile is the Superclásico",
+          "The article also identifies Universidad de Chile vs Universidad Católica as the Clásico Universitario"
+        ],
+        "note": "Only those two rivalry flags are selected. No statistics, results, rosters, or attendance are imported."
+      },
+      {
+        "id": "NASA-EARTH",
+        "title": "NASA Earth Fact Sheet",
+        "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html",
+        "accessed_date": "2026-12-05",
+        "access_method": "Downloaded page and web search",
+        "supports": [
+          "6371.000 km volumetric mean radius"
+        ],
+        "snapshot_sha256": "1b06e3ec31249d063d40d1b38837fac89ddcd2f4b25268b38e8a6d5f413e70ef",
+        "note": "We choose a spherical Earth with radius 6371 km for an explicitly approximate great-circle metric."
+      }
+    ],
+    "source_status_note": "Dates record retrieval, not freshness guarantees. Synthetic fields have no factual source; their generator and assumptions are documented separately."
+  },
+  "paper": {
+    "source": "/Users/brian/Desktop/MGMT_6460(Modeling & Optimization)/Papers_Presentation2/07. Operations Research Transforms the Scheduling of Chilean Soccer Leagues and South American World Cup Qualifiers. Alarcon et al. 2017.pdf",
+    "sha256": "7022e9eccd3a79dc51fc14a3951e33c3526db8d045455c8fcbd96127b9982fc9",
+    "pages": [
+      {
+        "pdf_page": 1,
+        "printed_page": 52,
+        "characters": 4245
+      },
+      {
+        "pdf_page": 2,
+        "printed_page": 53,
+        "characters": 4701
+      },
+      {
+        "pdf_page": 3,
+        "printed_page": 54,
+        "characters": 2027
+      },
+      {
+        "pdf_page": 4,
+        "printed_page": 55,
+        "characters": 4444
+      },
+      {
+        "pdf_page": 5,
+        "printed_page": 56,
+        "characters": 4737
+      },
+      {
+        "pdf_page": 6,
+        "printed_page": 57,
+        "characters": 4714
+      },
+      {
+        "pdf_page": 7,
+        "printed_page": 58,
+        "characters": 4359
+      },
+      {
+        "pdf_page": 8,
+        "printed_page": 59,
+        "characters": 4795
+      },
+      {
+        "pdf_page": 9,
+        "printed_page": 60,
+        "characters": 4721
+      },
+      {
+        "pdf_page": 10,
+        "printed_page": 61,
+        "characters": 4630
+      },
+      {
+        "pdf_page": 11,
+        "printed_page": 62,
+        "characters": 2895
+      },
+      {
+        "pdf_page": 12,
+        "printed_page": 63,
+        "characters": 4579
+      },
+      {
+        "pdf_page": 13,
+        "printed_page": 64,
+        "characters": 4607
+      },
+      {
+        "pdf_page": 14,
+        "printed_page": 65,
+        "characters": 3889
+      },
+      {
+        "pdf_page": 15,
+        "printed_page": 66,
+        "characters": 4218
+      },
+      {
+        "pdf_page": 16,
+        "printed_page": 67,
+        "characters": 5978
+      },
+      {
+        "pdf_page": 17,
+        "printed_page": 68,
+        "characters": 6128
+      },
+      {
+        "pdf_page": 18,
+        "printed_page": 69,
+        "characters": 2860
+      },
+      {
+        "pdf_page": 19,
+        "printed_page": null,
+        "characters": 355
+      }
+    ]
+  },
+  "appUrl": "https://jumbledbrian.github.io/chilean-soccer-scheduler/",
+  "repoUrl": "https://github.com/jumbledbrian/chilean-soccer-scheduler",
+  "sourceCommit": "e97faae40884bb5fb7ff87599e16669224fdc7f8",
+  "accessDate": "2026-12-05"
+}
